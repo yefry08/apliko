@@ -26472,6 +26472,39 @@
   "updatedAt": "2026-11-27"
  },
  {
+  "id": "rss-cdc-evaluation-fellowship-program-2027",
+  "slug": "cdc-evaluation-fellowship-program-2027",
+  "name": "CDC Evaluation Fellowship Program 2027",
+  "sponsor": "Centers for Disease Control and Prevention (CDC)",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Salud",
+   "Artes"
+  ],
+  "levels": [
+   "doctorado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "estipendio",
+  "citizenship": "global",
+  "citizenshipRaw": "the fellowship is therefore not open to all international applicants solely on the basis of their academic qualifications or professional experience",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-07"
+  },
+  "notes": "Are you a public health professional, researcher, evaluator or graduate with experience in programme evaluation and an interest in strengthening public health systems? The U.S.",
+  "url": "https://opportunitiesforyouth.org/2026/11/29/cdc-evaluation-fellowship-program-2027-apply-for-a-two-year-public-health-fellowship-in-the-united-states/",
+  "updatedAt": "2026-11-29"
+ },
+ {
   "id": "poss-3-000-walk-of-water-photo-story-contest",
   "slug": "3-000-walk-of-water-photo-story-contest",
   "name": "$3,000 Walk of Water Photo Story Contest",
