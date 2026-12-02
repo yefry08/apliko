@@ -2,18 +2,6 @@
  "ultimo_id": 51,
  "convocatorias": [
   {
-   "id": 51,
-   "name": "Convocatoria Ingeniería Agronómica Ministerio de Agricultura x UNPHU",
-   "tipo": "Nacionales",
-   "dirigido": "Bachilleres",
-   "offers": 2,
-   "opens": "2026-10-26",
-   "deadline": "2026-11-30",
-   "general": "Cumplir con los requisitos y el proceso de admisión vigentes de la UNPHU. Cumplir con el perfil de ingreso definido para la carrera solicitada. Formalizar satisfactoriamente el proceso de admisión. Formalizar la solicitud de beca mediante el formulario y la documentación correspondiente.",
-   "academic": "Requisitos Específicos Ser dominicano/a. Ser estudiantes de nuevo ingreso al programa solicitado. No poseer una carrera universitaria previa. Haber completado los estudios de bachillerato. Poseer un promedio general de bachillerato igual o superior a 85 puntos sobre 100. Tener entre 16 y 25 años de edad al momento de la postulación. No aplica para estudiantes transferidos de otras universidades.",
-   "url": "https://becas.gob.do/convocatorias/51"
-  },
-  {
    "id": 50,
    "name": "Generación STEAM 2.0",
    "tipo": "Internacionales",
