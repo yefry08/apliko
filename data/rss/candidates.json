@@ -50150,5 +50150,834 @@
    "url": "https://opportunitiescorners.com/merck-innovation-cup-summer-camp-2027/",
    "updatedAt": "2026-12-03"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98501",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/03/fully-funded-ghent-university-doctoral-scholarships-2027-for-global-south-students-in-belgium-48-month-phd-funding-opportunity/",
+  "title": "Fully Funded Ghent University Doctoral Scholarships 2027 for Global South Students in Belgium: 48-Month PhD Funding Opportunity",
+  "publishedAt": "2026-12-03T13:02:24+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: beca abierta a dominicanos, cierra el 2027-01-15.",
+  "oportunidad": {
+   "id": "rss-fully-funded-ghent-university-doctoral-scholarships-2027-for-global-south-studen",
+   "slug": "fully-funded-ghent-university-doctoral-scholarships-2027-for-global-south-studen",
+   "name": "Fully Funded Ghent University Doctoral Scholarships 2027 for Global South Students in Belgium",
+   "sponsor": "Ghent University in Belgium",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Artes"
+   ],
+   "levels": [
+    "doctorado"
+   ],
+   "destinations": [
+    "Bélgica"
+   ],
+   "funding": "completa",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "global south",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-15"
+   },
+   "notes": "Ghent University in Belgium is inviting applications for its prestigious Special Research Fund (BOF) Doctoral Scholarships for Candidates from the Global South 2027.",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/fully-funded-ghent-university-doctoral-scholarships-2027-for-global-south-students-in-belgium-48-month-phd-funding-opportunity/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98455",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/03/washington-center-for-equitable-growth-announces-30000-research-grants-for-early-career-scholars-apply-by-january-25-2027/",
+  "title": "Washington Center for Equitable Growth Announces $30,000 Research Grants for Early Career Scholars – Apply by January 25, 2027",
+  "publishedAt": "2026-12-03T12:35:59+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-washington-center-for-equitable-growth-announces-30-000-research-grants-for-earl",
+   "slug": "washington-center-for-equitable-growth-announces-30-000-research-grants-for-earl",
+   "name": "Washington Center for Equitable Growth Announces $30,000 Research Grants for Early Career Scholars – Apply by January 25, 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [],
+   "areas": [
+    "Periodismo",
+    "Políticas públicas",
+    "Economía",
+    "Artes"
+   ],
+   "levels": [
+    "doctorado",
+    "recien-graduado"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "estipendio",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-25"
+   },
+   "notes": "The Washington Center for Equitable Growth has announced its 2027 Early Career Research Grants , inviting eligible early career scholars at universities across the United States to apply for funding of $30,000 to support research examining the relationship between economic inequality and economic growth.",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/washington-center-for-equitable-growth-announces-30000-research-grants-for-early-career-scholars-apply-by-january-25-2027/",
+   "applyUrl": "https://wacenterforequitablegrowth.submittable.com/submit/16a3e3ec-4751-4de0-95d0-0bdf3ea95b17/2027-early-career-grants",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98491",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/03/aspen-strategy-group-rising-leaders-program-a-year-long-leadership-development-opportunity-for-emerging-foreign-policy-and-national-security-leaders/",
+  "title": "Aspen Strategy Group Rising Leaders Program: A Year-Long Leadership Development Opportunity for Emerging Foreign Policy and National Security Leaders",
+  "publishedAt": "2026-12-03T12:29:32+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos; sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-aspen-strategy-group-rising-leaders-program",
+   "slug": "aspen-strategy-group-rising-leaders-program",
+   "name": "Aspen Strategy Group Rising Leaders Program",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Políticas públicas",
+    "Negocios",
+    "Artes",
+    "Seguridad"
+   ],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The Aspen Strategy Group (ASG) Rising Leaders Program is an initiative designed to identify, develop, and connect the next generation of leaders in national security and foreign policy.",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/aspen-strategy-group-rising-leaders-program-a-year-long-leadership-development-opportunity-for-emerging-foreign-policy-and-national-security-leaders/",
+   "applyUrl": "https://aspeninstitute.tfaforms.net/5146878",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98462",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/03/eib-traineeship-2027-in-luxembourg-apply-for-a-5-month-european-investment-bank-trainee-opportunity-in-transport-and-road-infrastructure/",
+  "title": "EIB Traineeship 2027 in Luxembourg: Apply for a 5-Month European Investment Bank Trainee Opportunity in Transport and Road Infrastructure",
+  "publishedAt": "2026-12-03T09:47:17+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "No admite dominicanos (t: regular office presence at the eib headquarters target applicants: primarily nationals of european union member states academic requirement: final-year university students or candidates holding a relevant university de).",
+  "oportunidad": {
+   "id": "rss-eib-traineeship-2027-in-luxembourg",
+   "slug": "eib-traineeship-2027-in-luxembourg",
+   "name": "EIB Traineeship 2027 in Luxembourg",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Internship"
+   ],
+   "areas": [
+    "Ingeniería",
+    "Economía",
+    "Medio ambiente"
+   ],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Luxemburgo"
+   ],
+   "funding": "varia",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "t: regular office presence at the eib headquarters target applicants: primarily nationals of european union member states academic requirement: final-year university students or candidates holding a relevant university de",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-08"
+   },
+   "notes": "Are you a final-year university student or recent graduate looking to gain valuable professional experience at one of the European Union’s leading financial institutions?",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/eib-traineeship-2027-in-luxembourg-apply-for-a-5-month-european-investment-bank-trainee-opportunity-in-transport-and-road-infrastructure/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98444",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/03/columbia-journalism-school-opens-2027-2028-graduate-admissions-apply-for-graduate-journalism-programmes-at-columbia-university-in-new-york/",
+  "title": "Columbia Journalism School Opens 2027–2028 Graduate Admissions: Apply for Graduate Journalism Programmes at Columbia University in New York",
+  "publishedAt": "2026-12-03T05:42:25+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos; sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-columbia-journalism-school-opens-2027-2028-graduate-admissions",
+   "slug": "columbia-journalism-school-opens-2027-2028-graduate-admissions",
+   "name": "Columbia Journalism School Opens 2027–2028 Graduate Admissions",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Periodismo",
+    "Medio ambiente",
+    "Educación"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Introduction Aspiring journalists, media professionals, and individuals looking to advance their careers in journalism and communications have an exciting opportunity to explore graduate-level education at one of the world’s leading academic institutions.",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/columbia-journalism-school-opens-2027-2028-graduate-admissions-apply-for-graduate-journalism-programmes-at-columbia-university-in-new-york/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98439",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/03/arctic-youth-dialogue-2027-in-iceland-fully-funded-opportunity-for-young-people-aged-18-35-to-shape-the-future-of-the-arctic/",
+  "title": "Arctic Youth Dialogue 2027 in Iceland: Fully Funded Opportunity for Young People Aged 18–35 to Shape the Future of the Arctic",
+  "publishedAt": "2026-12-03T04:59:21+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa; no admite dominicanos (the 2027 edition will bring together 32 participants from across europe and the arctic states).",
+  "oportunidad": {
+   "id": "rss-arctic-youth-dialogue-2027-in-iceland",
+   "slug": "arctic-youth-dialogue-2027-in-iceland",
+   "name": "Arctic Youth Dialogue 2027 in Iceland",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [],
+   "areas": [
+    "Periodismo",
+    "Políticas públicas",
+    "Economía",
+    "Medio ambiente"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "completa",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "the 2027 edition will bring together 32 participants from across europe and the arctic states",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-08"
+   },
+   "notes": "Young people passionate about climate action, environmental sustainability, Indigenous rights, international cooperation, and youth participation in policymaking have an exciting opportunity to engage with global discussions through the Arctic Youth Dialogue 2027 .",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/arctic-youth-dialogue-2027-in-iceland-fully-funded-opportunity-for-young-people-aged-18-35-to-shape-the-future-of-the-arctic/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98431",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/",
+  "title": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internship",
+  "publishedAt": "2026-12-03T03:53:17+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: internship, premio abierta a dominicanos, cierra el 2026-12-13.",
+  "oportunidad": {
+   "id": "rss-wto-announces-2027-internship-opportunities-in-switzerland",
+   "slug": "wto-announces-2027-internship-opportunities-in-switzerland",
+   "name": "WTO Announces 2027 Internship Opportunities in Switzerland",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Internship",
+    "Premio"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Derecho",
+    "Políticas públicas",
+    "Economía"
+   ],
+   "levels": [
+    "pregrado",
+    "maestria",
+    "doctorado",
+    "profesional"
+   ],
+   "destinations": [
+    "Suiza"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "this is an important consideration for international applicants who may need to arrange suitable insurance before travelling to switzerland",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-13"
+   },
+   "notes": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internships\nThe World Trade Organization (WTO) has announced exciting internship opportunities for postgraduate students seeking to gain international professional expe",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/",
+   "applyUrl": "https://wto.wd103.myworkdayjobs.com/en-US/External/details/Internships-in-the-Intellectual-Property--Government-Procurement-and-Competition-Division_JR104483",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98426",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/03/who-call-for-early-career-professionals-in-sexual-and-reproductive-health-and-rights-2026-opportunity-for-young-professionals-aged-18-30-to-join-hrp-advisory-bodies/",
+  "title": "WHO Call for Early-Career Professionals in Sexual and Reproductive Health and Rights 2026: Opportunity for Young Professionals Aged 18–30 to Join HRP Advisory Bodies",
+  "publishedAt": "2026-12-03T02:49:58+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-who-call-for-early-career-professionals-in-sexual-and-reproductive-health-and-ri",
+   "slug": "who-call-for-early-career-professionals-in-sexual-and-reproductive-health-and-ri",
+   "name": "WHO Call for Early-Career Professionals in Sexual and Reproductive Health and Rights 2026",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Salud",
+    "Artes"
+   ],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-08"
+   },
+   "notes": "The World Health Organization (WHO), through the UNDP/UNFPA/UNICEF/WHO/World Bank Special Programme of Research, Development and Research Training in Human Reproduction (HRP), has announced a new opportunity for early-career professionals interested in sexual and reproductive health and rights (SRHR).",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/who-call-for-early-career-professionals-in-sexual-and-reproductive-health-and-rights-2026-opportunity-for-young-professionals-aged-18-30-to-join-hrp-advisory-bodies/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98384",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/03/rick-hansen-foundation-youth-leadership-summit-2027-applications-open-for-young-leaders-aged-12-19-across-canada/",
+  "title": "Rick Hansen Foundation Youth Leadership Summit 2027: Applications Open for Young Leaders Aged 12–19 Across Canada",
+  "publishedAt": "2026-12-03T02:40:45+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "No admite dominicanos (h leadership summit 2027 is an exciting opportunity for young people aged 12–19 living in canada, including young people with disabilities and allies passionate about accessibility and inclusion,).",
+  "oportunidad": {
+   "id": "rss-rick-hansen-foundation-youth-leadership-summit-2027",
+   "slug": "rick-hansen-foundation-youth-leadership-summit-2027",
+   "name": "Rick Hansen Foundation Youth Leadership Summit 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship",
+    "Conferencia"
+   ],
+   "areas": [
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "Canadá"
+   ],
+   "funding": "varia",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "h leadership summit 2027 is an exciting opportunity for young people aged 12–19 living in canada, including young people with disabilities and allies passionate about accessibility and inclusion,",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-15"
+   },
+   "notes": "The Rick Hansen Foundation Youth Leadership Summit 2027 is an exciting opportunity for young people aged 12–19 living in Canada, including young people with disabilities and allies passionate about accessibility and inclusion, to develop their leadership abilities, connect with other young changemakers, and contribute ",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/rick-hansen-foundation-youth-leadership-summit-2027-applications-open-for-young-leaders-aged-12-19-across-canada/",
+   "applyUrl": "https://secure.rickhansen.com/f/YouthLeadershipSummit2027ApplicationForm?_gl=1%2A1qtp3x6%2A_gcl_au%2AMTA3MzMyMy4xNzk2MjI5MDA0%2A_ga%2ANDg4NDAxNDIyLjE3OTYyMjkwMDQ.%2A_ga_HSVY7NQ22D%2AczE3OTYyMjkwMDQkbzEkZzEkdDE3OTYyMjk1MTckajQwJGwwJGgw",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98418",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/03/nasa-internship-programs-2027-paid-internship-opportunities-for-university-students-in-science-technology-engineering-and-other-fields/",
+  "title": "NASA Internship Programs 2027: Paid Internship Opportunities for University Students in Science, Technology, Engineering, and Other Fields",
+  "publishedAt": "2026-12-03T02:18:51+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: internship abierta a dominicanos, cierra el 2027-03-01.",
+  "oportunidad": {
+   "id": "rss-nasa-internship-programs-2027",
+   "slug": "nasa-internship-programs-2027",
+   "name": "NASA Internship Programs 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Internship"
+   ],
+   "areas": [
+    "Espacio",
+    "Ingeniería",
+    "Tecnología",
+    "Ciencias"
+   ],
+   "levels": [
+    "secundaria",
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "estipendio",
+   "citizenship": "global",
+   "citizenshipRaw": "international students who do not hold u",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-03-01"
+   },
+   "notes": "Are you a university student looking for an opportunity to gain practical work experience, develop professional skills, and contribute to some of the world’s most exciting scientific and technological projects?",
+   "url": "https://opportunitiesforyouth.org/2026/12/03/nasa-internship-programs-2027-paid-internship-opportunities-for-university-students-in-science-technology-engineering-and-other-fields/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/ij4eu-grants-for-cross-border-investigative-journalism-in-europe/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe/",
+  "title": "IJ4EU Grants for Cross-Border Investigative Journalism in Europe",
+  "publishedAt": "2026-12-04T11:06:41+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-ij4eu-grants-for-cross-border-investigative-journalism-in-europe",
+   "slug": "ij4eu-grants-for-cross-border-investigative-journalism-in-europe",
+   "name": "IJ4EU Grants for Cross-Border Investigative Journalism in Europe",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Periodismo",
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-02"
+   },
+   "notes": "The IJ4EU Investigation Support Scheme offers grants to support cross-border journalistic teams working on investigations of public interest in Europe. Managed by the International Press Institute (IPI), this scheme provides financial backing for investigative projects. The application deadline is 2 February 2027.",
+   "url": "https://www.fundsforngos.org/how-to-apply/ij4eu-grants-for-cross-border-investigative-journalism-in-europe/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/call-for-proposals-strengthening-civil-society-engagement-advocacy-and-womens-rights-movement-building-under-siarp-2-0/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/call-for-proposals-strengthening-civil-society-engagement-advocacy-and-womens-rights-movement-building-under-siarp-2-0/",
+  "title": "Call for Proposals: Strengthening Civil Society Engagement, Advocacy and Women’s Rights Movement Building under SIARP 2.0",
+  "publishedAt": "2026-12-04T11:04:27+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "Es para organizaciones, no para personas.",
+  "oportunidad": {
+   "id": "rss-strengthening-civil-society-engagement-advocacy-and-women-s-rights-movement-buil",
+   "slug": "strengthening-civil-society-engagement-advocacy-and-women-s-rights-movement-buil",
+   "name": "Strengthening Civil Society Engagement, Advocacy and Women’s Rights Movement Building under SIARP 2.0",
+   "sponsor": "United Nations Entity for Gender Equality and the Empowerment of Women (UN Women)",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The United Nations Entity for Gender Equality and the Empowerment of Women (UN Women) is inviting proposals from civil society organizations, networks, coalitions, and consortia across Africa under the Spotlight Initiative Africa Regional Programme (SIARP) 2.0.",
+   "url": "https://www.fundsforngos.org/how-to-apply/call-for-proposals-strengthening-civil-society-engagement-advocacy-and-womens-rights-movement-building-under-siarp-2-0/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/call-for-proposals-science-communication-professional-grants/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/call-for-proposals-science-communication-professional-grants/",
+  "title": "Call for Proposals: Science Communication Professional Grants",
+  "publishedAt": "2026-12-04T11:02:06+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "Es para organizaciones, no para personas.",
+  "oportunidad": {
+   "id": "rss-science-communication-professional-grants",
+   "slug": "science-communication-professional-grants",
+   "name": "Science Communication Professional Grants",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Medio ambiente",
+    "Ciencias"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-03-01"
+   },
+   "notes": "The Carlsberg Foundation invites researchers affiliated with Danish institutions to apply for the Science Communication grant. This grant supports the dissemination of basic research to non-scientific audiences, with awards up to DKK 400,000. The next application deadline is 1 March 2027, at 16:00.",
+   "url": "https://www.fundsforngos.org/how-to-apply/call-for-proposals-science-communication-professional-grants/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180757",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/04/bayer-foundation-women-entrepreneurs-award-2027/",
+  "title": "Bayer Foundation Women Entrepreneurs Award 2027 (€25,000 prize)",
+  "publishedAt": "2026-12-04T10:38:34+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-bayer-foundation-women-entrepreneurs-award-2027-25-000-prize",
+   "slug": "bayer-foundation-women-entrepreneurs-award-2027-25-000-prize",
+   "name": "Bayer Foundation Women Entrepreneurs Award 2027 (€25,000 prize)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Premio"
+   ],
+   "areas": [
+    "Negocios"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-25"
+   },
+   "notes": "Deadline: January 25, 2027 Applications are open for the Bayer Foundation Women Entrepreneurs Award 2027.",
+   "url": "https://opportunitydesk.org/2026/12/04/bayer-foundation-women-entrepreneurs-award-2027/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180744",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
+  "title": "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
+  "publishedAt": "2026-12-03T17:27:38+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "Es un boletín o una lista de varias oportunidades.",
+  "oportunidad": {
+   "id": "rss-23-job-opportunities-across-various-sectors-currently-open-december-3-2026",
+   "slug": "23-job-opportunities-across-various-sectors-currently-open-december-3-2026",
+   "name": "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Políticas públicas",
+    "Economía",
+    "Negocios"
+   ],
+   "levels": [
+    "maestria"
+   ],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement and technical assistance.",
+   "url": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180732",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/03/will-ai-take-all-our-jobs-by-2050-heres-what-the-future-of-work-may-really-look-like/",
+  "title": "Will AI Take All Our Jobs by 2050? Here’s What the Future of Work May Really Look Like",
+  "publishedAt": "2026-12-03T15:39:30+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "Es un empleo.",
+  "oportunidad": {
+   "id": "rss-will-ai-take-all-our-jobs-by-2050-here-s-what-the-future-of-work-may-really-look",
+   "slug": "will-ai-take-all-our-jobs-by-2050-here-s-what-the-future-of-work-may-really-look",
+   "name": "Will AI Take All Our Jobs by 2050? Here’s What the Future of Work May Really Look Like",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Inteligencia artificial"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Artificial intelligence is already changing the way we work. It can write reports, analyse large amounts of data, generate images, answer customer enquiries, translate languages, write computer code and automate tasks that once required hours of human effort.",
+   "url": "https://opportunitydesk.org/2026/12/03/will-ai-take-all-our-jobs-by-2050-heres-what-the-future-of-work-may-really-look-like/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180727",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/03/how-to-improve-your-appearance-and-present-yourself-with-more-confidence/",
+  "title": "How to Improve Your Appearance and Present Yourself With More Confidence",
+  "publishedAt": "2026-12-03T15:18:49+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-how-to-improve-your-appearance-and-present-yourself-with-more-confidence",
+   "slug": "how-to-improve-your-appearance-and-present-yourself-with-more-confidence",
+   "name": "How to Improve Your Appearance and Present Yourself With More Confidence",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Your appearance is not the most important thing about you, but it does influence how people first experience you. Before you speak, present your qualifications or demonstrate your skills, people often notice how you carry yourself, how well put together you look and whether your presentation fits the environment.",
+   "url": "https://opportunitydesk.org/2026/12/03/how-to-improve-your-appearance-and-present-yourself-with-more-confidence/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180709",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/03/arctic-youth-dialogue-2027/",
+  "title": "Call for Participants: Arctic Youth Dialogue 2027",
+  "publishedAt": "2026-12-03T15:00:55+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-call-for-participants",
+   "slug": "call-for-participants",
+   "name": "Call for Participants",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Políticas públicas"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-08"
+   },
+   "notes": "Deadline: December 8, 2026 Are you passionate about the Arctic? Do you want to engage in meaningful discussions with youth from Europe and the Arctic? Apply for the Arctic Youth Dialogue 2027. The Arctic Youth Dialogue is an initiative of the European Union and a deliverable under the EU Arctic policy.",
+   "url": "https://opportunitydesk.org/2026/12/03/arctic-youth-dialogue-2027/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180706",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/03/100-global-scholarships-grants-fellowships-travel-more-closing-soon-december-3-2026/",
+  "title": "100 Global Scholarships, Grants, Fellowships, Travel & More Closing Soon – December 3, 2026",
+  "publishedAt": "2026-12-03T14:43:29+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "Es un boletín o una lista de varias oportunidades.",
+  "oportunidad": {
+   "id": "rss-100-global-scholarships-grants-fellowships-travel-more-closing-soon-december-3-2",
+   "slug": "100-global-scholarships-grants-fellowships-travel-more-closing-soon-december-3-2",
+   "name": "100 Global Scholarships, Grants, Fellowships, Travel & More Closing Soon – December 3, 2026",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Beca",
+    "Fellowship"
+   ],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "1. OD Impact Challenge 2026 for Young Changemakers (Win cash prizes & more)The OD Impact Challenge 2026 for Young Changemakers (Win cash prizes & more) recognises outstanding achievement, innovation or impact in its stated field and offers financial or professional recognition to successful applicants.",
+   "url": "https://opportunitydesk.org/2026/12/03/100-global-scholarships-grants-fellowships-travel-more-closing-soon-december-3-2026/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180699",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/03/rick-hansen-foundation-youth-leadership-summit-2027/",
+  "title": "Rick Hansen Foundation Youth Leadership Summit 2027 (Funded)",
+  "publishedAt": "2026-12-03T13:53:05+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-rick-hansen-foundation-youth-leadership-summit-2027-funded",
+   "slug": "rick-hansen-foundation-youth-leadership-summit-2027-funded",
+   "name": "Rick Hansen Foundation Youth Leadership Summit 2027 (Funded)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Conferencia"
+   ],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Canadá"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-15"
+   },
+   "notes": "Deadline: January 15, 2027 Are you 12-19 and ready to make a difference? Join in a group of 40 young leaders with and without disabilities from across Canada to build your leadership skills, connect with other young people, and turn your ideas for a more accessible and inclusive world into action.",
+   "url": "https://opportunitydesk.org/2026/12/03/rick-hansen-foundation-youth-leadership-summit-2027/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180683",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/03/aws-re-start-cloud-programme-2027/",
+  "title": "AWS re/Start Cloud Programme 2027 (Fully-funded)",
+  "publishedAt": "2026-12-03T13:15:53+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-aws-re-start-cloud-programme-2027-fully-funded",
+   "slug": "aws-re-start-cloud-programme-2027-fully-funded",
+   "name": "AWS re/Start Cloud Programme 2027 (Fully-funded)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-31"
+   },
+   "notes": "Deadline: December 31, 2026 Applications are open for the AWS re/Start Cloud Programme 2027. The AWS re/Start is a free, 12-week, full time skills development program that prepares unemployed or underemployed individuals for entry-level careers in the cloud.",
+   "url": "https://opportunitydesk.org/2026/12/03/aws-re-start-cloud-programme-2027/",
+   "updatedAt": "2026-12-04"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=27928",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/kth-scholarship-in-sweden-2027/",
+  "title": "KTH Scholarship in Sweden 2027 (Study in Sweden)",
+  "publishedAt": "2026-12-04T10:31:13+00:00",
+  "fetchedAt": "2026-12-04T11:28:59+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-kth-scholarship-in-sweden-2027-study-in-sweden",
+   "slug": "kth-scholarship-in-sweden-2027-study-in-sweden",
+   "name": "KTH Scholarship in Sweden 2027 (Study in Sweden)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Tecnología"
+   ],
+   "levels": [],
+   "destinations": [
+    "Suecia"
+   ],
+   "funding": "varia",
+   "citizenship": "global",
+   "citizenshipRaw": "y of life! applications are now open for the kth scholarship 2027 in sweden for international students who wish to pursue a master’s degree",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "It’s time to study in Sweden and experience the Swedish way of life! Applications are now open for the KTH Scholarship 2027 in Sweden for international students who wish to pursue a Master’s degree. The KTH Royal Institute of Technology is a prestigious public research university located in Stockholm, Sweden.",
+   "url": "https://opportunitiescorners.com/kth-scholarship-in-sweden-2027/",
+   "updatedAt": "2026-12-04"
+  }
  }
 ]
