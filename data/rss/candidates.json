@@ -51576,5 +51576,41 @@
    "url": "https://opportunitiescorners.com/list-of-summer-programs-in-japan-2027/",
    "updatedAt": "2026-12-05"
   }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=27951",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/woven-toyota-japan-internship-2027/",
+  "title": "Woven Toyota Japan Internship 2027 (Fully Funded)",
+  "publishedAt": "2026-12-06T10:50:26+00:00",
+  "fetchedAt": "2026-12-06T19:08:31+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-woven-toyota-japan-internship-2027-fully-funded",
+   "slug": "woven-toyota-japan-internship-2027-fully-funded",
+   "name": "Woven Toyota Japan Internship 2027 (Fully Funded)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [
+    "Internship"
+   ],
+   "areas": [],
+   "levels": [
+    "doctorado"
+   ],
+   "destinations": [
+    "Japón"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "p is open to currently enrolled bachelor’s, master’s, and phd students from all around the world",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Applications are open for the Woven Toyota Japan Internship 2027. It is a Fully Funded International Internship in Japan for International and Japanese students. The Internship is open to currently enrolled Bachelor’s, Master’s, and PhD students from all around the world. The Duration of the Internship is 3 Months.",
+   "url": "https://opportunitiescorners.com/woven-toyota-japan-internship-2027/",
+   "updatedAt": "2026-12-06"
+  }
  }
 ]

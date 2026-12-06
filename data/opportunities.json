@@ -27070,39 +27070,6 @@
   "updatedAt": "2026-12-06"
  },
  {
-  "id": "poss-southeast-asia-acumen-fellowship",
-  "slug": "southeast-asia-acumen-fellowship",
-  "name": "Southeast Asia Acumen Fellowship",
-  "sponsor": "Acumen Academy",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Fellowship"
-  ],
-  "areas": [
-   "Impacto social"
-  ],
-  "levels": [
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. Desde los 18 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-06"
-  },
-  "notes": "Fellowship de Acumen Academy. Totalmente financiado. La convocatoria cierra a las 23:59 (Asia/Kuala_Lumpur); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://fellowship.acumenacademy.org/southeast-asia",
-  "applyUrl": "https://fellowship.acumenacademy.org/southeast-asia",
-  "updatedAt": "2026-12-06"
- },
- {
   "id": "poss-750-northern-ireland-youth-steering-group-fellowship",
   "slug": "750-northern-ireland-youth-steering-group-fellowship",
   "name": "£750 Northern Ireland Youth Steering Group Fellowship",
