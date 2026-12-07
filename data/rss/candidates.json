@@ -51612,5 +51612,377 @@
    "url": "https://opportunitiescorners.com/woven-toyota-japan-internship-2027/",
    "updatedAt": "2026-12-06"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98610",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/daad-in-country-in-region-scholarships-2027-for-sub-saharan-africa-masters-and-phd-funding-monthly-stipends-and-study-opportunities/",
+  "title": "DAAD In-Country/In-Region Scholarships 2027 for Sub-Saharan Africa | Master’s and PhD Funding, Monthly Stipends and Study Opportunities",
+  "publishedAt": "2026-12-07T01:39:52+00:00",
+  "fetchedAt": "2026-12-07T04:07:46+00:00",
+  "estado": "descartada",
+  "motivo": "No admite dominicanos (amme provides funding for selected master’s and phd programmes in participating african countries).",
+  "oportunidad": {
+   "id": "rss-daad-in-country-in-region-scholarships-2027-for-sub-saharan-africa-master-s-and-",
+   "slug": "daad-in-country-in-region-scholarships-2027-for-sub-saharan-africa-master-s-and-",
+   "name": "DAAD In-Country/In-Region Scholarships 2027 for Sub-Saharan Africa | Master’s and PhD Funding, Monthly Stipends and Study Opportunities",
+   "sponsor": "German Academic Exchange Service (DAAD)",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Salud",
+    "Ingeniería",
+    "Tecnología",
+    "Educación"
+   ],
+   "levels": [
+    "pregrado",
+    "maestria",
+    "doctorado",
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "estipendio",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "amme provides funding for selected master’s and phd programmes in participating african countries",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-21"
+   },
+   "notes": "The German Academic Exchange Service (DAAD) is offering scholarship opportunities through its In-Country/In-Region Scholarship Programme for Sub-Saharan Africa , supporting talented graduates and postgraduate students who wish to pursue development-related Master’s and doctoral degrees at selected universities across t",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/daad-in-country-in-region-scholarships-2027-for-sub-saharan-africa-masters-and-phd-funding-monthly-stipends-and-study-opportunities/",
+   "updatedAt": "2026-12-07"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98609",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/esade-mres-phd-in-management-sciences-2027-in-spain-fully-funded-doctoral-programme-with-12-talent-scholarships/",
+  "title": "Esade MRes/PhD in Management Sciences 2027 in Spain | Fully Funded Doctoral Programme with 12 Talent Scholarships",
+  "publishedAt": "2026-12-07T01:14:46+00:00",
+  "fetchedAt": "2026-12-07T04:07:46+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-esade-mres-phd-in-management-sciences-2027-in-spain-fully-funded-doctoral-progra",
+   "slug": "esade-mres-phd-in-management-sciences-2027-in-spain-fully-funded-doctoral-progra",
+   "name": "Esade MRes/PhD in Management Sciences 2027 in Spain | Fully Funded Doctoral Programme with 12 Talent Scholarships",
+   "sponsor": "Esade Business School",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Políticas públicas",
+    "Economía",
+    "Negocios",
+    "Medio ambiente"
+   ],
+   "levels": [
+    "maestria",
+    "doctorado",
+    "recien-graduado"
+   ],
+   "destinations": [
+    "España"
+   ],
+   "funding": "completa",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-22"
+   },
+   "notes": "Applications are now open for the September 2027 intake of the Master of Research (MRes) and PhD in Management Sciences at Esade Business School in Spain .",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/esade-mres-phd-in-management-sciences-2027-in-spain-fully-funded-doctoral-programme-with-12-talent-scholarships/",
+   "updatedAt": "2026-12-07"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98605",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/06/bloomberg-philanthropies-scholarship-2027-28-at-lse-fully-funded-executive-msc-in-cities-for-public-sector-professionals-open-to-all-nationalities/",
+  "title": "Bloomberg Philanthropies Scholarship 2027/28 at LSE: Fully Funded Executive MSc in Cities for Public Sector Professionals – Open to All Nationalities",
+  "publishedAt": "2026-12-06T20:20:04+00:00",
+  "fetchedAt": "2026-12-07T04:07:46+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados; no admite dominicanos (applicants do not need to be citizens or permanent residents of the united kingdom to meet the stated nationality eligibility condition).",
+  "oportunidad": {
+   "id": "rss-bloomberg-philanthropies-scholarship-2027-28-at-lse",
+   "slug": "bloomberg-philanthropies-scholarship-2027-28-at-lse",
+   "name": "Bloomberg Philanthropies Scholarship 2027/28 at LSE",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Economía",
+    "Ciencias"
+   ],
+   "levels": [
+    "maestria",
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "completa",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "applicants do not need to be citizens or permanent residents of the united kingdom to meet the stated nationality eligibility condition",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-03-24"
+   },
+   "notes": "Experienced public sector professionals seeking to strengthen their leadership skills, improve public services and drive meaningful change in cities and communities can apply for the Bloomberg Philanthropies Scholarship for Public Service 2027/28 at the London School of Economics and Political Science (LSE), United Kin",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/bloomberg-philanthropies-scholarship-2027-28-at-lse-fully-funded-executive-msc-in-cities-for-public-sector-professionals-open-to-all-nationalities/",
+   "updatedAt": "2026-12-07"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98599",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/06/google-student-researcher-program-2027-phd-research-opportunity-in-the-usa-with-compensation-of-118000-157000/",
+  "title": "Google Student Researcher Program 2027: PhD Research Opportunity in the USA with Compensation of $118,000–$157,000",
+  "publishedAt": "2026-12-06T19:53:09+00:00",
+  "fetchedAt": "2026-12-07T04:07:46+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-google-student-researcher-program-2027",
+   "slug": "google-student-researcher-program-2027",
+   "name": "Google Student Researcher Program 2027",
+   "sponsor": "Google",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [],
+   "areas": [
+    "Inteligencia artificial",
+    "Software",
+    "Ciencia de datos",
+    "Matemáticas"
+   ],
+   "levels": [
+    "doctorado",
+    "profesional"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "estipendio",
+   "citizenship": "global",
+   "citizenshipRaw": "even though the programme is open to international applicants in principle, the geographical requirement must be satisfied",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-07-16"
+   },
+   "notes": "Google is inviting applications for its Student Researcher Program 2027 , offering PhD students an opportunity to participate in advanced research projects across Google’s research, engineering and scientific teams.",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/google-student-researcher-program-2027-phd-research-opportunity-in-the-usa-with-compensation-of-118000-157000/",
+   "updatedAt": "2026-12-07"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98593",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/06/data-society-new-futures-fellowship-2027-earn-a-us10000-stipend-through-a-remote-ai-policy-research-fellowship/",
+  "title": "Data & Society New Futures Fellowship 2027: Earn a US$10,000 Stipend Through a Remote AI Policy Research Fellowship",
+  "publishedAt": "2026-12-06T19:15:49+00:00",
+  "fetchedAt": "2026-12-07T04:07:46+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados; no admite dominicanos (therefore, applicants based in ghana or other african countries who intend to remain outside the united states during the programme are not eligible under the publ).",
+  "oportunidad": {
+   "id": "rss-data-society-new-futures-fellowship-2027",
+   "slug": "data-society-new-futures-fellowship-2027",
+   "name": "Data & Society New Futures Fellowship 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship",
+    "Investigación"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Tecnología",
+    "Políticas públicas",
+    "Economía"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "En línea"
+   ],
+   "funding": "completa",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "therefore, applicants based in ghana or other african countries who intend to remain outside the united states during the programme are not eligible under the publ",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-15"
+   },
+   "notes": "Are you a policy professional, researcher or scholar interested in artificial intelligence, technology governance, industrial policy and the future of democratic institutions?",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/data-society-new-futures-fellowship-2027-earn-a-us10000-stipend-through-a-remote-ai-policy-research-fellowship/",
+   "applyUrl": "https://job-boards.greenhouse.io/datasocietyresearchinstitute/jobs/8949005002",
+   "updatedAt": "2026-12-07"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98589",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/06/bezos-scholars-program-2027-applications-now-open-for-young-leaders-and-educators-driving-community-change/",
+  "title": "Bezos Scholars Program 2027: Applications Now Open for Young Leaders and Educators Driving Community Change",
+  "publishedAt": "2026-12-06T13:08:09+00:00",
+  "fetchedAt": "2026-12-07T04:07:46+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-bezos-scholars-program-2027",
+   "slug": "bezos-scholars-program-2027",
+   "name": "Bezos Scholars Program 2027",
+   "sponsor": "Bezos Scholars Program 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Medio ambiente",
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-12"
+   },
+   "notes": "The Bezos Scholars Program 2027 is now accepting applications from ambitious young leaders who are passionate about making a positive difference in their communities.",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/bezos-scholars-program-2027-applications-now-open-for-young-leaders-and-educators-driving-community-change/",
+   "applyUrl": "https://apply.mykaleidoscope.com/program/BezosScholars2027",
+   "updatedAt": "2026-12-07"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98585",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/06/smartrr-civic-nigeria-2027-elections-recruitment-apply-for-community-based-focal-persons-positions-in-six-nigerian-states/",
+  "title": "SmartRR Civic Nigeria 2027 Elections Recruitment: Apply for Community-Based Focal Persons Positions in Six Nigerian States",
+  "publishedAt": "2026-12-06T12:25:42+00:00",
+  "fetchedAt": "2026-12-07T04:07:46+00:00",
+  "estado": "descartada",
+  "motivo": "Es un empleo.",
+  "oportunidad": {
+   "id": "rss-smartrr-civic-nigeria-2027-elections-recruitment",
+   "slug": "smartrr-civic-nigeria-2027-elections-recruitment",
+   "name": "SmartRR Civic Nigeria 2027 Elections Recruitment",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [],
+   "areas": [
+    "Periodismo"
+   ],
+   "levels": [],
+   "destinations": [
+    "Nigeria"
+   ],
+   "funding": "estipendio",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Introduction Are you passionate about democracy, human rights, gender equality, civic participation, community development, and the prevention of electoral violence?",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/smartrr-civic-nigeria-2027-elections-recruitment-apply-for-community-based-focal-persons-positions-in-six-nigerian-states/",
+   "applyUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfnX5mjER0E7t5gtwFsVarX64hHgkqiNtP8retARBsAqJ--uA/viewform",
+   "updatedAt": "2026-12-07"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98579",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/06/fully-funded-university-of-oxford-dphil-studentship-in-public-policy-2027-research-organisational-learning-and-adult-social-care-improvement/",
+  "title": "Fully Funded University of Oxford DPhil Studentship in Public Policy 2027: Research Organisational Learning and Adult Social Care Improvement",
+  "publishedAt": "2026-12-06T11:43:17+00:00",
+  "fetchedAt": "2026-12-07T04:07:46+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: beca abierta a dominicanos, cierra el 2027-01-08.",
+  "oportunidad": {
+   "id": "rss-fully-funded-university-of-oxford-dphil-studentship-in-public-policy-2027",
+   "slug": "fully-funded-university-of-oxford-dphil-studentship-in-public-policy-2027",
+   "name": "Fully Funded University of Oxford DPhil Studentship in Public Policy 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Salud",
+    "Políticas públicas",
+    "Economía"
+   ],
+   "levels": [
+    "maestria",
+    "doctorado"
+   ],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "whether funding is available to international applicants",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-08"
+   },
+   "notes": "Introduction Are you a postgraduate researcher with a strong quantitative research background and a passion for public policy, organisational learning, public administration, social policy, and evidence-based service improvement?",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/fully-funded-university-of-oxford-dphil-studentship-in-public-policy-2027-research-organisational-learning-and-adult-social-care-improvement/",
+   "updatedAt": "2026-12-07"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98477",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/06/smithsonian-science-education-leadership-summit-2027-apply-by-december-6-to-build-a-k-12-stem-teacher-recruitment-and-retention-coalition/",
+  "title": "Smithsonian Science Education Leadership Summit 2027: Apply by December 6 to Build a K-12 STEM Teacher Recruitment and Retention Coalition.",
+  "publishedAt": "2026-12-06T10:19:17+00:00",
+  "fetchedAt": "2026-12-07T04:07:46+00:00",
+  "estado": "descartada",
+  "motivo": "Es un empleo; ya cerró (2026-12-06).",
+  "oportunidad": {
+   "id": "rss-smithsonian-science-education-leadership-summit-2027",
+   "slug": "smithsonian-science-education-leadership-summit-2027",
+   "name": "Smithsonian Science Education Leadership Summit 2027",
+   "sponsor": "Smithsonian Science Education Center",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Conferencia"
+   ],
+   "areas": [
+    "Ciencias",
+    "Educación",
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-06"
+   },
+   "notes": "The Smithsonian Science Education Center is inviting school, district, and state leadership teams across the United States and its territories to its annual Science Education Leadership Summit , held from Friday, February 26, 2027, to Sunday, February 28, 2027, in Washington, DC .",
+   "url": "https://opportunitiesforyouth.org/2026/12/06/smithsonian-science-education-leadership-summit-2027-apply-by-december-6-to-build-a-k-12-stem-teacher-recruitment-and-retention-coalition/",
+   "updatedAt": "2026-12-07"
+  }
  }
 ]
