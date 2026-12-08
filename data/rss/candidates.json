@@ -51984,5 +51984,905 @@
    "url": "https://opportunitiesforyouth.org/2026/12/06/smithsonian-science-education-leadership-summit-2027-apply-by-december-6-to-build-a-k-12-stem-teacher-recruitment-and-retention-coalition/",
    "updatedAt": "2026-12-07"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98771",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/un-economic-commission-for-africa-eca-senior-fellowship-programme-2026-prestigious-6-9-month-fellowship-for-experienced-african-professionals-in-addis-ababa/",
+  "title": "UN Economic Commission for Africa (ECA) Senior Fellowship Programme 2026: Prestigious 6–9 Month Fellowship for Experienced African Professionals in Addis Ababa",
+  "publishedAt": "2026-12-07T21:30:21+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados; no admite dominicanos (ior fellowship programme 2026: prestigious 6–9 month fellowship for experienced african professionals in addis ababa).",
+  "oportunidad": {
+   "id": "rss-un-economic-commission-for-africa-eca-senior-fellowship-programme-2026",
+   "slug": "un-economic-commission-for-africa-eca-senior-fellowship-programme-2026",
+   "name": "UN Economic Commission for Africa (ECA) Senior Fellowship Programme 2026",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Políticas públicas",
+    "Economía",
+    "Medio ambiente"
+   ],
+   "levels": [
+    "doctorado",
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "ior fellowship programme 2026: prestigious 6–9 month fellowship for experienced african professionals in addis ababa",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-09"
+   },
+   "notes": "The United Nations Economic Commission for Africa (ECA) has announced the Senior Fellowship Programme 2026, an exciting opportunity for distinguished African scholars, academics, researchers, and experienced policy practitioners to contribute their expertise to Africa’s economic and social transformation.",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/un-economic-commission-for-africa-eca-senior-fellowship-programme-2026-prestigious-6-9-month-fellowship-for-experienced-african-professionals-in-addis-ababa/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98722",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/girls-who-code-pathways-spring-2027-apply-for-a-free-7-week-online-coding-programme-in-data-science-artificial-intelligence-web-development-cybersecurity-and-game-design/",
+  "title": "Girls Who Code Pathways Spring 2027: Apply for a FREE 7-Week Online Coding Programme in Data Science, Artificial Intelligence, Web Development, Cybersecurity and Game Design",
+  "publishedAt": "2026-12-07T19:22:25+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa; ya cerró (2026-10-30).",
+  "oportunidad": {
+   "id": "rss-girls-who-code-pathways-spring-2027",
+   "slug": "girls-who-code-pathways-spring-2027",
+   "name": "Girls Who Code Pathways Spring 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [],
+   "areas": [
+    "Inteligencia artificial",
+    "Software",
+    "Ciencia de datos",
+    "Tecnología"
+   ],
+   "levels": [
+    "secundaria"
+   ],
+   "destinations": [
+    "En línea"
+   ],
+   "funding": "con-costo",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-10-30"
+   },
+   "notes": "Are you a high school girl or non-binary student interested in technology, computer programming, artificial intelligence, or digital innovation? Would you like to develop valuable computer science skills, explore different areas of technology, and connect with other young people who share similar interests?",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/girls-who-code-pathways-spring-2027-apply-for-a-free-7-week-online-coding-programme-in-data-science-artificial-intelligence-web-development-cybersecurity-and-game-design/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98748",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/stanford-king-center-predoctoral-research-fellowship-2027-2029-fully-funded-two-year-research-opportunity-in-global-development-usa/",
+  "title": "Stanford King Center Predoctoral Research Fellowship 2027–2029: Fully Funded Two-Year Research Opportunity in Global Development, USA",
+  "publishedAt": "2026-12-07T19:15:34+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: beca, fellowship, investigación abierta a dominicanos, cierra el 2027-01-04.",
+  "oportunidad": {
+   "id": "rss-stanford-king-center-predoctoral-research-fellowship-2027-2029",
+   "slug": "stanford-king-center-predoctoral-research-fellowship-2027-2029",
+   "name": "Stanford King Center Predoctoral Research Fellowship 2027–2029",
+   "sponsor": "Stanford King Center on Global Development Predoctoral Research Fellows Program",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca",
+    "Fellowship",
+    "Investigación"
+   ],
+   "areas": [
+    "Salud",
+    "Artes"
+   ],
+   "levels": [
+    "pregrado",
+    "maestria",
+    "doctorado",
+    "recien-graduado"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "international applicants may also receive support in obtaining a j-1 research scholar visa",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-04"
+   },
+   "notes": "The Stanford King Center on Global Development Predoctoral Research Fellows Program is accepting applications for its 2027–2029 fellowship cycle.",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/stanford-king-center-predoctoral-research-fellowship-2027-2029-fully-funded-two-year-research-opportunity-in-global-development-usa/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98739",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/university-of-chinese-academy-of-sciences-ucas-scholarships-2027-in-china-fully-funded-masters-and-phd-scholarships-for-international-students/",
+  "title": "University of Chinese Academy of Sciences (UCAS) Scholarships 2027 in China – Fully Funded Master’s and PhD Scholarships for International Students",
+  "publishedAt": "2026-12-07T18:57:42+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: beca abierta a dominicanos, cierra el 2027-04-15.",
+  "oportunidad": {
+   "id": "rss-university-of-chinese-academy-of-sciences-ucas-scholarships-2027-in-china-fully-",
+   "slug": "university-of-chinese-academy-of-sciences-ucas-scholarships-2027-in-china-fully-",
+   "name": "University of Chinese Academy of Sciences (UCAS) Scholarships 2027 in China – Fully Funded Master’s and PhD Scholarships for International Students",
+   "sponsor": "The university",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Salud",
+    "Software",
+    "Ingeniería",
+    "Tecnología"
+   ],
+   "levels": [
+    "maestria",
+    "doctorado"
+   ],
+   "destinations": [
+    "China"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "as) scholarships 2027 in china – fully funded master’s and phd scholarships for international students",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-04-15"
+   },
+   "notes": "International students seeking fully funded postgraduate study opportunities in China can now explore the University of Chinese Academy of Sciences (UCAS) Scholarships 2027 .",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/university-of-chinese-academy-of-sciences-ucas-scholarships-2027-in-china-fully-funded-masters-and-phd-scholarships-for-international-students/",
+   "applyUrl": "https://english.ucas.ac.cn/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98736",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/student-energy-youth-climate-corps-2026-paid-climate-and-clean-energy-job-opportunities-for-young-people-in-canada-up-to-13000-in-wage-support/",
+  "title": "Student Energy Youth Climate Corps 2026: Paid Climate and Clean Energy Job Opportunities for Young People in Canada – Up to $13,000 in Wage Support",
+  "publishedAt": "2026-12-07T18:54:22+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "Es un empleo.",
+  "oportunidad": {
+   "id": "rss-student-energy-youth-climate-corps-2026",
+   "slug": "student-energy-youth-climate-corps-2026",
+   "name": "Student Energy Youth Climate Corps 2026",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [],
+   "areas": [
+    "Medio ambiente",
+    "Artes"
+   ],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Canadá"
+   ],
+   "funding": "estipendio",
+   "citizenship": "global",
+   "citizenshipRaw": "international applicants who do not hold one of these statuses should not assume that they qualify simply because they are b",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Are you a young professional interested in climate action, renewable energy, sustainability, and the global transition toward clean energy?",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/student-energy-youth-climate-corps-2026-paid-climate-and-clean-energy-job-opportunities-for-young-people-in-canada-up-to-13000-in-wage-support/",
+   "applyUrl": "http://linkd.se/ycc_employerapplication",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98727",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/microsoft-senior-program-manager-intern-program-innovation-2026-high-level-career-opportunity-in-the-united-states/",
+  "title": "Microsoft Senior Program Manager, Intern Program Innovation 2026: High-Level Career Opportunity in the United States",
+  "publishedAt": "2026-12-07T18:40:11+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos; sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-microsoft-senior-program-manager-intern-program-innovation-2026",
+   "slug": "microsoft-senior-program-manager-intern-program-innovation-2026",
+   "name": "Microsoft Senior Program Manager, Intern Program Innovation 2026",
+   "sponsor": "Microsoft",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Internship"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Tecnología",
+    "Negocios",
+    "Artes"
+   ],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "estipendio",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Microsoft is inviting experienced professionals to apply for the Senior Program Manager, Intern Program Innovation position in Redmond, Washington, United States.",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/microsoft-senior-program-manager-intern-program-innovation-2026-high-level-career-opportunity-in-the-united-states/",
+   "applyUrl": "https://apply.careers.microsoft.com/careers/apply?pid=1970393557075895&amp%3Bdomain=microsoft.com&amp%3Bhl=en&amp%3Bvisitor_id=linkedin",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98718",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/young-scholars-fellowship-on-religion-and-the-rule-of-law-2027-at-oxford-an-international-academic-opportunity-for-graduate-students-faculty-and-government-official/",
+  "title": "Young Scholars Fellowship on Religion and the Rule of Law 2027 at Oxford: An International Academic Opportunity for Graduate Students, Faculty and Government Official",
+  "publishedAt": "2026-12-07T18:22:43+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos; sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-young-scholars-fellowship-on-religion-and-the-rule-of-law-2027-at-oxford",
+   "slug": "young-scholars-fellowship-on-religion-and-the-rule-of-law-2027-at-oxford",
+   "name": "Young Scholars Fellowship on Religion and the Rule of Law 2027 at Oxford",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship",
+    "Premio"
+   ],
+   "areas": [
+    "Derecho",
+    "Políticas públicas",
+    "Educación",
+    "Artes"
+   ],
+   "levels": [
+    "maestria",
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "con-costo",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Are you a graduate student, university faculty member or government official interested in the relationship between religion, law, human rights and governance?",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/young-scholars-fellowship-on-religion-and-the-rule-of-law-2027-at-oxford-an-international-academic-opportunity-for-graduate-students-faculty-and-government-official/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98716",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/cambridge-climate-challenge-2027-win-a-share-of-10000-while-turning-climate-innovation-ideas-into-real-world-impact/",
+  "title": "Cambridge Climate Challenge 2027: Win a Share of £10,000 While Turning Climate Innovation Ideas into Real-World Impact",
+  "publishedAt": "2026-12-07T18:09:38+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-cambridge-climate-challenge-2027",
+   "slug": "cambridge-climate-challenge-2027",
+   "name": "Cambridge Climate Challenge 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Premio"
+   ],
+   "areas": [
+    "Negocios",
+    "Medio ambiente",
+    "Artes"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-21"
+   },
+   "notes": "As climate change, biodiversity loss, and sustainability challenges continue to shape the future of societies and economies worldwide, there has never been a greater need for innovative thinkers capable of developing practical solutions.",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/cambridge-climate-challenge-2027-win-a-share-of-10000-while-turning-climate-innovation-ideas-into-real-world-impact/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98709",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/cambridge-digital-minds-fellowship-2027-in-the-united-kingdom-earn-1000-weekly-receive-research-mentorship-and-explore-the-future-of-artificial-intelligence/",
+  "title": "Cambridge Digital Minds Fellowship 2027 in the United Kingdom: Earn £1,000 Weekly, Receive Research Mentorship and Explore the Future of Artificial Intelligence",
+  "publishedAt": "2026-12-07T17:26:44+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-cambridge-digital-minds-fellowship-2027-in-the-united-kingdom",
+   "slug": "cambridge-digital-minds-fellowship-2027-in-the-united-kingdom",
+   "name": "Cambridge Digital Minds Fellowship 2027 in the United Kingdom",
+   "sponsor": "Cambridge Digital Minds Fellowship 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Derecho",
+    "Políticas públicas",
+    "Artes"
+   ],
+   "levels": [
+    "maestria",
+    "doctorado",
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "applicants who are based outside cambridge, including international applicants, should pay attention to the relocation arrangements and eligibility conditions when preparing thei",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-31"
+   },
+   "notes": "The Cambridge Digital Minds Fellowship 2027 is now accepting applications from talented researchers, academics, professionals, and individuals interested in exploring some of the most important questions surrounding artificial intelligence (AI), digital consciousness, AI welfare, ethics, governance, and the future rela",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/cambridge-digital-minds-fellowship-2027-in-the-united-kingdom-earn-1000-weekly-receive-research-mentorship-and-explore-the-future-of-artificial-intelligence/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=98701",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/07/university-of-galway-government-of-ireland-phd-scholarships-2027-fully-funded-doctoral-scholarships-in-ireland-with-e25000-annual-stipend-full-tuition-fee-waiver-and-research-funding/",
+  "title": "University of Galway Government of Ireland PhD Scholarships 2027: Fully Funded Doctoral Scholarships in Ireland with €25,000 Annual Stipend, Full Tuition Fee Waiver and Research Funding",
+  "publishedAt": "2026-12-07T16:18:53+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "Ya cerró (2026-12-02).",
+  "oportunidad": {
+   "id": "rss-university-of-galway-government-of-ireland-phd-scholarships-2027",
+   "slug": "university-of-galway-government-of-ireland-phd-scholarships-2027",
+   "name": "University of Galway Government of Ireland PhD Scholarships 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Salud",
+    "Inteligencia artificial",
+    "Tecnología",
+    "Políticas públicas"
+   ],
+   "levels": [
+    "pregrado",
+    "maestria",
+    "doctorado"
+   ],
+   "destinations": [
+    "Irlanda"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "p programme is designed to attract exceptional research talent from ireland and around the world, supporting ambitious researchers who want to generate new knowledge, address global and societal c",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-02"
+   },
+   "notes": "The University of Galway Government of Ireland Scholarships 2027 offer an exceptional opportunity for outstanding domestic and international graduates to pursue a fully funded PhD in Ireland.",
+   "url": "https://opportunitiesforyouth.org/2026/12/07/university-of-galway-government-of-ireland-phd-scholarships-2027-fully-funded-doctoral-scholarships-in-ireland-with-e25000-annual-stipend-full-tuition-fee-waiver-and-research-funding/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/submit-applications-for-annual-activity-grant-canada/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/submit-applications-for-annual-activity-grant-canada/",
+  "title": "Submit Applications for Annual Activity Grant (Canada)",
+  "publishedAt": "2026-12-07T06:39:39+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-submit-applications-for-annual-activity-grant-canada",
+   "slug": "submit-applications-for-annual-activity-grant-canada",
+   "name": "Submit Applications for Annual Activity Grant (Canada)",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Medio ambiente",
+    "Seguridad"
+   ],
+   "levels": [],
+   "destinations": [
+    "Canadá"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The City of Regina’s Social Development Grants aim to support organizations that contribute to the city’s social development objectives. These grants provide financial assistance to initiatives advancing reconciliation, anti-racism, food security, community safety, and more.",
+   "url": "https://www.fundsforngos.org/how-to-apply/submit-applications-for-annual-activity-grant-canada/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/open-call-for-hosting-grant-program-canada/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/open-call-for-hosting-grant-program-canada/",
+  "title": "Open Call for Hosting Grant Program (Canada)",
+  "publishedAt": "2026-12-07T06:38:56+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-open-call-for-hosting-grant-program-canada",
+   "slug": "open-call-for-hosting-grant-program-canada",
+   "name": "Open Call for Hosting Grant Program (Canada)",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Salud",
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "Canadá"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The City of Regina offers Sport & Recreation Grants to support community organizations in achieving the city’s objectives related to sports and recreation. These grants aim to increase accessibility, support equity-deserving groups, promote healthy lifestyles, and align with the Truth & Reconciliation Calls to Action.",
+   "url": "https://www.fundsforngos.org/how-to-apply/open-call-for-hosting-grant-program-canada/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/call-for-applications-new-initiative-grant-canada/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/call-for-applications-new-initiative-grant-canada/",
+  "title": "Call for Applications: New Initiative Grant (Canada)",
+  "publishedAt": "2026-12-07T06:38:16+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-new-initiative-grant-canada",
+   "slug": "new-initiative-grant-canada",
+   "name": "New Initiative Grant (Canada)",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Salud",
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "Canadá"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-04"
+   },
+   "notes": "The City of Regina offers Sport & Recreation Grants to support community organizations that align with the city’s objectives in promoting sports and recreational activities. The grants aim to increase accessibility, support equity-deserving groups, and promote healthy lifestyles.",
+   "url": "https://www.fundsforngos.org/how-to-apply/call-for-applications-new-initiative-grant-canada/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180826",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
+  "title": "Cambridge Digital Minds Fellowship 2027 (Funded)",
+  "publishedAt": "2026-12-07T13:59:55+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-cambridge-digital-minds-fellowship-2027-funded",
+   "slug": "cambridge-digital-minds-fellowship-2027-funded",
+   "name": "Cambridge Digital Minds Fellowship 2027 (Funded)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Inteligencia artificial"
+   ],
+   "levels": [],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-31"
+   },
+   "notes": "Deadline: January 31, 2027 Applications are open for the Cambridge Digital Minds Fellowship 2027. Cambridge Digital Minds is a research group at the University of Cambridge, led by Lucius Caviola.",
+   "url": "https://opportunitydesk.org/2026/12/07/cambridge-digital-minds-fellowship-2027/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180822",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/07/claude-ake-visiting-chair-2027/",
+  "title": "Call for Applications: Claude Ake Visiting Chair 2027 (up to 30,000 SEK)",
+  "publishedAt": "2026-12-07T08:06:10+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-claude-ake-visiting-chair-2027-up-to-30-000-sek",
+   "slug": "claude-ake-visiting-chair-2027-up-to-30-000-sek",
+   "name": "Claude Ake Visiting Chair 2027 (up to 30,000 SEK)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Economía",
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-01"
+   },
+   "notes": "Deadline: February 1, 2027 Applications are open for the Claude Ake Visiting Chair 2027. The Claude Ake Visiting Chair is designed for social scientists from African universities who champion social justice and specialise in areas such as war, peace, conflict resolution, human rights, democracy and development.",
+   "url": "https://opportunitydesk.org/2026/12/07/claude-ake-visiting-chair-2027/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180817",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/07/seme-city-next-impact-program-2027/",
+  "title": "Sèmè City NEXT IMPACT Program 2027 (up to $7,000)",
+  "publishedAt": "2026-12-07T07:49:13+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-seme-city-next-impact-program-2027-up-to-7-000",
+   "slug": "seme-city-next-impact-program-2027-up-to-7-000",
+   "name": "Sèmè City NEXT IMPACT Program 2027 (up to $7,000)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Negocios"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-15"
+   },
+   "notes": "Deadline: December 15, 2026 Do you have an innovative idea and want to turn it into a viable entrepreneurial project? Apply now for the Sèmè City NEXT IMPACT Program 2027.",
+   "url": "https://opportunitydesk.org/2026/12/07/seme-city-next-impact-program-2027/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180827",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
+  "title": "OpenAI Foundation Fellowship 2027",
+  "publishedAt": "2026-12-07T07:43:00+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-openai-foundation-fellowship-2027",
+   "slug": "openai-foundation-fellowship-2027",
+   "name": "OpenAI Foundation Fellowship 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Software",
+    "Ingeniería"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "estipendio",
+   "citizenship": "global",
+   "citizenshipRaw": "ship connecting engineers with leading nonprofits using ai to serve communities around the world",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-06"
+   },
+   "notes": "Deadline: January 6, 2027 Applications for the OpenAI Foundation Fellowship 2027 are now open. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits using AI to serve communities around the world.",
+   "url": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180816",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/07/4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize-2027/",
+  "title": "4th Rebecca H. Rhodes African Inclusive Literacy Research Prize 2027 ($5,000 prize)",
+  "publishedAt": "2026-12-07T07:35:35+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize-2027-5-000-prize",
+   "slug": "4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize-2027-5-000-prize",
+   "name": "4th Rebecca H. Rhodes African Inclusive Literacy Research Prize 2027 ($5,000 prize)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Premio"
+   ],
+   "areas": [
+    "Educación"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-14"
+   },
+   "notes": "Deadline: February 14, 2027 Applications are open for the 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize 2027. ADEA and the Comparative and International Education Society (CIES) invite African scholars and practitioners to apply for the 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize.",
+   "url": "https://opportunitydesk.org/2026/12/07/4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize-2027/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180809",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/07/african-migration-health-policy-dialogue-and-training-workshop-2027/",
+  "title": "African Migration & Health Policy Dialogue and Training Workshop 2027 (Funded)",
+  "publishedAt": "2026-12-07T05:58:53+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-african-migration-health-policy-dialogue-and-training-workshop-2027-funded",
+   "slug": "african-migration-health-policy-dialogue-and-training-workshop-2027-funded",
+   "name": "African Migration & Health Policy Dialogue and Training Workshop 2027 (Funded)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Salud",
+    "Políticas públicas",
+    "Migración"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-30"
+   },
+   "notes": "Deadline: December 30, 2026 Applications are open for the African Migration & Health Policy Dialogue and Training Workshop 2027.",
+   "url": "https://opportunitydesk.org/2026/12/07/african-migration-health-policy-dialogue-and-training-workshop-2027/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180803",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/07/google-play-x-unity-game-developer-training-program-2027/",
+  "title": "Google Play x Unity Game Developer Training Program 2027",
+  "publishedAt": "2026-12-07T05:47:08+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-google-play-x-unity-game-developer-training-program-2027",
+   "slug": "google-play-x-unity-game-developer-training-program-2027",
+   "name": "Google Play x Unity Game Developer Training Program 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-13"
+   },
+   "notes": "Deadline: December 13, 2026 Applications are open for the Google Play x Unity Game Developer Training Program 2027. This is a structured learning program designed to help learners build practical game development skills and work towards a Unity Certified Associate certification.",
+   "url": "https://opportunitydesk.org/2026/12/07/google-play-x-unity-game-developer-training-program-2027/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180802",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027/",
+  "title": "WIPO Young Experts Program (YEP) 2027 (Funded)",
+  "publishedAt": "2026-12-07T05:35:17+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-wipo-young-experts-program-yep-2027-funded",
+   "slug": "wipo-young-experts-program-yep-2027-funded",
+   "name": "WIPO Young Experts Program (YEP) 2027 (Funded)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Medio ambiente"
+   ],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-17"
+   },
+   "notes": "Deadline: December 17, 2026 Applications are open for the WIPO Young Experts Program (YEP) 2027.",
+   "url": "https://opportunitydesk.org/2026/12/07/wipo-young-experts-program-2027/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://www.scholars4dev.com/?p=31429",
+  "feed": "Scholars4Dev",
+  "link": "https://www.scholars4dev.com/new-scholarships-in-australia-korea-denmark-and-the-commonwealth/",
+  "title": "New Scholarships in Australia, Korea, Denmark and the Commonwealth",
+  "publishedAt": "2026-12-07T10:01:00+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "descartada",
+  "motivo": "Ya cerró (2026-12-07).",
+  "oportunidad": {
+   "id": "rss-new-scholarships-in-australia-korea-denmark-and-the-commonwealth",
+   "slug": "new-scholarships-in-australia-korea-denmark-and-the-commonwealth",
+   "name": "New Scholarships in Australia, Korea, Denmark and the Commonwealth",
+   "source": "rss",
+   "sourceName": "Scholars4Dev",
+   "types": [
+    "Beca"
+   ],
+   "areas": [],
+   "levels": [
+    "pregrado",
+    "maestria",
+    "doctorado"
+   ],
+   "destinations": [
+    "Australia",
+    "Corea del Sur",
+    "Dinamarca"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "sponsored start dates several each year top 10+ scholarships in australia for international students scholarship list 12 scholarships from the australian government and australian universities, from f",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-07"
+   },
+   "notes": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Bachelors/Masters/PhD Degree. Study online with UK university partners. Several start dates each year.",
+   "url": "https://www.scholars4dev.com/new-scholarships-in-australia-korea-denmark-and-the-commonwealth/",
+   "updatedAt": "2026-12-08"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=27954",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/kindling-global-summit-2027/",
+  "title": "KINDLING Global Summit 2027 in Malaysia (Fully Funded)",
+  "publishedAt": "2026-12-07T16:23:49+00:00",
+  "fetchedAt": "2026-12-08T00:24:47+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-kindling-global-summit-2027-in-malaysia-fully-funded",
+   "slug": "kindling-global-summit-2027-in-malaysia-fully-funded",
+   "name": "KINDLING Global Summit 2027 in Malaysia (Fully Funded)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [
+    "Conferencia"
+   ],
+   "areas": [
+    "Negocios"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "reneurs, university students, community changemakers, and aspiring leaders from around the world for four days of leadership development, mentorship, networking, and collaborative projects",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Applications are now open for the KINDLING Global Summit 2027 in Malaysia.",
+   "url": "https://opportunitiescorners.com/kindling-global-summit-2027/",
+   "updatedAt": "2026-12-08"
+  }
  }
 ]
