@@ -27042,72 +27042,65 @@
   "updatedAt": "2026-12-08"
  },
  {
-  "id": "poss-1-million-1954-project-luminary-award",
-  "slug": "1-million-1954-project-luminary-award",
-  "name": "$1 Million 1954 Project Luminary Award",
-  "sponsor": "The CAFE Group (The 1954 Project)",
-  "source": "financiamiento",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "id": "rss-university-of-bonn-stibet-degree-completion-scholarship-2027-for-international-s",
+  "slug": "university-of-bonn-stibet-degree-completion-scholarship-2027-for-international-s",
+  "name": "University of Bonn STIBET Degree Completion Scholarship 2027 for International Students in Germany",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
   "types": [
-   "Fondos"
+   "Beca"
   ],
   "areas": [
-   "Impacto social"
+   "Educación",
+   "Artes"
   ],
   "levels": [
+   "secundaria",
    "pregrado",
-   "recien-graduado",
-   "profesional"
+   "maestria",
+   "doctorado"
   ],
   "destinations": [
-   "Estados Unidos"
+   "Alemania"
   ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "funding": "estipendio",
+  "citizenship": "global",
+  "citizenshipRaw": "university of bonn stibet degree completion scholarship 2027 for international students in germany",
   "deadline": {
    "kind": "exacta",
-   "date": "2026-12-08"
+   "date": "2027-01-31"
   },
-  "notes": "Fondos de The CAFE Group (The 1954 Project). Totalmente financiado. La convocatoria cierra a las 23:59 (America/Chicago); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://www.thecafe.org/programs/the-1954-project/1954-luminary-application",
-  "applyUrl": "https://www.thecafe.org/programs/the-1954-project/1954-luminary-application",
+  "notes": "International students pursuing undergraduate or postgraduate degrees at the University of Bonn in Germany have an opportunity to apply for the STIBET Degree Completion Scholarship , a financial support programme designed to help students experiencing financial hardship complete their academic programmes.",
+  "url": "https://opportunitiesforyouth.org/2026/12/08/university-of-bonn-stibet-degree-completion-scholarship-2027-for-international-students-in-germany/",
   "updatedAt": "2026-12-08"
  },
  {
-  "id": "poss-10-000-small-business-digital-ready-grant",
-  "slug": "10-000-small-business-digital-ready-grant",
-  "name": "$10,000 Small Business Digital Ready Grant",
-  "sponsor": "Verizon",
-  "source": "financiamiento",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "id": "rss-university-of-nottingham-developing-solutions-masters-scholarship-2027-2028",
+  "slug": "university-of-nottingham-developing-solutions-masters-scholarship-2027-2028",
+  "name": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
+  "source": "rss",
+  "sourceName": "Opportunity Desk",
   "types": [
-   "Fondos"
+   "Beca"
   ],
   "areas": [
-   "Tecnología",
-   "Emprendimiento"
+   "Artes"
   ],
   "levels": [
-   "pregrado",
-   "recien-graduado",
-   "profesional"
+   "maestria"
   ],
   "destinations": [
-   "Estados Unidos"
+   "Mundial"
   ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para Estados Unidos. Desde los 18 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "funding": "varia",
+  "citizenship": "global",
+  "citizenshipRaw": "this scholarship programme is designed for international students who want to make a difference to [",
   "deadline": {
    "kind": "exacta",
-   "date": "2026-12-08"
+   "date": "2027-04-14"
   },
-  "notes": "Fondos de Verizon. Totalmente financiado. La convocatoria cierra a las 23:59 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://digitalready.verizonwireless.com/funding/details",
-  "applyUrl": "https://digitalready.verizonwireless.com/funding/details",
+  "notes": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028. Developing Solutions is University of Nottingham’s flagship master’s scholarship, founded in 2001, for students from African, South Asian, and other selected Commonwealth countries.",
+  "url": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
   "updatedAt": "2026-12-08"
  },
  {
@@ -27175,75 +27168,6 @@
   "notes": "Fellowship de ifa (Institut für Auslandsbeziehungen). Totalmente financiado. La convocatoria cierra a las 23:59 (Europe/Berlin); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://www.ifa.de/en/funding/ccp-fellowships/",
   "applyUrl": "https://www.ifa.de/en/funding/ccp-fellowships/",
-  "updatedAt": "2026-12-08"
- },
- {
-  "id": "poss-up-to-2m-nexa-lighthouse-climate-health-grant",
-  "slug": "up-to-2m-nexa-lighthouse-climate-health-grant",
-  "name": "Up to $2M Nexa Lighthouse Climate Health Grant",
-  "sponsor": "Grand Challenges Canada",
-  "source": "financiamiento",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Fondos"
-  ],
-  "areas": [
-   "Clima",
-   "Salud"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-08"
-  },
-  "notes": "Fondos de Grand Challenges Canada. Totalmente financiado. La convocatoria cierra a las 14:00 (America/Toronto); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/",
-  "applyUrl": "https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/",
-  "updatedAt": "2026-12-08"
- },
- {
-  "id": "poss-up-to-100-000-bestlife2030-biodiversity-grant",
-  "slug": "up-to-100-000-bestlife2030-biodiversity-grant",
-  "name": "Up to €100,000 BESTLIFE2030 Biodiversity Grant",
-  "sponsor": "IUCN (International Union for Conservation of Nature), coordinator of BESTLIFE2030, co-funded by the European Union LIFE Programme",
-  "source": "financiamiento",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Fondos"
-  ],
-  "areas": [
-   "Medio ambiente"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-08"
-  },
-  "notes": "Fondos de IUCN (International Union for Conservation of Nature), coordinator of BESTLIFE2030, co-funded by the European Union LIFE Programme. Totalmente financiado. La convocatoria cierra a las 14:00 (Europe/Brussels); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://bestlife2030.org/applicants/",
-  "applyUrl": "https://bestlife2030.org/applicants/",
   "updatedAt": "2026-12-08"
  },
  {
