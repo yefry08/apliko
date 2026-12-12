@@ -55819,5 +55819,186 @@
    "url": "https://opportunitiescorners.com/yef-turkiye-2027/",
    "updatedAt": "2026-12-11"
   }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180965",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/11/international-transport-forum-young-researcher-award-2027/",
+  "title": "International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize)",
+  "publishedAt": "2026-12-11T04:36:46+00:00",
+  "fetchedAt": "2026-12-12T04:02:16+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-international-transport-forum-young-researcher-award-2027-eur-5-000-prize",
+   "slug": "international-transport-forum-young-researcher-award-2027-eur-5-000-prize",
+   "name": "International Transport Forum Young Researcher Award 2027 (EUR 5,000 prize)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Premio",
+    "Conferencia"
+   ],
+   "areas": [
+    "Políticas públicas"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-03-01"
+   },
+   "notes": "Deadline: March 1, 2027 Applications for the International Transport Forum Young Researcher Award 2027 are now open.",
+   "url": "https://opportunitydesk.org/2026/12/11/international-transport-forum-young-researcher-award-2027/",
+   "updatedAt": "2026-12-12"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180960",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/11/un-ohchr-third-youth-human-rights-challenge-2026/",
+  "title": "United Nations OHCHR Third Youth Human Rights Challenge 2026",
+  "publishedAt": "2026-12-11T04:20:58+00:00",
+  "fetchedAt": "2026-12-12T04:02:16+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-united-nations-ohchr-third-youth-human-rights-challenge-2026",
+   "slug": "united-nations-ohchr-third-youth-human-rights-challenge-2026",
+   "name": "United Nations OHCHR Third Youth Human Rights Challenge 2026",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Premio"
+   ],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-31"
+   },
+   "notes": "Deadline: December 31, 2026 Applications are open for the United Nations OHCHR Third Youth Human Rights Challenge 2026.",
+   "url": "https://opportunitydesk.org/2026/12/11/un-ohchr-third-youth-human-rights-challenge-2026/",
+   "updatedAt": "2026-12-12"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=180966",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/11/institute-for-economics-peace-ambassadors-program-2027/",
+  "title": "Institute for Economics & Peace Ambassadors Program 2027",
+  "publishedAt": "2026-12-11T03:21:00+00:00",
+  "fetchedAt": "2026-12-12T04:02:16+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-institute-for-economics-peace-ambassadors-program-2027",
+   "slug": "institute-for-economics-peace-ambassadors-program-2027",
+   "name": "Institute for Economics & Peace Ambassadors Program 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Economía"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Deadline: Ongoing Applications for the Institute for Economics & Peace Ambassadors Program 2027 are open.",
+   "url": "https://opportunitydesk.org/2026/12/11/institute-for-economics-peace-ambassadors-program-2027/",
+   "updatedAt": "2026-12-12"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=27994",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/young-economic-forum-2027-in-dubai/",
+  "title": "Young Economic Forum 2027 in Dubai (Fully Funded)",
+  "publishedAt": "2026-12-11T15:23:09+00:00",
+  "fetchedAt": "2026-12-12T04:02:16+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-young-economic-forum-2027-in-dubai-fully-funded",
+   "slug": "young-economic-forum-2027-in-dubai-fully-funded",
+   "name": "Young Economic Forum 2027 in Dubai (Fully Funded)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [
+    "Conferencia"
+   ],
+   "areas": [
+    "Políticas públicas",
+    "Economía"
+   ],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Emiratos Árabes Unidos"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "leaders, university students, young professionals, and future policymakers from around the world",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Applications are now open for the Young Economic Forum Dubai 2027 (YEF Dubai 2027), an international gathering bringing together emerging leaders, university students, young professionals, and future policymakers from around the world.",
+   "url": "https://opportunitiescorners.com/young-economic-forum-2027-in-dubai/",
+   "updatedAt": "2026-12-12"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=27991",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/woods-hole-summer-student-fellowship-2027/",
+  "title": "Woods Hole Summer Student Fellowship 2027 USA (Fully Funded)",
+  "publishedAt": "2026-12-11T11:00:54+00:00",
+  "fetchedAt": "2026-12-12T04:02:16+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-woods-hole-summer-student-fellowship-2027-usa-fully-funded",
+   "slug": "woods-hole-summer-student-fellowship-2027-usa-fully-funded",
+   "name": "Woods Hole Summer Student Fellowship 2027 USA (Fully Funded)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [
+    "Fellowship",
+    "Internship"
+   ],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "internship is a fully funded 10-week internship for international students from all countries",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Applications are now open for the Woods Hole Summer Student Fellowship 2027 in the USA. The Woods Hole Summer Internship is a fully funded 10-week internship for international students from all countries. Each year, Woods Hole selects 25-30 students.",
+   "url": "https://opportunitiescorners.com/woods-hole-summer-student-fellowship-2027/",
+   "updatedAt": "2026-12-12"
+  }
  }
 ]
