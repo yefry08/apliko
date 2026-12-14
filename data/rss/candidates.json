@@ -57011,5 +57011,204 @@
    "url": "https://spacegeneration.org/sgac-is-looking-for-a-executive-secretary",
    "updatedAt": "2026-12-13"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=99341",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/13/lund-university-phd-positions-in-political-science-and-sustainability-science-2027-fully-funded-4-year-doctoral-opportunities-in-sweden/",
+  "title": "Lund University PhD Positions in Political Science and Sustainability Science 2027 – Fully Funded 4-Year Doctoral Opportunities in Sweden",
+  "publishedAt": "2026-12-13T13:52:11+00:00",
+  "fetchedAt": "2026-12-14T02:24:31+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: beca abierta a dominicanos, cierra el 2027-02-07.",
+  "oportunidad": {
+   "id": "rss-lund-university-phd-positions-in-political-science-and-sustainability-science-20",
+   "slug": "lund-university-phd-positions-in-political-science-and-sustainability-science-20",
+   "name": "Lund University PhD Positions in Political Science and Sustainability Science 2027 – Fully Funded 4-Year Doctoral Opportunities in Sweden",
+   "sponsor": "Lund University PhD Positions in Political Science and Sustainability Science 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Derecho",
+    "Políticas públicas",
+    "Medio ambiente",
+    "Ciencias"
+   ],
+   "levels": [
+    "doctorado"
+   ],
+   "destinations": [
+    "Suecia"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "important information for international applicants both positions are based in lund, sweden, and are structured as full-time doctoral employment oppor",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-07"
+   },
+   "notes": "The Lund University PhD Positions in Political Science and Sustainability Science 2027 are inviting applications from qualified graduates and prospective researchers interested in pursuing doctoral studies in climate policy, environmental governance, climate justice, political science and sustainability research.",
+   "url": "https://opportunitiesforyouth.org/2026/12/13/lund-university-phd-positions-in-political-science-and-sustainability-science-2027-fully-funded-4-year-doctoral-opportunities-in-sweden/",
+   "applyUrl": "https://lu.varbi.com/en/what:job/jobID:999008/",
+   "updatedAt": "2026-12-14"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=99336",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/13/the-public-interest-fellowship-tpif-2026-2027-two-year-fellowship-programme-for-recent-graduates-and-young-professionals-in-washington-dc-and-new-york/",
+  "title": "The Public Interest Fellowship (TPIF) 2026–2027: Two-Year Fellowship Programme for Recent Graduates and Young Professionals in Washington, DC and New York",
+  "publishedAt": "2026-12-13T13:28:32+00:00",
+  "fetchedAt": "2026-12-14T02:24:31+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-the-public-interest-fellowship-tpif-2026-2027",
+   "slug": "the-public-interest-fellowship-tpif-2026-2027",
+   "name": "The Public Interest Fellowship (TPIF) 2026–2027",
+   "sponsor": "Public Interest Fellowship (TPIF)",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Periodismo",
+    "Políticas públicas",
+    "Artes",
+    "Seguridad"
+   ],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "estipendio",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2026-12-16"
+   },
+   "notes": "The Public Interest Fellowship (TPIF) is inviting applications from highly qualified recent college graduates and young professionals interested in developing careers in public policy, politics, constitutional government, national security, journalism, and other areas of public interest.",
+   "url": "https://opportunitiesforyouth.org/2026/12/13/the-public-interest-fellowship-tpif-2026-2027-two-year-fellowship-programme-for-recent-graduates-and-young-professionals-in-washington-dc-and-new-york/",
+   "applyUrl": "https://publicinterestfellowship.org/programs/the-public-interest-fellowship-tpif/",
+   "updatedAt": "2026-12-14"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=99332",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/13/2027-richard-c-longworth-media-fellowships-for-chicago-and-midwestern-journalists-up-to-15000-in-funding/",
+  "title": "2027 Richard C. Longworth Media Fellowships for Chicago and Midwestern Journalists – Up to $15,000 in Funding",
+  "publishedAt": "2026-12-13T13:12:12+00:00",
+  "fetchedAt": "2026-12-14T02:24:31+00:00",
+  "estado": "descartada",
+  "motivo": "Es un boletín o una lista de varias oportunidades.",
+  "oportunidad": {
+   "id": "rss-2027-richard-c-longworth-media-fellowships-for-chicago-and-midwestern-journalist",
+   "slug": "2027-richard-c-longworth-media-fellowships-for-chicago-and-midwestern-journalist",
+   "name": "2027 Richard C. Longworth Media Fellowships for Chicago and Midwestern Journalists – Up to $15,000 in Funding",
+   "sponsor": "The 2027 Richard C. Longworth Media Fellowships",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Periodismo"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "parcial",
+   "citizenship": "latam",
+   "citizenshipRaw": "global events involving regions such as china, latin america",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-01"
+   },
+   "notes": "The 2027 Richard C. Longworth Media Fellowships are now accepting applications from journalists interested in pursuing international reporting projects that explore global issues affecting Chicago and Midwestern communities.",
+   "url": "https://opportunitiesforyouth.org/2026/12/13/2027-richard-c-longworth-media-fellowships-for-chicago-and-midwestern-journalists-up-to-15000-in-funding/",
+   "applyUrl": "https://pulitzercenter.org/grants-fellowships/opportunities-journalists/longworth-media-fellowships",
+   "updatedAt": "2026-12-14"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=28006",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/european-diplomacy-summit-2027/",
+  "title": "European Diplomacy Summit 2027 in Belgium (Fully Funded)",
+  "publishedAt": "2026-12-13T14:54:25+00:00",
+  "fetchedAt": "2026-12-14T02:24:31+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-european-diplomacy-summit-2027-in-belgium-fully-funded",
+   "slug": "european-diplomacy-summit-2027-in-belgium-fully-funded",
+   "name": "European Diplomacy Summit 2027 in Belgium (Fully Funded)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [
+    "Conferencia"
+   ],
+   "areas": [
+    "Políticas públicas"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Bélgica"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "ts, young leaders, students, professionals, policymakers, and changemakers from around the world",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Applications are now open for the European Diplomacy Summit 2027 in Brussels, Belgium, an international gathering bringing together aspiring diplomats, young leaders, students, professionals, policymakers, and changemakers from around the world.",
+   "url": "https://opportunitiescorners.com/european-diplomacy-summit-2027/",
+   "updatedAt": "2026-12-14"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=28003",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/desy-summer-student-program-2027/",
+  "title": "DESY Summer Student Program 2027 in Germany (Fully Funded)",
+  "publishedAt": "2026-12-13T11:46:48+00:00",
+  "fetchedAt": "2026-12-14T02:24:31+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-desy-summer-student-program-2027-in-germany-fully-funded",
+   "slug": "desy-summer-student-program-2027-in-germany-fully-funded",
+   "name": "DESY Summer Student Program 2027 in Germany (Fully Funded)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [
+    "Programa de verano"
+   ],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Alemania"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "each year, desy invites up to 100 students from around the world to spend 8 weeks and get hands-on experience and training at a large international laboratory",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The applications are now open for the DESY Summer Student Program 2027. This Fully Funded summer program is for Bachelor’s and Master’s students. Each year, DESY invites up to 100 students from around the world to spend 8 weeks and get hands-on experience and training at a large international laboratory.",
+   "url": "https://opportunitiescorners.com/desy-summer-student-program-2027/",
+   "updatedAt": "2026-12-14"
+  }
  }
 ]
