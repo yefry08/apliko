@@ -27351,6 +27351,98 @@
   "updatedAt": "2026-12-18"
  },
  {
+  "id": "rss-erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-a",
+  "slug": "erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-a",
+  "name": "Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa – Fully Funded, €1,400 Monthly Stipend",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Beca"
+  ],
+  "areas": [
+   "Salud",
+   "Artes"
+  ],
+  "levels": [
+   "maestria",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "completa",
+  "citizenship": "global",
+  "citizenshipRaw": "n from institutions and partners working in different humanitarian environments around the world",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-07"
+  },
+  "notes": "The Erasmus Mundus Joint Master in Coordinated Humanitarian Response, Health and Displacement (Human Response) is now accepting applications for its 2027–2029 edition.",
+  "url": "https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/",
+  "updatedAt": "2026-12-18"
+ },
+ {
+  "id": "rss-st-gallen-global-ideas-competition-2027",
+  "slug": "st-gallen-global-ideas-competition-2027",
+  "name": "St. Gallen Global Ideas Competition 2027",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Premio"
+  ],
+  "areas": [
+   "Negocios",
+   "Artes"
+  ],
+  "levels": [
+   "pregrado",
+   "maestria",
+   "doctorado",
+   "profesional"
+  ],
+  "destinations": [
+   "Suiza"
+  ],
+  "funding": "completa",
+  "citizenship": "global",
+  "citizenshipRaw": "eas competition 2027 offers outstanding graduate and postgraduate students from around the world an opportunity to present innovative solutions to pressing global challenges, compete for a share o",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-01"
+  },
+  "notes": "The St.",
+  "url": "https://opportunitiesforyouth.org/2026/12/18/st-gallen-global-ideas-competition-2027-win-a-share-of-chf-20000-and-attend-the-fully-funded-56th-st-gallen-symposium-in-switzerland/",
+  "updatedAt": "2026-12-18"
+ },
+ {
+  "id": "rss-davis-putter-scholarship-2027",
+  "slug": "davis-putter-scholarship-2027",
+  "name": "Davis-Putter Scholarship 2027",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Beca"
+  ],
+  "areas": [
+   "Economía",
+   "Educación"
+  ],
+  "levels": [],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "parcial",
+  "citizenship": "global",
+  "citizenshipRaw": "international solidarity initiatives that challenge us imperialism around the world are also given particular consideration",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-04-01"
+  },
+  "notes": "Are you a student actively involved in movements for social change, liberation, self-determination, and social or economic justice? The Davis-Putter Scholarship Fund provides need-based financial support to students who are working to build progressive movements and create meaningful change in their communities.",
+  "url": "https://opportunitiesforyouth.org/2026/12/17/davis-putter-scholarship-2027-grants-of-up-to-15000-for-student-activists-and-social-justice-organisers/",
+  "updatedAt": "2026-12-18"
+ },
+ {
   "id": "poss-250-000-cisco-youth-leadership-award",
   "slug": "250-000-cisco-youth-leadership-award",
   "name": "$250,000 Cisco Youth Leadership Award",
@@ -27382,39 +27474,6 @@
   "notes": "Premio de Global Citizen. Totalmente financiado. La convocatoria cierra a las 17:00 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://www.globalcitizen.org/en/prize/youth-leadership/",
   "applyUrl": "https://www.globalcitizen.org/en/prize/youth-leadership/",
-  "updatedAt": "2026-12-18"
- },
- {
-  "id": "poss-44-400-apaics-congressional-fellowship",
-  "slug": "44-400-apaics-congressional-fellowship",
-  "name": "$44,400 APAICS Congressional Fellowship",
-  "sponsor": "Asian Pacific American Institute for Congressional Studies (APAICS)",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Fellowship"
-  ],
-  "areas": [
-   "Impacto social"
-  ],
-  "levels": [
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Estados Unidos"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-18"
-  },
-  "notes": "Fellowship de Asian Pacific American Institute for Congressional Studies (APAICS). Totalmente financiado. La convocatoria cierra a las 23:59 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://www.apaics.org/congressional-fellowship",
-  "applyUrl": "https://www.apaics.org/congressional-fellowship",
   "updatedAt": "2026-12-18"
  },
  {
@@ -27617,39 +27676,6 @@
   "updatedAt": "2026-12-18"
  },
  {
-  "id": "poss-up-to-125-000-mozilla-fellowship",
-  "slug": "up-to-125-000-mozilla-fellowship",
-  "name": "Up to $125,000 Mozilla Fellowship",
-  "sponsor": "Mozilla Foundation",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Fellowship"
-  ],
-  "areas": [
-   "Salud"
-  ],
-  "levels": [
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-18"
-  },
-  "notes": "Fellowship de Mozilla Foundation. Totalmente financiado. La convocatoria cierra a las 23:59 (America/Los_Angeles); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
-  "applyUrl": "https://www.mozillafoundation.org/en/what-we-do/grantmaking/fellowship/2027-call-for-applications/",
-  "updatedAt": "2026-12-18"
- },
- {
   "id": "poss-up-to-3-million-pwc-foundation-grant",
   "slug": "up-to-3-million-pwc-foundation-grant",
   "name": "Up to $3 Million PwC Foundation Grant",
@@ -27715,39 +27741,6 @@
   "notes": "Competencia de Not On The High Street. Totalmente financiado. La convocatoria cierra a las 23:59 (Europe/London); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://www.notonthehighstreet.com/pages/young-entrepreneurs-academy",
   "applyUrl": "https://www.notonthehighstreet.com/pages/young-entrepreneurs-academy",
-  "updatedAt": "2026-12-18"
- },
- {
-  "id": "poss-2-000-dama-ayuda-screenwriting-fellowship",
-  "slug": "2-000-dama-ayuda-screenwriting-fellowship",
-  "name": "€2,000 DAMA Ayuda Screenwriting Fellowship",
-  "sponsor": "DAMA (Derechos de Autor de Medios Audiovisuales)",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Fellowship"
-  ],
-  "areas": [
-   "Impacto social"
-  ],
-  "levels": [
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "España"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para España. Desde los 18 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-18"
-  },
-  "notes": "Fellowship de DAMA (Derechos de Autor de Medios Audiovisuales). Totalmente financiado. La convocatoria cierra a las 11:00 (Europe/Madrid); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://damautor.es/dama-ayuda/",
-  "applyUrl": "https://damautor.es/dama-ayuda/",
   "updatedAt": "2026-12-18"
  },
  {
