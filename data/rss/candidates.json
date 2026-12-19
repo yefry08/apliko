@@ -61381,5 +61381,85 @@
    "url": "https://opportunitiescorners.com/summer-peacebuilding-institute-2027/",
    "updatedAt": "2026-12-18"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=99816",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/18/columbia-university-human-rights-essay-contest-2027-win-up-to-700-for-outstanding-undergraduate-and-graduate-research-papers/",
+  "title": "Columbia University Human Rights Essay Contest 2027: Win Up to $700 for Outstanding Undergraduate and Graduate Research Papers",
+  "publishedAt": "2026-12-18T20:59:57+00:00",
+  "fetchedAt": "2026-12-19T01:57:34+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: premio abierta a dominicanos, cierra el 2027-01-22.",
+  "oportunidad": {
+   "id": "rss-columbia-university-human-rights-essay-contest-2027",
+   "slug": "columbia-university-human-rights-essay-contest-2027",
+   "name": "Columbia University Human Rights Essay Contest 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Premio"
+   ],
+   "areas": [
+    "Educación"
+   ],
+   "levels": [
+    "pregrado",
+    "maestria"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "parcial",
+   "citizenship": "global",
+   "citizenshipRaw": "ended for columbia university students rather than applicants from universities around the world",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-22"
+   },
+   "notes": "Are you a student at Columbia University with a passion for human rights, academic research, critical thinking, and addressing some of the world’s most important social and political issues?",
+   "url": "https://opportunitiesforyouth.org/2026/12/18/columbia-university-human-rights-essay-contest-2027-win-up-to-700-for-outstanding-undergraduate-and-graduate-research-papers/",
+   "applyUrl": "https://humanrights.columbia.edu/content/essay-contest",
+   "updatedAt": "2026-12-19"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=99805",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/18/the-ford-family-foundation-visual-arts-funding-2026-2027-grants-fellowships-and-artist-support-opportunities-worth-up-to-50000-in-oregon-usa/",
+  "title": "The Ford Family Foundation Visual Arts Funding 2026–2027: Grants, Fellowships and Artist Support Opportunities Worth Up to $50,000 in Oregon, USA",
+  "publishedAt": "2026-12-18T19:57:58+00:00",
+  "fetchedAt": "2026-12-19T01:57:34+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados; no admite dominicanos (or artists living outside the united states, including those in ghana and other african countries, it is important to understand that the programme’s geographical focus may limit eligibility).",
+  "oportunidad": {
+   "id": "rss-the-ford-family-foundation-visual-arts-funding-2026-2027",
+   "slug": "the-ford-family-foundation-visual-arts-funding-2026-2027",
+   "name": "The Ford Family Foundation Visual Arts Funding 2026–2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Medio ambiente",
+    "Artes"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "parcial",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "or artists living outside the united states, including those in ghana and other african countries, it is important to understand that the programme’s geographical focus may limit eligibility",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Are you a visual artist looking for financial support, professional development opportunities, and recognition for your artistic work? Are you interested in expanding your creative practice, exhibiting your artwork, participating in artist residencies, or accessing funding to advance your career?",
+   "url": "https://opportunitiesforyouth.org/2026/12/18/the-ford-family-foundation-visual-arts-funding-2026-2027-grants-fellowships-and-artist-support-opportunities-worth-up-to-50000-in-oregon-usa/",
+   "updatedAt": "2026-12-19"
+  }
  }
 ]
