@@ -61665,5 +61665,107 @@
    "url": "https://opportunitiescorners.com/nig-summer-internship-2027/",
    "updatedAt": "2026-12-19"
   }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181311",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
+  "title": "60 Master’s, PhD Scholarships and Fellowship Opportunities",
+  "publishedAt": "2026-12-20T16:01:02+00:00",
+  "fetchedAt": "2026-12-20T16:01:19+00:00",
+  "estado": "descartada",
+  "motivo": "Es un boletín o una lista de varias oportunidades; no admite dominicanos (y of nottingham developing solutions masters scholarship supports international students from africa, india and selected commonwealth countries who want to pursue a full-time master’s degree in the un).",
+  "oportunidad": {
+   "id": "rss-60-master-s-phd-scholarships-and-fellowship-opportunities",
+   "slug": "60-master-s-phd-scholarships-and-fellowship-opportunities",
+   "name": "60 Master’s, PhD Scholarships and Fellowship Opportunities",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Beca",
+    "Fellowship"
+   ],
+   "areas": [],
+   "levels": [
+    "maestria"
+   ],
+   "destinations": [
+    "India",
+    "Reino Unido"
+   ],
+   "funding": "varia",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "y of nottingham developing solutions masters scholarship supports international students from africa, india and selected commonwealth countries who want to pursue a full-time master’s degree in the un",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "1.",
+   "url": "https://opportunitydesk.org/2026/12/20/60-masters-phd-scholarships-and-fellowship-opportunities/",
+   "updatedAt": "2026-12-20"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181293",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/20/planning-a-new-year-five-ways-to-live-more-intentionally/",
+  "title": "Planning a New Year: Five Ways to Live More Intentionally",
+  "publishedAt": "2026-12-20T14:32:07+00:00",
+  "fetchedAt": "2026-12-20T16:01:19+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-planning-a-new-year",
+   "slug": "planning-a-new-year",
+   "name": "Planning a New Year",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "There is something beautiful about the beginning of a new year. It offers us a renewed sense of possibility, an opportunity to reimagine our lives, revisit our aspirations and make room for the things we have always wanted to experience. However, much of what we experience in a new year is shaped by the decisions [...]",
+   "url": "https://opportunitydesk.org/2026/12/20/planning-a-new-year-five-ways-to-live-more-intentionally/",
+   "updatedAt": "2026-12-20"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181252",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/20/what-a-masters-year-really-gives-you/",
+  "title": "What a Master’s Year Really Gives You",
+  "publishedAt": "2026-12-20T13:44:35+00:00",
+  "fetchedAt": "2026-12-20T16:01:19+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-what-a-master-s-year-really-gives-you",
+   "slug": "what-a-master-s-year-really-gives-you",
+   "name": "What a Master’s Year Really Gives You",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Beca"
+   ],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Before I walked across the stage at McEwan Hall on 23 November, I had opened 17 scholarship rejection emails. Surrounded by friends, family and resounding cheers, I could barely remember them. The “Master’s Year” I had spoken about for so long was one I had finally lived.",
+   "url": "https://opportunitydesk.org/2026/12/20/what-a-masters-year-really-gives-you/",
+   "updatedAt": "2026-12-20"
+  }
  }
 ]
