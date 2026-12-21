@@ -24288,8 +24288,8 @@
    "kind": "exacta",
    "date": "2027-03-15"
   },
-  "notes": "× Coordinator: Kamel Jebreen, Palestine Technical University–Kadoorie (PTUK) / MENA Institute for Research and Development (MENAIRD), Palestine - kamel.abed.jebreen@gmail.com",
-  "url": "https://www.cimpa.info/en/node/8300",
+  "notes": "× Coordinator: Kamel Jebreen, Palestine Technical University–Kadoorie (PTUK) / MENA Institute for Research and Development (MENAIRD), Palestine - kamel.abed.jebreen@gmail.com 🌐 Website: https://mena-ps.com/events/international-summer-school-2027/ 💼 LinkedIn: https://lnkd.in/p/dFfMHE3R 🔵 Facebook: https://www.facebook.com/share/v/1AHgMxqtcY",
+  "url": "https://www.cimpa.info/index.php/en/node/8300",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-21"
  },
@@ -27538,6 +27538,75 @@
   },
   "notes": "Students seeking international higher education opportunities in Europe can explore two specialised European joint master’s programmes currently accepting applications for their upcoming 2027 academic intake.",
   "url": "https://opportunitiesforyouth.org/2026/12/20/erasmus-mundus-and-european-joint-masters-opportunities-2027-applications-open-for-fipdes-and-bioceb-programmes/",
+  "updatedAt": "2026-12-21"
+ },
+ {
+  "id": "rss-new-scholarships-in-the-usa-denmark-taiwan-and-japan",
+  "slug": "new-scholarships-in-the-usa-denmark-taiwan-and-japan",
+  "name": "New Scholarships in the USA, Denmark, Taiwan and Japan",
+  "source": "rss",
+  "sourceName": "Scholars4Dev",
+  "types": [
+   "Beca"
+  ],
+  "areas": [
+   "Medio ambiente",
+   "Ciencias",
+   "Educación"
+  ],
+  "levels": [
+   "pregrado",
+   "maestria",
+   "doctorado"
+  ],
+  "destinations": [
+   "Estados Unidos",
+   "Dinamarca",
+   "Taiwán"
+  ],
+  "funding": "varia",
+  "citizenship": "global",
+  "citizenshipRaw": "million worth of unicaf scholarships have been awarded to over 80,000 students around the world so far",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-15"
+  },
+  "notes": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Do you want to pursue a UK Master’s degree online?",
+  "url": "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan/",
+  "updatedAt": "2026-12-21"
+ },
+ {
+  "id": "rss-global-undergraduate-exchange-program-global-ugrad",
+  "slug": "global-undergraduate-exchange-program-global-ugrad-2",
+  "name": "Global Undergraduate Exchange Program (Global UGRAD)",
+  "source": "rss",
+  "sourceName": "Scholars4Dev",
+  "types": [
+   "Beca",
+   "Intercambio"
+  ],
+  "areas": [
+   "Inteligencia artificial",
+   "Software",
+   "Ciencia de datos",
+   "Matemáticas"
+  ],
+  "levels": [
+   "pregrado",
+   "maestria"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "estipendio",
+  "citizenship": "global",
+  "citizenshipRaw": "e exchange program (global ugrad) gives outstanding undergraduate students from around the world one semester of non-degree study at a us college or university, combined with community service, pr",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-11"
+  },
+  "notes": "US Department of State (ECA)\nExchange Program (one semester)\nDeadline: 11 Jan 2027 (annual)\nStudy in: USA\nCourse starts Fall 2027 or Spring 2028\nBrief description:\nThe Global Undergraduate Exchange Program (Global UGRAD) gives outstanding undergraduate students from around the world one semester of non-degree study at ",
+  "url": "https://www.scholars4dev.com/global-undergraduate-exchange-program-global-ugrad/",
   "updatedAt": "2026-12-21"
  },
  {
