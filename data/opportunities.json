@@ -23831,13 +23831,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 17 May, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 17 May 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-01-17"
   },
   "notes": "External organizer External organizer Jeroen SIJSLING Affiliation external organizer Ulm University Country external organizer Germany Email external organizer jeroen.sijsling@uni-ulm.de Local Organizer Local organizer Nithi RUNGTANAPIROM Affiliation local organizer Chulalongkorn University Country local organizer Thailand Email local organizer Nithi.R@chula.ac.th Arithmetic geometry lies in the intersection of number theory and algebraic geometry. It involves studying geometric objects such as curves or varieties through an arithmetic lens, e.g. via their rational points. As a research area,…",
-  "url": "https://www.cimpa.info/en/ecoles/arithmetic-geometry",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/arithmetic-geometry",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -23863,13 +23863,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 17 May, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 17 May 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-01-17"
   },
   "notes": "External organizer External organizer Florence HUBERT Affiliation external organizer Aix-Marseille University Country external organizer France Email external organizer florence.hubert@univ-amu.fr Local Organizer Local organizer Umida BALTAEVA Affiliation local organizer Urgench State University and Khorezm Mamun Academy Country local organizer Uzbekistan Email local organizer umida_baltayeva@mail.ru The school aims to introduce students and young researchers to several important research directions in mathematical biology, with a focus on deterministic mathematical models used to describe…",
-  "url": "https://www.cimpa.info/en/ecoles/deterministic-mathematical-models-biological-processes",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/deterministic-mathematical-models-biological-processes",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -23895,13 +23895,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 23 May, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 23 May 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-01-23"
   },
   "notes": "External organizer External organizer Vincent PECASTAING Affiliation external organizer Laboratoire J.A. Dieudonné, UMR CNRS 7351 Université Côte d’Azur Country external organizer France Email external organizer vincent.pecastaing@univ-cotedazur.fr Local Organizer Local organizer Rezki CHEMLAL Affiliation local organizer National Higher School of Mathematics Country local organizer Algeria Email local organizer rezki.chemlal@nhsm.edu.dz The general theme of this school lies at the intersection of geometry and dynamics, focusing on the interactions between Riemannian and Lorentzian geometries…",
-  "url": "https://www.cimpa.info/en/ecoles/geometry-and-dynamics",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/geometry-and-dynamics",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -23927,13 +23927,178 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 31 May, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 31 May 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-01-31"
   },
   "notes": "External organizer External organizer Dr. Melanie PRAGUE Affiliation external organizer University of Bordeaux Country external organizer France Email external organizer melanie.prague@gmail.com Local Organizer Local organizer Dr. Ramesh GAUTAM Affiliation local organizer Ratna Rajyalaxmi Campus, Tribhuvan University Country local organizer Nepal Email local organizer rgnumberth79@gmail.com The CIMPA School on Mathematical Modeling and Machine Learning for Biomedicine and Public Health will take place from May 31 to June 9, 2027, at Tribhuvan University in Kathmandu, Nepal. This intensive…",
-  "url": "https://www.cimpa.info/en/ecoles/mathematical-modeling-and-machine-learning-biomedicine-and-public-health",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/mathematical-modeling-and-machine-learning-biomedicine-and-public-health",
+  "applyUrl": "https://applications.cimpa.info/",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "cimpa-cimpa-intelligence-artificielle-modelisation-mathematique-et-statistique-au-serv",
+  "slug": "cimpa-intelligence-artificielle-modelisation-mathematique-et-statistique-au-serv",
+  "name": "Escuela CIMPA: INTELLIGENCE ARTIFICIELLE, MODÉLISATION MATHÉMATIQUE ET STATISTIQUE AU SERVICE DE L’AIDE À LA DÉCISION EN SANTÉ",
+  "sponsor": "CIMPA (Centre International de Mathématiques Pures et Appliquées)",
+  "source": "becas",
+  "sourceName": "CIMPA (cimpa.info)",
+  "types": [
+   "Escuela de investigación"
+  ],
+  "areas": [
+   "Matemáticas"
+  ],
+  "levels": [
+   "pregrado",
+   "maestria"
+  ],
+  "destinations": [
+   "Burkina Faso"
+  ],
+  "funding": "parcial",
+  "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 19 July 2027, Bobo-Dioulasso. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-01"
+  },
+  "notes": "× Coordinator: GUIRO Aboudramane < abouguiro@yahoo.fr > (Université Nazi BONI, Bobo-Dioulasso, Burkina Faso)",
+  "url": "https://www.cimpa.info/index.php/en/node/8308",
+  "applyUrl": "https://applications.cimpa.info/",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "cimpa-cimpa-introduction-to-algebraic-geometry",
+  "slug": "cimpa-introduction-to-algebraic-geometry",
+  "name": "Escuela CIMPA: Introduction to Algebraic Geometry",
+  "sponsor": "CIMPA (Centre International de Mathématiques Pures et Appliquées)",
+  "source": "becas",
+  "sourceName": "CIMPA (cimpa.info)",
+  "types": [
+   "Escuela de investigación"
+  ],
+  "areas": [
+   "Matemáticas"
+  ],
+  "levels": [
+   "pregrado",
+   "maestria"
+  ],
+  "destinations": [
+   "Argelia"
+  ],
+  "funding": "parcial",
+  "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 2 November 2027, EL Oued. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-01"
+  },
+  "notes": "× Coordinator: Hacen ZELACI < zelaci-hacen@univ-eloued.dz > (University of EL Oued, Algeria)",
+  "url": "https://www.cimpa.info/index.php/en/node/8309",
+  "applyUrl": "https://applications.cimpa.info/",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "cimpa-cimpa-mathematical-foundations-of-machine-learning",
+  "slug": "cimpa-mathematical-foundations-of-machine-learning",
+  "name": "Escuela CIMPA: Mathematical Foundations of Machine Learning",
+  "sponsor": "CIMPA (Centre International de Mathématiques Pures et Appliquées)",
+  "source": "becas",
+  "sourceName": "CIMPA (cimpa.info)",
+  "types": [
+   "Escuela de investigación"
+  ],
+  "areas": [
+   "Matemáticas"
+  ],
+  "levels": [
+   "pregrado",
+   "maestria"
+  ],
+  "destinations": [
+   "Argelia"
+  ],
+  "funding": "parcial",
+  "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 10 October 2027, Béjaïa. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-01"
+  },
+  "notes": "× Coordinator: Rezki Chemlal < rchemlal@gmail.com > (University of Béjaïa, Algeria)",
+  "url": "https://www.cimpa.info/index.php/en/node/8310",
+  "applyUrl": "https://applications.cimpa.info/",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "cimpa-cimpa-mathematical-sciences-of-randomness-and-analysis-functional-analysis-stoch",
+  "slug": "cimpa-mathematical-sciences-of-randomness-and-analysis-functional-analysis-stoch",
+  "name": "Escuela CIMPA: Mathematical Sciences of Randomness and Analysis: Functional Analysis, Stochastic Processes, Mathematical Finance and Statistics",
+  "sponsor": "CIMPA (Centre International de Mathématiques Pures et Appliquées)",
+  "source": "becas",
+  "sourceName": "CIMPA (cimpa.info)",
+  "types": [
+   "Escuela de investigación"
+  ],
+  "areas": [
+   "Matemáticas"
+  ],
+  "levels": [
+   "pregrado",
+   "maestria"
+  ],
+  "destinations": [
+   "Sudáfrica"
+  ],
+  "funding": "parcial",
+  "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 21 June 2027, Johannesbourg. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-01"
+  },
+  "notes": "× Coordinator: Bruce Watson < bruce.watson@Wits.ac.za > (Wits University, South Africa)",
+  "url": "https://www.cimpa.info/index.php/en/node/8311",
+  "applyUrl": "https://applications.cimpa.info/",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "cimpa-cimpa-symbolic-dynamics",
+  "slug": "cimpa-symbolic-dynamics",
+  "name": "Escuela CIMPA: Symbolic Dynamics",
+  "sponsor": "CIMPA (Centre International de Mathématiques Pures et Appliquées)",
+  "source": "becas",
+  "sourceName": "CIMPA (cimpa.info)",
+  "types": [
+   "Escuela de investigación"
+  ],
+  "areas": [
+   "Matemáticas"
+  ],
+  "levels": [
+   "pregrado",
+   "maestria"
+  ],
+  "destinations": [
+   "Túnez"
+  ],
+  "funding": "parcial",
+  "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 1 November 2027, Sfax. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-01"
+  },
+  "notes": "× Coordinator: Tarek Sellami < tarek.sellami@fss.usf.tn > (Sfax University, Tunisia)",
+  "url": "https://www.cimpa.info/index.php/en/node/8312",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -23959,13 +24124,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 7 June, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 7 June 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-02-07"
   },
   "notes": "External organizer External organizer Marie Françoise ROY Affiliation external organizer IRMAR, Université de Rennes 1 Country external organizer France Email external organizer marie-francoise.roy@univ-rennes.fr Local Organizer Local organizer Daouda Niang DIATTA Affiliation local organizer Laboratoire de Mathématiques et Applications, Université Assane Seck de Ziguinchor Country local organizer Senegal Email local organizer dndiatta@unniv-zig.sn Le but de l'atelier collaboratif est de permettre un travail de recherche, dans différents thèmes d'actualité en géométrie, théorie des nombres ou…",
-  "url": "https://www.cimpa.info/en/ecoles/atelier-collaboratif-en-geometrie-algebre-theorie-des-nombres-et-applications",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/atelier-collaboratif-en-geometrie-algebre-theorie-des-nombres-et-applications",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -23992,13 +24157,13 @@
   "funding": "parcial",
   "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 4 June, 2027, Khon Kaen. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 4 June 2027, Khon Kaen. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-02-12"
   },
   "notes": "× Coordinator: Sawian Jaidee, Khon Kaen University, Thailand - jsawia@kku.ac.th",
-  "url": "https://www.cimpa.info/en/node/8298",
+  "url": "https://www.cimpa.info/index.php/en/node/8298",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24025,13 +24190,13 @@
   "funding": "parcial",
   "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 9 August, 2027, Yogyakarta. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 9 August 2027, Yogyakarta. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-02-12"
   },
   "notes": "× Coordinator: Zenith Purisha, Universitas Gadjah Mada (UGM), Indonesia - zenith.purisha@ugm.ac.id",
-  "url": "https://www.cimpa.info/en/node/8302",
+  "url": "https://www.cimpa.info/index.php/en/node/8302",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24057,13 +24222,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 14 June, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 14 June 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-02-14"
   },
   "notes": "External organizer External organizer Valérie GARES Affiliation external organizer INRIA Country external organizer France Email external organizer valerie.gares@inria.fr Local Organizer Local organizer Menedore Karimumuryango Affiliation local organizer University of Burundi Country local organizer Burundi Email local organizer kmenedore@gmail.com This school focuses on modern statistical and data science methods to analyze and understand diseases. Topics include the identification of risk factors for a disease, its prevalence and incidence, statistical analysis of historical data, and…",
-  "url": "https://www.cimpa.info/en/ecoles/statistics-health",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/statistics-health",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24089,13 +24254,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 21 June, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 21 June 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-02-21"
   },
   "notes": "External organizer External organizer Ana BOTERO Affiliation external organizer University of Bielefeld Country external organizer Germany Email external organizer abotero@math.uni-bielefeld.de Local Organizer Local organizer Pedro RIZZO Affiliation local organizer University of Antioquia Country local organizer Colombia Email local organizer pedro.hernandez@udea.edu.co The VI Latin American School on Algebraic Geometry will take place at Universidad de Antioquia, Colombia from June 21st to July 2nd, 2027. This school aims to bring together graduate students, postdoctoral researchers, and…",
-  "url": "https://www.cimpa.info/en/ecoles/algebraic-geometry-vi-elga",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/algebraic-geometry-vi-elga",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24122,13 +24287,13 @@
   "funding": "parcial",
   "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 14 June, 2027, Cali. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 14 June 2027, Cali. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-02-23"
   },
   "notes": "× Coordinator: Diana Haidive Bueno Carreño (Pontificia Universidad Javeriana, Cali, Colombia) dhbueno@javerianacali.edu.co",
-  "url": "https://www.cimpa.info/en/node/8294",
+  "url": "https://www.cimpa.info/index.php/en/node/8294",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24154,13 +24319,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 28 June, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 28 June 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-02-28"
   },
   "notes": "External organizer External organizer Vlady RAVELOMANANA Affiliation external organizer Université Paris Cité Country external organizer France Email external organizer vlad@irif.fr Local Organizer Local organizer Lova ZAKARIASY Affiliation local organizer Institut Supérieur de Technologie d'Antsiranana Country local organizer Madagascar Email local organizer cimpa.antsiranana@gmail.com Cette école se situe à l'interface des mathématiques fondamentales et de l'informatique théorique. Elle explore comment les outils avancés d'analyse, d'algèbre, de combinatoire et de probabilités nourrissent…",
-  "url": "https://www.cimpa.info/en/ecoles/fondements-mathematiques-de-linformatique",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/fondements-mathematiques-de-linformatique",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24186,13 +24351,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 28 June, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 28 June 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-02-28"
   },
   "notes": "External organizer External organizer Matteo GATTI Affiliation external organizer CNRS, ECOLE POLYTECHNIQUE, FRANCE Country external organizer France Email external organizer matteo.gatti@polytechnique.fr Local Organizer Local organizer Michael ATAMBO Affiliation local organizer Technical University of Kenya Country local organizer Kenya Email local organizer michael.atambo@tukenya.ac.ke Density Functional Theory (DFT) is a widely used computational method for addressing the quantum-mechanical many-body problem, with applications across fields such as quantum chemistry, materials science,…",
-  "url": "https://www.cimpa.info/en/ecoles/fundamentals-density-functional-theory",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/fundamentals-density-functional-theory",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24218,13 +24383,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 5 July, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 5 July 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-03-05"
   },
   "notes": "External organizer External organizer Mohamed BOUTAYEB Affiliation external organizer Université de Lorraine Country external organizer France Email external organizer mohamed.boutayeb@univ-lorraine.fr Local Organizer Local organizer El Mehdi LOTFI Affiliation local organizer Faculté des Sciences Ben M'Sick, Université Hassan II de Casablanca Email local organizer Lotfiimehdi@gmail.com Cette école vise à initier les doctorants et jeunes chercheurs aux méthodes modernes de modélisation mathématique et aux outils d’intelligence artificielle (IA), appliqués à des problématiques concrètes en…",
-  "url": "https://www.cimpa.info/en/ecoles/modelisation-mathematiques-et-intelligence-artificielle-au-service-des-sciences-de-la-sante",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/modelisation-mathematiques-et-intelligence-artificielle-au-service-des-sciences-de-la-sante",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24250,13 +24415,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 11 July, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 11 July 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-03-11"
   },
   "notes": "External organizer External organizer Luis J. ALÍAS LINARES Affiliation external organizer Universidad de Murcia Country external organizer Spain Email external organizer ljalias@um.es Local Organizer Local organizer Dimas TEJADA TEJADA Affiliation local organizer Universidad de El Salvador Country local organizer El Salvador Email local organizer dimas.tejada@ues.edu.sv El programa Modern Techniques in Analysis and Differential Geometry integra dos áreas centrales de las matemáticas modernas: el análisis matemático y la geometría diferencial, con una progresión académica que va desde nivel…",
-  "url": "https://www.cimpa.info/en/ecoles/modern-techniques-analysis-and-differential-geometry",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/modern-techniques-analysis-and-differential-geometry",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24283,7 +24448,7 @@
   "funding": "parcial",
   "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 14 June, 2027, Amman. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 14 June 2027, Amman. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-03-15"
@@ -24315,13 +24480,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 19 July, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 19 July 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-03-19"
   },
   "notes": "External organizer External organizer Per ALEXANDERSSON Affiliation external organizer Stockholm University Country external organizer Sweden Email external organizer per.w.alexandersson@gmail.com Local Organizer Local organizer Olivia NABAWANDA Affiliation local organizer Makerere University Country local organizer Uganda Email local organizer nabawandaolivia100@gmail.com The CIMPA School on Algebraic and Enumerative Combinatorics will take place from July 19–30, 2027 at Makerere University in Kampala, Uganda. The school aims to introduce graduate students and early-career researchers to…",
-  "url": "https://www.cimpa.info/en/ecoles/algebraic-and-enumerative-combinatorics",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/algebraic-and-enumerative-combinatorics",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24347,13 +24512,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 19 July, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 19 July 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-03-19"
   },
   "notes": "External organizer External organizer Stéphane LAUNOIS Affiliation external organizer University of Caen Normandie Country external organizer France Email external organizer stephane.launois@unicaen.fr Local Organizer Local organizer Ardeline Mary BUHPHANG Affiliation local organizer North-Eastern Hill University Country local organizer India Email local organizer ardeline17@gmail.com Flavors of Representation Theory (FoRT) is a two-week workshop focused on contemporary developments in representation theory and its interactions with algebra, geometry, combinatorics, topology, and mathematical…",
-  "url": "https://www.cimpa.info/en/ecoles/flavors-representation-theory",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/flavors-representation-theory",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24379,13 +24544,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 26 July, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 26 July 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-03-26"
   },
   "notes": "External organizer External organizer Moritz KASSMAN Affiliation external organizer Faculty of Mathematics, Bielefeld University, Germany Country external organizer Germany Email external organizer moritz.kassmann@uni-bielefeld.de Local Organizer Local organizer Tsegaye AYELE Affiliation local organizer Department of Mathematics, Addis Ababa University Country local organizer Ethiopia Email local organizer tsegaye.ayele@aau.edu.et Partial Differential Equations (PDEs) are fundamental tools for modeling natural phenomena across the physical, biological, and social sciences, describing systems…",
-  "url": "https://www.cimpa.info/en/ecoles/modern-perspectives-partial-differential-equations-theory-and-applications",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/modern-perspectives-partial-differential-equations-theory-and-applications",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24412,13 +24577,13 @@
   "funding": "parcial",
   "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Nivel: Master or higher educational level. Fechas: 13 September, 2027, Paris. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Nivel: Master or higher educational level. Fechas: 13 September 2027, Paris. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-04-01"
   },
   "notes": "× This is a thematic trimester programme with short courses, seminars and workshops on mathematical developments in Advances in Quantum Cryptography (QCRYPTO). Timeline for the trimester: September 13 to 17 - Introductory school at IHP, Paris, amphitheater Hermite October 11 to 15 - Workshop 1 at IHP, Paris: Advances in Quantum Cryptography: Information-theoretic Foundations November 15 to 19 - Workshop 2 at IHP, Paris: Advances in Quantum Cryptography: Complexity-theoretic Foundations November 29 to December 3 - Workshop 3 at IHP, Paris: Advances in Quantum Cryptography: Computational and…",
-  "url": "https://www.cimpa.info/en/node/8234",
+  "url": "https://www.cimpa.info/index.php/en/node/8234",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24445,13 +24610,13 @@
   "funding": "parcial",
   "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 13 July, 2027, Gwalior. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 13 July 2027, Gwalior. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-04-30"
   },
   "notes": "× Coordinator: Anuraj Singh (Department of Engineering Sciences, ABV-IIITM Gwalior, India) - anuraj@iiiitm.ac.in",
-  "url": "https://www.cimpa.info/en/node/8299",
+  "url": "https://www.cimpa.info/index.php/en/node/8299",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24478,13 +24643,13 @@
   "funding": "parcial",
   "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 26 July, 2027, Laguna. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 26 July 2027, Laguna. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-05-12"
   },
   "notes": "× Coordinator: Jonathan B. Mamplata, Institute of Mathematical Sciences, University of the Philippines Los Baños - jbmamplata@up.edu.ph",
-  "url": "https://www.cimpa.info/en/node/8297",
+  "url": "https://www.cimpa.info/index.php/en/node/8297",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24511,13 +24676,13 @@
   "funding": "parcial",
   "amount": "Inscripción gratis. CIMPA da ayudas de viaje y estadía, sobre todo a participantes de países en desarrollo; se piden al postular.",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 6 September, 2027, Abbottabad. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Nivel: End of undergraduate or beginning of master level. Fechas: 6 September 2027, Abbottabad. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-05-30"
   },
   "notes": "× Coordinator: Tariq Rahim, Department of Mathematics, AUST, Pakistan. Email: tariq@aust.edu.pk",
-  "url": "https://www.cimpa.info/en/node/8301",
+  "url": "https://www.cimpa.info/index.php/en/node/8301",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -24543,13 +24708,13 @@
   ],
   "funding": "varia",
   "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Fechas: 8 November, 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
+  "citizenshipRaw": "Fechas: 8 November 2027. CIMPA prioriza a estudiantes e investigadores de países en desarrollo; se postula en applications.cimpa.info.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-07-08"
   },
   "notes": "External organizer External organizer Jean-François DUPUY Affiliation external organizer INSA Rennes Country external organizer France Email external organizer Jean-Francois.Dupuy@insa-rennes.fr Local Organizer Local organizer Abderrazek KAROUI Affiliation local organizer Faculté des Sciences de Bizerte Email local organizer abderrazek.karoui@fsb.ucar.tn Functional Data Analysis (FDA) has become an important field in statistics, facilitating the study of data in the shape of functions, curves, and surfaces. With applications spanning biomedicine, neuroscience, climate science, and…",
-  "url": "https://www.cimpa.info/en/ecoles/statistical-analysis-functional-data-modeling-and-applications-environment-and-health",
+  "url": "https://www.cimpa.info/index.php/en/ecoles/statistical-analysis-functional-data-modeling-and-applications-environment-and-health",
   "applyUrl": "https://applications.cimpa.info/",
   "updatedAt": "2026-12-22"
  },
@@ -27610,206 +27775,37 @@
   "updatedAt": "2026-12-21"
  },
  {
-  "id": "poss-1-400-a-week-edf-climate-corps-fellowship",
-  "slug": "1-400-a-week-edf-climate-corps-fellowship",
-  "name": "$1,400 a Week EDF Climate Corps Fellowship",
-  "sponsor": "Environmental Defense Fund (EDF)",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "id": "rss-constellations-fellowship-2027",
+  "slug": "constellations-fellowship-2027",
+  "name": "Constellations Fellowship 2027",
+  "sponsor": "Constellations Fellowship Spring 2027",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
   "types": [
    "Fellowship"
   ],
   "areas": [
-   "Clima",
-   "Medio ambiente"
+   "Tecnología",
+   "Negocios",
+   "Medio ambiente",
+   "Artes"
   ],
   "levels": [
    "recien-graduado",
    "profesional"
   ],
   "destinations": [
-   "Estados Unidos"
+   "En línea"
   ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "funding": "estipendio",
+  "citizenship": "global",
+  "citizenshipRaw": "the programme is open to students and recent graduates from around the world",
   "deadline": {
    "kind": "exacta",
-   "date": "2026-12-21"
+   "date": "2027-01-03"
   },
-  "notes": "Fellowship de Environmental Defense Fund (EDF). Totalmente financiado. La convocatoria cierra a las 23:59 (America/Los_Angeles); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://business.edf.org/climate-corps/fellows/us/",
-  "applyUrl": "https://business.edf.org/climate-corps/fellows/us/",
-  "updatedAt": "2026-12-22"
- },
- {
-  "id": "poss-10-000-gender-justice-organizing-grant",
-  "slug": "10-000-gender-justice-organizing-grant",
-  "name": "$10,000 Gender Justice Organizing Grant",
-  "sponsor": "Bread & Roses Community Fund",
-  "source": "financiamiento",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Fondos"
-  ],
-  "areas": [
-   "Derechos humanos",
-   "Género"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Estados Unidos"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-21"
-  },
-  "notes": "Fondos de Bread & Roses Community Fund. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://breadrosesfund.org/grants-scholarships/genderjusticeorganizingfund/",
-  "applyUrl": "https://breadrosesfund.org/grants-scholarships/genderjusticeorganizingfund/",
-  "updatedAt": "2026-12-22"
- },
- {
-  "id": "poss-paid-mccain-institute-junior-fellowship-spring-2027",
-  "slug": "paid-mccain-institute-junior-fellowship-spring-2027",
-  "name": "Paid McCain Institute Junior Fellowship (Spring 2027)",
-  "sponsor": "McCain Institute for International Leadership at Arizona State University",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Fellowship"
-  ],
-  "areas": [
-   "Impacto social"
-  ],
-  "levels": [
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Estados Unidos"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-21"
-  },
-  "notes": "Fellowship de McCain Institute for International Leadership at Arizona State University. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://www.mccaininstitute.org/programs/leadership-programs/junior-fellowships/",
-  "applyUrl": "https://www.mccaininstitute.org/programs/leadership-programs/junior-fellowships/",
-  "updatedAt": "2026-12-22"
- },
- {
-  "id": "poss-paid-privacy-policy-internship-summer-2027",
-  "slug": "paid-privacy-policy-internship-summer-2027",
-  "name": "Paid Privacy Policy Internship (Summer 2027)",
-  "sponsor": "Future of Privacy Forum",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Pasantía"
-  ],
-  "areas": [
-   "Impacto social"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado"
-  ],
-  "destinations": [
-   "Estados Unidos"
-  ],
-  "funding": "parcial",
-  "amount": "Financiamiento parcial",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-21"
-  },
-  "notes": "Pasantía de Future of Privacy Forum. Financiamiento parcial. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://fpf.org/us-policy-internships/",
-  "applyUrl": "https://fpf.org/us-policy-internships/",
-  "updatedAt": "2026-12-22"
- },
- {
-  "id": "poss-up-to-chf-1-680-monthly-who-health-financing-internship",
-  "slug": "up-to-chf-1-680-monthly-who-health-financing-internship",
-  "name": "Up to CHF 1,680 Monthly WHO Health Financing Internship",
-  "sponsor": "World Health Organization (WHO)",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Pasantía"
-  ],
-  "areas": [
-   "Salud"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "parcial",
-  "amount": "Financiamiento parcial",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. Desde los 20 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-21"
-  },
-  "notes": "Pasantía de World Health Organization (WHO). Financiamiento parcial. La convocatoria cierra a las 23:59 (Europe/Zurich); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://www.who.int/careers/internship-programme",
-  "applyUrl": "https://www.who.int/careers/internship-programme",
-  "updatedAt": "2026-12-22"
- },
- {
-  "id": "poss-up-to-50-000-blue-charter-ocean-grant",
-  "slug": "up-to-50-000-blue-charter-ocean-grant",
-  "name": "Up to £50,000 Blue Charter Ocean Grant",
-  "sponsor": "Commonwealth Secretariat",
-  "source": "financiamiento",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Fondos"
-  ],
-  "areas": [
-   "Clima",
-   "Medio ambiente"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-21"
-  },
-  "notes": "Fondos de Commonwealth Secretariat. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://thecommonwealth.org/commonwealth-blue-charter-incubator-round-2",
-  "applyUrl": "https://thecommonwealth.org/commonwealth-blue-charter-incubator-round-2",
+  "notes": "Are you a student or recent graduate looking for an international fellowship that will allow you to gain practical professional experience, develop valuable career skills, contribute to climate action, and work with organisations addressing some of the world’s most pressing environmental challenges?",
+  "url": "https://opportunitiesforyouth.org/2026/12/22/constellations-fellowship-2027-apply-for-paid-remote-climate-change-fellowships-worldwide-and-earn-a-1000-stipend/",
   "updatedAt": "2026-12-22"
  },
  {
@@ -27947,38 +27943,6 @@
   "notes": "Fellowship de Acumen Academy (Acumen Canada, with the Mastercard Foundation). Totalmente financiado. La convocatoria cierra a las 23:59 (Africa/Lagos); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://fellowship.acumenacademy.org/green-rise-west-africa-fellowship",
   "applyUrl": "https://fellowship.acumenacademy.org/green-rise-west-africa-fellowship",
-  "updatedAt": "2026-12-22"
- },
- {
-  "id": "poss-tt-12-000-scotiabank-creative-challenge",
-  "slug": "tt-12-000-scotiabank-creative-challenge",
-  "name": "TT$12,000 Scotiabank Creative Challenge",
-  "sponsor": "Scotiabank (Trinidad and Tobago, Caribbean South and East)",
-  "source": "financiamiento",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Competencia"
-  ],
-  "areas": [
-   "Arte y cultura"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [],
-  "funding": "varia",
-  "amount": "Sin dinero directo: el valor está en la formación, la red o la visibilidad",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para . Desde los 18 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-22"
-  },
-  "notes": "Competencia de Scotiabank (Trinidad and Tobago, Caribbean South and East). Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 11:59 (America/Port_of_Spain); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://tt.scotiabank.com/personal/the-creative-challenge.html",
-  "applyUrl": "https://tt.scotiabank.com/personal/the-creative-challenge.html",
   "updatedAt": "2026-12-22"
  },
  {
@@ -28251,6 +28215,41 @@
   "notes": "Premio de Khalifa Award for Education. Totalmente financiado. La convocatoria cierra a las 23:59 (Asia/Dubai); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://el.khaward.ae/",
   "applyUrl": "https://el.khaward.ae/",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-150-000-food-and-agtech-innovation-challenge",
+  "slug": "150-000-food-and-agtech-innovation-challenge",
+  "name": "$150,000 Food and AgTech Innovation Challenge",
+  "sponsor": "Carrot Ventures",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Competencia"
+  ],
+  "areas": [
+   "Agricultura",
+   "Salud"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2026-12-31"
+  },
+  "notes": "Competencia de Carrot Ventures. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://carrotventures.com/xprize-challenge/",
+  "applyUrl": "https://carrotventures.com/xprize-challenge/",
   "updatedAt": "2026-12-22"
  },
  {
@@ -28857,15 +28856,15 @@
   "destinations": [
    "Mundial"
   ],
-  "funding": "varia",
-  "amount": "Sin dinero directo: el valor está en la formación, la red o la visibilidad",
+  "funding": "parcial",
+  "amount": "Financiamiento parcial",
   "citizenship": "ver-notas",
   "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-01-01"
   },
-  "notes": "Competencia de Dubai Chamber of Digital Economy (Dubai Chambers). Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 23:59 (Asia/Dubai); la fecha de esta ficha ya está en hora de RD.",
+  "notes": "Competencia de Dubai Chamber of Digital Economy (Dubai Chambers). Financiamiento parcial. La convocatoria cierra a las 23:59 (Asia/Dubai); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://www.dubaichamberdigital.com/en/create-ai-agents",
   "applyUrl": "https://www.dubaichamberdigital.com/en/create-ai-agents",
   "updatedAt": "2026-12-22"
@@ -29409,17 +29408,52 @@
   "updatedAt": "2026-12-22"
  },
  {
-  "id": "poss-300-a-week-ox-bow-summer-art-fellowship",
-  "slug": "300-a-week-ox-bow-summer-art-fellowship",
-  "name": "$300 a Week Ox-Bow Summer Art Fellowship",
-  "sponsor": "Ox-Bow School of Art & Artists' Residency",
+  "id": "poss-992-a-month-un-ocean-climate-internship",
+  "slug": "992-a-month-un-ocean-climate-internship",
+  "name": "€992 a Month UN Ocean Climate Internship",
+  "sponsor": "UN Climate Change (UNFCCC)",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Pasantía"
+  ],
+  "areas": [
+   "Clima",
+   "Medio ambiente",
+   "Género"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "parcial",
+  "amount": "Financiamiento parcial",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-03"
+  },
+  "notes": "Pasantía de UN Climate Change (UNFCCC). Financiamiento parcial. La convocatoria cierra a las 23:59 (Europe/Berlin); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://unfccc.int/about-us/internships",
+  "applyUrl": "https://unfccc.int/about-us/internships",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-1-000-remote-constellations-climate-fellowship",
+  "slug": "1-000-remote-constellations-climate-fellowship",
+  "name": "$1,000 Remote Constellations Climate Fellowship",
+  "sponsor": "Climate Curve",
   "source": "becas",
   "sourceName": "The Possibilists (thepossibilists.org/directory)",
   "types": [
    "Fellowship"
   ],
   "areas": [
-   "Arte y cultura"
+   "Clima"
   ],
   "levels": [
    "recien-graduado",
@@ -29436,9 +29470,43 @@
    "kind": "exacta",
    "date": "2027-01-04"
   },
-  "notes": "Fellowship de Ox-Bow School of Art & Artists' Residency. Totalmente financiado. La convocatoria cierra a las 23:59 (America/Detroit); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://www.ox-bow.org/fellowship-program",
-  "applyUrl": "https://www.ox-bow.org/fellowship-program",
+  "notes": "Fellowship de Climate Curve. Totalmente financiado. La convocatoria cierra a las 23:59 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.climatecurve.org/constellations-positions",
+  "applyUrl": "https://www.climatecurve.org/constellations-positions",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-chf-120-000-de-vigier-startup-award",
+  "slug": "chf-120-000-de-vigier-startup-award",
+  "name": "CHF 120,000 de Vigier Startup Award",
+  "sponsor": "W.A. de Vigier Stiftung",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Premio"
+  ],
+  "areas": [
+   "Emprendimiento"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Suiza"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Suiza. Hasta los 47 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-04"
+  },
+  "notes": "Premio de W.A. de Vigier Stiftung. Totalmente financiado. La convocatoria cierra a las 23:59 (Europe/Zurich); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://devigier.ch/apply/",
+  "applyUrl": "https://devigier.ch/apply/",
   "updatedAt": "2026-12-22"
  },
  {
@@ -29710,6 +29778,39 @@
   "notes": "Pasantía de Society of Audiovisual Authors (SAA). Financiamiento parcial. La convocatoria cierra a las 23:59 (Europe/Brussels); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://www.saa-authors.eu/vacancy",
   "applyUrl": "https://www.saa-authors.eu/vacancy",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-17-an-hour-remote-library-of-congress-internship",
+  "slug": "17-an-hour-remote-library-of-congress-internship",
+  "name": "$17 an Hour Remote Library of Congress Internship",
+  "sponsor": "Library of Congress",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Pasantía"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-05"
+  },
+  "notes": "Pasantía de Library of Congress. Totalmente financiado. La convocatoria cierra a las 23:59 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.usajobs.gov/job/897103700",
+  "applyUrl": "https://www.usajobs.gov/job/897103700",
   "updatedAt": "2026-12-22"
  },
  {
@@ -30149,6 +30250,40 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-up-to-450-000-ukraine-disability-inclusion-grant",
+  "slug": "up-to-450-000-ukraine-disability-inclusion-grant",
+  "name": "Up to $450,000 Ukraine Disability Inclusion Grant",
+  "sponsor": "Global Disability Fund (GDF)",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fondos"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Ucrania"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Ucrania. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-06"
+  },
+  "notes": "Fondos de Global Disability Fund (GDF). Totalmente financiado. La convocatoria cierra a las 23:59 (Europe/Kyiv); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://globaldisabilityfund.org/call-for-proposals-strengthening-disability-inclusive-humanitarian-services-in-ukraine/",
+  "applyUrl": "https://globaldisabilityfund.org/call-for-proposals-strengthening-disability-inclusive-humanitarian-services-in-ukraine/",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-1-200-responsible-tech-and-ai-fellowship",
   "slug": "1-200-responsible-tech-and-ai-fellowship",
   "name": "€1,200 Responsible Tech and AI Fellowship",
@@ -30287,6 +30422,72 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-up-to-400-000-eu-sport-supports-grant",
+  "slug": "up-to-400-000-eu-sport-supports-grant",
+  "name": "Up to €400,000 EU Sport Supports Grant",
+  "sponsor": "European Education and Culture Executive Agency (EACEA), European Commission",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fondos"
+  ],
+  "areas": [
+   "Género"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para . La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-07"
+  },
+  "notes": "Fondos de European Education and Culture Executive Agency (EACEA), European Commission. Totalmente financiado. La convocatoria cierra a las 17:00 (Europe/Brussels); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/PPPA-SPORT-2026-EMERGENCY-YOUTH",
+  "applyUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/PPPA-SPORT-2026-EMERGENCY-YOUTH",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-2-000-public-domain-film-contest",
+  "slug": "2-000-public-domain-film-contest",
+  "name": "$2,000 Public Domain Film Contest",
+  "sponsor": "Internet Archive",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Competencia"
+  ],
+  "areas": [
+   "Periodismo"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "varia",
+  "amount": "Sin dinero directo: el valor está en la formación, la red o la visibilidad",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-08"
+  },
+  "notes": "Competencia de Internet Archive. Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 23:59 (America/Los_Angeles); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+  "applyUrl": "https://blog.archive.org/2026/11/10/2027-public-domain-film-contest/",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-5-000-big-bets-fellowship-for-us-leaders",
   "slug": "5-000-big-bets-fellowship-for-us-leaders",
   "name": "$5,000 Big Bets Fellowship for US Leaders",
@@ -30315,39 +30516,6 @@
   "notes": "Fellowship de The Rockefeller Foundation. Totalmente financiado. La convocatoria cierra a las 12:00 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://www.rockefellerfoundation.org/fellowships-convenings/big-bets-fellowships/united-states/",
   "applyUrl": "https://www.rockefellerfoundation.org/fellowships-convenings/big-bets-fellowships/united-states/",
-  "updatedAt": "2026-12-22"
- },
- {
-  "id": "poss-diana-award-for-young-changemakers",
-  "slug": "diana-award-for-young-changemakers",
-  "name": "Diana Award for Young Changemakers",
-  "sponsor": "The Diana Award",
-  "source": "financiamiento",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Premio"
-  ],
-  "areas": [
-   "Liderazgo"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "varia",
-  "amount": "Sin dinero directo: el valor está en la formación, la red o la visibilidad",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. De 16 a 24 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2027-01-08"
-  },
-  "notes": "Premio de The Diana Award. Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 17:00 (Europe/London); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://diana-award.org.uk/our-programmes-and-initiatives/award-and-development/about-the-award/diana-award-nomination-centre",
-  "applyUrl": "https://diana-award.org.uk/our-programmes-and-initiatives/award-and-development/about-the-award/diana-award-nomination-centre",
   "updatedAt": "2026-12-22"
  },
  {
@@ -30513,40 +30681,6 @@
   "notes": "Pasantía de U.S. Chamber of Commerce. Financiamiento parcial. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://www.uschamber.com/internship-program",
   "applyUrl": "https://www.uschamber.com/internship-program",
-  "updatedAt": "2026-12-22"
- },
- {
-  "id": "poss-united-hacks-v8-online-hackathon",
-  "slug": "united-hacks-v8-online-hackathon",
-  "name": "United Hacks V8 Online Hackathon",
-  "sponsor": "Hack United",
-  "source": "financiamiento",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Competencia"
-  ],
-  "areas": [
-   "Impacto social"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "varia",
-  "amount": "Sin dinero directo: el valor está en la formación, la red o la visibilidad",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. Desde los 13 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2027-01-08"
-  },
-  "notes": "Competencia de Hack United. Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 19:00 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://unitedhacks.hackunited.org/",
-  "applyUrl": "https://unitedhacks.hackunited.org/",
   "updatedAt": "2026-12-22"
  },
  {
@@ -30884,6 +31018,75 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-global-health-hub-netherlands-youth-advisory-body",
+  "slug": "global-health-hub-netherlands-youth-advisory-body",
+  "name": "Global Health Hub Netherlands Youth Advisory Body",
+  "sponsor": "Global Health Hub Netherlands (GHH-NL), with IFMSA-NL",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Programa"
+  ],
+  "areas": [
+   "Clima",
+   "Salud"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Países Bajos"
+  ],
+  "funding": "varia",
+  "amount": "Sin dinero directo: el valor está en la formación, la red o la visibilidad",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Países Bajos. Hasta los 30 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-10"
+  },
+  "notes": "Programa de Global Health Hub Netherlands (GHH-NL), with IFMSA-NL. Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 23:59 (Europe/Amsterdam); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.globalhealthhub.nl/youth-advisory-body",
+  "applyUrl": "https://www.globalhealthhub.nl/youth-advisory-body",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-united-hacks-v8-online-hackathon",
+  "slug": "united-hacks-v8-online-hackathon",
+  "name": "United Hacks V8 Online Hackathon",
+  "sponsor": "Hack United",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Competencia"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "varia",
+  "amount": "Sin dinero directo: el valor está en la formación, la red o la visibilidad",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. Desde los 13 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-10"
+  },
+  "notes": "Competencia de Hack United. Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 12:00 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://unitedhacks.hackunited.org/",
+  "applyUrl": "https://unitedhacks.hackunited.org/",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-1-000-wisden-cricket-photography-competition",
   "slug": "1-000-wisden-cricket-photography-competition",
   "name": "£1,000 Wisden Cricket Photography Competition",
@@ -30915,6 +31118,39 @@
   "notes": "Competencia de Wisden (Bloomsbury Publishing Plc and Cricket Properties Ltd). Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://wpoty.wisden.com/2026",
   "applyUrl": "https://wpoty.wisden.com/2026",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-6-000-entrepreneurs-first-founder-fellowship",
+  "slug": "6-000-entrepreneurs-first-founder-fellowship",
+  "name": "£6,000 Entrepreneurs First Founder Fellowship",
+  "sponsor": "Entrepreneurs First",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Emprendimiento"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "parcial",
+  "amount": "Financiamiento parcial",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-10"
+  },
+  "notes": "Fellowship de Entrepreneurs First. Financiamiento parcial. La convocatoria cierra a las 23:59 (Europe/London); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://apply.joinef.com/",
+  "applyUrl": "https://apply.joinef.com/",
   "updatedAt": "2026-12-22"
  },
  {
@@ -31560,6 +31796,73 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-paid-harvard-cancer-research-internship-with-housing",
+  "slug": "paid-harvard-cancer-research-internship-with-housing",
+  "name": "Paid Harvard Cancer Research Internship With Housing",
+  "sponsor": "Harvard Cancer Consortium (HCC)",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Pasantía"
+  ],
+  "areas": [
+   "Ciencia"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-13"
+  },
+  "notes": "Pasantía de Harvard Cancer Consortium (HCC). Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.hcc.harvard.edu/training/high-school-college-postbacc/cure-rai-program",
+  "applyUrl": "https://www.hcc.harvard.edu/training/high-school-college-postbacc/cure-rai-program",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-paid-harvard-cancer-research-summer-internship",
+  "slug": "paid-harvard-cancer-research-summer-internship",
+  "name": "Paid Harvard Cancer Research Summer Internship",
+  "sponsor": "Harvard Cancer Consortium (HCC)",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Pasantía"
+  ],
+  "areas": [
+   "Salud",
+   "Ciencia"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Estados Unidos. Desde los 16 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-13"
+  },
+  "notes": "Pasantía de Harvard Cancer Consortium (HCC). Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.hcc.harvard.edu/training/high-school-college-postbacc/cure-summer-only-program",
+  "applyUrl": "https://www.hcc.harvard.edu/training/high-school-college-postbacc/cure-summer-only-program",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-paid-television-academy-foundation-summer-internship",
   "slug": "paid-television-academy-foundation-summer-internship",
   "name": "Paid Television Academy Foundation Summer Internship",
@@ -31760,6 +32063,37 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-funded-awf-wall-policy-fellowship-with-unep",
+  "slug": "funded-awf-wall-policy-fellowship-with-unep",
+  "name": "Funded AWF-Wall Policy Fellowship With UNEP",
+  "sponsor": "African Wildlife Foundation",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Medio ambiente"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para . De 20 a 35 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-14"
+  },
+  "notes": "Fellowship de African Wildlife Foundation. Totalmente financiado. La convocatoria cierra a las 23:59 (Africa/Nairobi); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://awfchuckwallprogram.submit.com/show/19",
+  "applyUrl": "https://awfchuckwallprogram.submit.com/show/19",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-remote-spar-ai-safety-research-fellowship",
   "slug": "remote-spar-ai-safety-research-fellowship",
   "name": "Remote SPAR AI Safety Research Fellowship",
@@ -31862,6 +32196,40 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-up-to-us-150-000-regional-ai-school-grant",
+  "slug": "up-to-us-150-000-regional-ai-school-grant",
+  "name": "Up to US$150,000 Regional AI School Grant",
+  "sponsor": "UN Women Europe and Central Asia Regional Office",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fondos"
+  ],
+  "areas": [
+   "Inteligencia artificial",
+   "Educación",
+   "Género"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para . La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-14"
+  },
+  "notes": "Fondos de UN Women Europe and Central Asia Regional Office. Totalmente financiado. La convocatoria cierra a las 17:00 (Europe/Berlin); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://eca.unwomen.org/en/programme-implementation/2026/12/unw-eca-ro-cfp-2026-03",
+  "applyUrl": "https://eca.unwomen.org/en/programme-implementation/2026/12/unw-eca-ro-cfp-2026-03",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-75-000-women-techeu-deep-tech-grant",
   "slug": "75-000-women-techeu-deep-tech-grant",
   "name": "€75,000 Women TechEU Deep Tech Grant",
@@ -31894,6 +32262,39 @@
   "notes": "Fondos de Women TechEU 2 EIC consortium (led by Sploro), funded by the European Innovation Council. Totalmente financiado. La convocatoria cierra a las 17:00 (Europe/Brussels); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://womentecheurope.eu/active-calls/",
   "applyUrl": "https://womentecheurope.eu/active-calls/",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-1-000-public-ai-policy-fellowship",
+  "slug": "1-000-public-ai-policy-fellowship",
+  "name": "$1,000 Public AI Policy Fellowship",
+  "sponsor": "Public AI Network",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Inteligencia artificial"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-15"
+  },
+  "notes": "Fellowship de Public AI Network. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://publicai.network/policy-fellowship/",
+  "applyUrl": "https://publicai.network/policy-fellowship/",
   "updatedAt": "2026-12-22"
  },
  {
@@ -32066,6 +32467,40 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-courants-du-monde-cultural-stay-in-france",
+  "slug": "courants-du-monde-cultural-stay-in-france",
+  "name": "Courants du Monde Cultural Stay in France",
+  "sponsor": "French Ministry of Culture (Ministère de la Culture)",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Programa"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "parcial",
+  "amount": "Financiamiento parcial",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-15"
+  },
+  "notes": "Programa de French Ministry of Culture (Ministère de la Culture). Financiamiento parcial. La convocatoria cierra a las 23:59 (Europe/Paris); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.culture.gouv.fr/en/catalogue-des-demarches-et-subventions/appels-a-projets-candidatures/courants-du-monde-cultural-stay-2027",
+  "applyUrl": "https://www.culture.gouv.fr/en/catalogue-des-demarches-et-subventions/appels-a-projets-candidatures/courants-du-monde-cultural-stay-2027",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-free-fxb-climate-advocates-training-program",
   "slug": "free-fxb-climate-advocates-training-program",
   "name": "Free FXB Climate Advocates Training Program",
@@ -32200,6 +32635,38 @@
   "notes": "Taller de The Allstate Foundation, with the Kellogg School Center for Nonprofit Management at Northwestern University. Totalmente financiado. La convocatoria cierra a las 17:00 (America/Chicago); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://www.kellogg.northwestern.edu/executive-education/nonprofit-management/np-emerging/",
   "applyUrl": "https://www.kellogg.northwestern.edu/executive-education/nonprofit-management/np-emerging/",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-funded-awf-wall-leadership-fellowship",
+  "slug": "funded-awf-wall-leadership-fellowship",
+  "name": "Funded AWF-Wall Leadership Fellowship",
+  "sponsor": "African Wildlife Foundation",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Medio ambiente",
+   "Liderazgo"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para . De 20 a 35 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-15"
+  },
+  "notes": "Fellowship de African Wildlife Foundation. Totalmente financiado. La convocatoria cierra a las 23:59 (Africa/Nairobi); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://awfchuckwallprogram.submit.com/show/20",
+  "applyUrl": "https://awfchuckwallprogram.submit.com/show/20",
   "updatedAt": "2026-12-22"
  },
  {
@@ -32711,6 +33178,39 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-public-voices-fellowship-on-childhood-sexual-violence",
+  "slug": "public-voices-fellowship-on-childhood-sexual-violence",
+  "name": "Public Voices Fellowship on Childhood Sexual Violence",
+  "sponsor": "To Zero and The OpEd Project",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. Desde los 18 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-16"
+  },
+  "notes": "Fellowship de To Zero and The OpEd Project. Totalmente financiado. La convocatoria cierra a las 23:59 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://to-zero.org/latest/applications-open-public-voices-fellowship",
+  "applyUrl": "https://to-zero.org/latest/applications-open-public-voices-fellowship",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-up-to-10-000-kye-s-climate-action-grant",
   "slug": "up-to-10-000-kye-s-climate-action-grant",
   "name": "Up to $10,000 Kye's Climate Action Grant",
@@ -33016,6 +33516,37 @@
   "notes": "Programa de World Economic Forum. Financiamiento parcial. La convocatoria cierra a las 23:59 (Europe/Zurich); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://initiatives.weforum.org/hoffmann-planetary-futures/home",
   "applyUrl": "https://initiatives.weforum.org/hoffmann-planetary-futures/home",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-paid-resource-governance-internship-in-ghana",
+  "slug": "paid-resource-governance-internship-in-ghana",
+  "name": "Paid Resource Governance Internship in Ghana",
+  "sponsor": "Africa Centre for Energy Policy (ACEP)",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Pasantía"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado"
+  ],
+  "destinations": [],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para . Hasta los 32 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-18"
+  },
+  "notes": "Pasantía de Africa Centre for Energy Policy (ACEP). Totalmente financiado. La convocatoria cierra a las 23:59 (Africa/Accra); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://acep.africa/nextgen",
+  "applyUrl": "https://acep.africa/nextgen",
   "updatedAt": "2026-12-22"
  },
  {
@@ -33429,6 +33960,39 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-25-an-hour-scowcroft-nye-fellowship",
+  "slug": "25-an-hour-scowcroft-nye-fellowship",
+  "name": "$25 an Hour Scowcroft-Nye Fellowship",
+  "sponsor": "Aspen Strategy Group, Aspen Institute",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Salud"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-21"
+  },
+  "notes": "Fellowship de Aspen Strategy Group, Aspen Institute. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.aspensecurityforum.org/aspen-strategy-group/scowcroft-nye-fellowship/",
+  "applyUrl": "https://www.aspensecurityforum.org/aspen-strategy-group/scowcroft-nye-fellowship/",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-chf-94-a-day-cern-summer-studentship",
   "slug": "chf-94-a-day-cern-summer-studentship",
   "name": "CHF 94 a Day CERN Summer Studentship",
@@ -33492,6 +34056,40 @@
   "notes": "Pasantía de CERN openlab (CERN, the European Organization for Nuclear Research). Totalmente financiado. La convocatoria cierra a las 23:59 (Europe/Zurich); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://openlab.cern/cern-openlab-summer-student-programme/",
   "applyUrl": "https://openlab.cern/cern-openlab-summer-student-programme/",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-disability-inclusion-learning-cohort-for-funders",
+  "slug": "disability-inclusion-learning-cohort-for-funders",
+  "name": "Disability Inclusion Learning Cohort for Funders",
+  "sponsor": "Disability Rights Fund (DRF)",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Taller"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "parcial",
+  "amount": "Financiamiento parcial",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-21"
+  },
+  "notes": "Taller de Disability Rights Fund (DRF). Financiamiento parcial. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.disabilityrightsfund.org/drflearningcohort/",
+  "applyUrl": "https://www.disabilityrightsfund.org/drflearningcohort/",
   "updatedAt": "2026-12-22"
  },
  {
@@ -34037,6 +34635,40 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-black-funding-network-live-pitch-grant",
+  "slug": "black-funding-network-live-pitch-grant",
+  "name": "Black Funding Network Live Pitch Grant",
+  "sponsor": "Black Funding Network",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fondos"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Reino Unido"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Reino Unido. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-26"
+  },
+  "notes": "Fondos de Black Funding Network. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.blackfundingnetwork.org/who-can-apply-for-funding-with-black-funding-network/",
+  "applyUrl": "https://www.blackfundingnetwork.org/who-can-apply-for-funding-with-black-funding-network/",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-paid-nih-summer-research-internship",
   "slug": "paid-nih-summer-research-internship",
   "name": "Paid NIH Summer Research Internship",
@@ -34068,6 +34700,40 @@
   "notes": "Pasantía de National Institutes of Health (NIH), Office of Intramural Training and Education. Financiamiento parcial. La convocatoria cierra a las 12:00 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://www.training.nih.gov/research-training/pb/sip/",
   "applyUrl": "https://www.training.nih.gov/research-training/pb/sip/",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-up-to-450-000-disability-inclusive-humanitarian-grant",
+  "slug": "up-to-450-000-disability-inclusive-humanitarian-grant",
+  "name": "Up to $450,000 Disability-Inclusive Humanitarian Grant",
+  "sponsor": "Global Disability Fund (GDF)",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fondos"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-26"
+  },
+  "notes": "Fondos de Global Disability Fund (GDF). Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://globaldisabilityfund.org/call-proposals-disability-inclusive-humanitarian/",
+  "applyUrl": "https://globaldisabilityfund.org/call-proposals-disability-inclusive-humanitarian/",
   "updatedAt": "2026-12-22"
  },
  {
@@ -34476,6 +35142,40 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-40-000-unesco-kalinga-science-communication-prize",
+  "slug": "40-000-unesco-kalinga-science-communication-prize",
+  "name": "$40,000 UNESCO Kalinga Science Communication Prize",
+  "sponsor": "UNESCO",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Premio"
+  ],
+  "areas": [
+   "Ciencia"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-31"
+  },
+  "notes": "Premio de UNESCO. Totalmente financiado. La convocatoria cierra a las 23:59 (Europe/Paris); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.unesco.org/en/articles/2026/2027-call-applications-unesco-kalinga-prize-popularization-science",
+  "applyUrl": "https://www.unesco.org/en/articles/2026/2027-call-applications-unesco-kalinga-prize-popularization-science",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-60-000-a-year-journalism-fellowship",
   "slug": "60-000-a-year-journalism-fellowship",
   "name": "$60,000 a Year Journalism Fellowship",
@@ -34529,15 +35229,15 @@
   "destinations": [
    "Mundial"
   ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
+  "funding": "parcial",
+  "amount": "Financiamiento parcial",
   "citizenship": "ver-notas",
   "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
   "deadline": {
    "kind": "exacta",
    "date": "2027-01-31"
   },
-  "notes": "Pasantía de Smithsonian National Air and Space Museum. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "notes": "Pasantía de Smithsonian National Air and Space Museum. Financiamiento parcial. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://airandspace.si.edu/get-involved/internships",
   "applyUrl": "https://airandspace.si.edu/get-involved/internships",
   "updatedAt": "2026-12-22"
@@ -34950,6 +35650,40 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-up-to-25-000-nordstrom-community-grant",
+  "slug": "up-to-25-000-nordstrom-community-grant",
+  "name": "Up to $25,000 Nordstrom Community Grant",
+  "sponsor": "Nordstrom",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fondos"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-31"
+  },
+  "notes": "Fondos de Nordstrom. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.nordstrom.com/browse/impact/people/our-communities/community-grants",
+  "applyUrl": "https://www.nordstrom.com/browse/impact/people/our-communities/community-grants",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-up-to-5-000-commonwealth-youth-award",
   "slug": "up-to-5-000-commonwealth-youth-award",
   "name": "Up to £5,000 Commonwealth Youth Award",
@@ -35222,6 +35956,37 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-20-an-hour-douglass-project-summer-fellowship",
+  "slug": "20-an-hour-douglass-project-summer-fellowship",
+  "name": "$20 an Hour Douglass Project Summer Fellowship",
+  "sponsor": "The Frederick Douglass Project for Justice",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para . La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-01"
+  },
+  "notes": "Fellowship de The Frederick Douglass Project for Justice. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.douglassproject.org/fellowship-program",
+  "applyUrl": "https://www.douglassproject.org/fellowship-program",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-250-000-bolger-foundation-capital-grant",
   "slug": "250-000-bolger-foundation-capital-grant",
   "name": "$250,000 Bolger Foundation Capital Grant",
@@ -35254,6 +36019,39 @@
   "notes": "Fondos de The Bolger Foundation. Totalmente financiado. La convocatoria cierra a las 17:00 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://www.thebolgerfoundation.org/guidelines",
   "applyUrl": "https://www.thebolgerfoundation.org/guidelines",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-300-a-week-ox-bow-summer-art-fellowship",
+  "slug": "300-a-week-ox-bow-summer-art-fellowship",
+  "name": "$300 a Week Ox-Bow Summer Art Fellowship",
+  "sponsor": "Ox-Bow School of Art & Artists' Residency",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Arte y cultura"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-01"
+  },
+  "notes": "Fellowship de Ox-Bow School of Art & Artists' Residency. Totalmente financiado. La convocatoria cierra a las 23:59 (America/Detroit); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.ox-bow.org/fellowship-program",
+  "applyUrl": "https://www.ox-bow.org/fellowship-program",
   "updatedAt": "2026-12-22"
  },
  {
@@ -36771,6 +37569,38 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-250-000-kbf-africa-prize",
+  "slug": "250-000-kbf-africa-prize",
+  "name": "€250,000 KBF Africa Prize",
+  "sponsor": "King Baudouin Foundation",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Premio"
+  ],
+  "areas": [
+   "Género"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para . La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-25"
+  },
+  "notes": "Premio de King Baudouin Foundation. Totalmente financiado. La convocatoria cierra a las 23:59 (Europe/Brussels); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://kbs-frb.be/en/kbf-africa-prize-2027-2028",
+  "applyUrl": "https://kbs-frb.be/en/kbf-africa-prize-2027-2028",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-up-to-7-million-build-to-scale-grant",
   "slug": "up-to-7-million-build-to-scale-grant",
   "name": "Up to $7 Million Build to Scale Grant",
@@ -37079,6 +37909,40 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-up-to-25-000-cogir-foundation-grant",
+  "slug": "up-to-25-000-cogir-foundation-grant",
+  "name": "Up to $25,000 Cogir Foundation Grant",
+  "sponsor": "Cogir Foundation (Cogir USA)",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fondos"
+  ],
+  "areas": [
+   "Salud"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-28"
+  },
+  "notes": "Fondos de Cogir Foundation (Cogir USA). Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://cogirusa.com/about-us/cogir-foundation/",
+  "applyUrl": "https://cogirusa.com/about-us/cogir-foundation/",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-young-voices-anthology-call-for-writers",
   "slug": "young-voices-anthology-call-for-writers",
   "name": "Young Voices Anthology Call for Writers",
@@ -37110,6 +37974,38 @@
   "notes": "Competencia de Young Voices of the World Book Capitals. Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 23:59 (Asia/Dubai); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://form.jotform.com/Youngvoices/termsandcondtions",
   "applyUrl": "https://form.jotform.com/Youngvoices/termsandcondtions",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-1-000-tsl-international-student-competition",
+  "slug": "1-000-tsl-international-student-competition",
+  "name": "£1,000 TSL International Student Competition",
+  "sponsor": "Trust for Sustainable Living",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Competencia"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "secundaria"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "varia",
+  "amount": "Sin dinero directo: el valor está en la formación, la red o la visibilidad",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. De 7 a 18 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-28"
+  },
+  "notes": "Competencia de Trust for Sustainable Living. Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate",
+  "applyUrl": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate",
   "updatedAt": "2026-12-22"
  },
  {
@@ -37283,6 +38179,75 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-10-000-mental-health-journalism-fellowship",
+  "slug": "10-000-mental-health-journalism-fellowship",
+  "name": "$10,000 Mental Health Journalism Fellowship",
+  "sponsor": "The Carter Center",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Salud",
+   "Periodismo"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-03-02"
+  },
+  "notes": "Fellowship de The Carter Center. Totalmente financiado. La convocatoria cierra a las 23:59 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://mentalhealthjournalism.org/become-a-fellow/",
+  "applyUrl": "https://mentalhealthjournalism.org/become-a-fellow/",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-mental-health-and-climate-journalism-fellowship",
+  "slug": "mental-health-and-climate-journalism-fellowship",
+  "name": "Mental Health and Climate Journalism Fellowship",
+  "sponsor": "The Carter Center",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Clima",
+   "Salud",
+   "Periodismo"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-03-02"
+  },
+  "notes": "Fellowship de The Carter Center. Totalmente financiado. La convocatoria cierra a las 23:59 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://mentalhealthjournalism.org/become-a-fellow/",
+  "applyUrl": "https://mentalhealthjournalism.org/become-a-fellow/",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-paid-nasa-summer-2027-internships",
   "slug": "paid-nasa-summer-2027-internships",
   "name": "Paid NASA Summer 2027 Internships",
@@ -37383,6 +38348,40 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-up-to-2-5-million-sports-visitor-program-grant",
+  "slug": "up-to-2-5-million-sports-visitor-program-grant",
+  "name": "Up to $2.5 Million Sports Visitor Program Grant",
+  "sponsor": "U.S. Department of State, Bureau of Educational and Cultural Affairs (Office of Sports Diplomacy)",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fondos"
+  ],
+  "areas": [
+   "Impacto social"
+  ],
+  "levels": [
+   "pregrado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-03-10"
+  },
+  "notes": "Fondos de U.S. Department of State, Bureau of Educational and Cultural Affairs (Office of Sports Diplomacy). Totalmente financiado. La convocatoria cierra a las 23:59 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.state.gov/eca-grant-opportunities/",
+  "applyUrl": "https://www.state.gov/eca-grant-opportunities/",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-technovation-girls-app-building-competition",
   "slug": "technovation-girls-app-building-competition",
   "name": "Technovation Girls App Building Competition",
@@ -37447,6 +38446,39 @@
   "notes": "Fondos de European Education and Culture Executive Agency (EACEA), for the European Commission's Erasmus+ Programme. Totalmente financiado. La convocatoria cierra a las 17:00 (Europe/Brussels); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T01-EdTech",
   "applyUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-EDU-2027-POL-EXP-T01-EdTech",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-700-a-month-sojourners-fellowship",
+  "slug": "700-a-month-sojourners-fellowship",
+  "name": "$700 a Month Sojourners Fellowship",
+  "sponsor": "Sojourners",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Salud"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Estados Unidos. Desde los 21 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-03-12"
+  },
+  "notes": "Fellowship de Sojourners. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://sojo.net/about-us/who-we-are/fellowships",
+  "applyUrl": "https://sojo.net/about-us/who-we-are/fellowships",
   "updatedAt": "2026-12-22"
  },
  {
@@ -37516,6 +38548,39 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "poss-5-000-arts-writers-fellowship",
+  "slug": "5-000-arts-writers-fellowship",
+  "name": "$5,000 Arts Writers Fellowship",
+  "sponsor": "Daniel K. Inouye National Center for the Preservation of Democracy at the Japanese American National Museum (JANM)",
+  "source": "becas",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Arte y cultura"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para Estados Unidos. Desde los 18 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-03-18"
+  },
+  "notes": "Fellowship de Daniel K. Inouye National Center for the Preservation of Democracy at the Japanese American National Museum (JANM). Totalmente financiado. La convocatoria cierra a las 23:59 (America/Denver); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.janm.org/democracy/arts-writer-fellowship",
+  "applyUrl": "https://www.janm.org/democracy/arts-writer-fellowship",
+  "updatedAt": "2026-12-22"
+ },
+ {
   "id": "poss-500-000-veteran-housing-grant-for-nonprofits",
   "slug": "500-000-veteran-housing-grant-for-nonprofits",
   "name": "$500,000 Veteran Housing Grant for Nonprofits",
@@ -37547,6 +38612,38 @@
   "notes": "Fondos de The Home Depot Foundation. Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://corporate.homedepot.com/page/veteran-housing-grants",
   "applyUrl": "https://corporate.homedepot.com/page/veteran-housing-grants",
+  "updatedAt": "2026-12-22"
+ },
+ {
+  "id": "poss-international-children-s-peace-prize-nominations",
+  "slug": "international-children-s-peace-prize-nominations",
+  "name": "International Children's Peace Prize Nominations",
+  "sponsor": "KidsRights Foundation",
+  "source": "financiamiento",
+  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "types": [
+   "Premio"
+  ],
+  "areas": [
+   "Derechos humanos"
+  ],
+  "levels": [
+   "secundaria"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "completa",
+  "amount": "Totalmente financiado",
+  "citizenship": "ver-notas",
+  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. De 13 a 17 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-03-31"
+  },
+  "notes": "Premio de KidsRights Foundation. Totalmente financiado. La convocatoria cierra a las 17:00 (Europe/Amsterdam); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize-2027/",
+  "applyUrl": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize-2027/",
   "updatedAt": "2026-12-22"
  },
  {
@@ -37618,35 +38715,34 @@
   "updatedAt": "2026-12-22"
  },
  {
-  "id": "poss-50-000-international-children-s-peace-prize",
-  "slug": "50-000-international-children-s-peace-prize",
-  "name": "€50,000 International Children's Peace Prize",
-  "sponsor": "KidsRights Foundation",
-  "source": "financiamiento",
+  "id": "poss-sprinng-writing-fellowship-for-african-writers",
+  "slug": "sprinng-writing-fellowship-for-african-writers",
+  "name": "Sprinng Writing Fellowship for African Writers",
+  "sponsor": "Sprinng",
+  "source": "becas",
   "sourceName": "The Possibilists (thepossibilists.org/directory)",
   "types": [
-   "Premio"
+   "Fellowship"
   ],
   "areas": [
-   "Derechos humanos"
+   "Arte y cultura"
   ],
   "levels": [
-   "secundaria"
+   "pregrado",
+   "recien-graduado"
   ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. De 13 a 17 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "destinations": [],
+  "funding": "varia",
+  "amount": "Sin dinero directo: el valor está en la formación, la red o la visibilidad",
+  "citizenship": "paises-elegibles",
+  "citizenshipRaw": "Solo para . De 18 a 26 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
   "deadline": {
    "kind": "exacta",
-   "date": "2027-03-31"
+   "date": "2027-04-15"
   },
-  "notes": "Premio de KidsRights Foundation. Totalmente financiado. La convocatoria cierra a las 17:00 (Europe/Amsterdam); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize-2027/",
-  "applyUrl": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize-2027/",
+  "notes": "Fellowship de Sprinng. Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
+  "url": "https://sprinng.org/writing-fellowship",
+  "applyUrl": "https://sprinng.org/writing-fellowship",
   "updatedAt": "2026-12-22"
  },
  {
