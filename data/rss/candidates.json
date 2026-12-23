@@ -63805,5 +63805,48 @@
    "url": "https://opportunitiescorners.com/19th-apng-camp-2027-in-malaysia/",
    "updatedAt": "2026-12-22"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100101",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/23/fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-open-university-uk-2027-2028/",
+  "title": "Fully Funded PhD Studentship in Public Leadership and Social Enterprise at The Open University, UK – 2027/2028",
+  "publishedAt": "2026-12-23T02:46:17+00:00",
+  "fetchedAt": "2026-12-23T03:13:36+00:00",
+  "estado": "descartada",
+  "motivo": "No admite dominicanos (english language requirements applicants who are not citizens of the united kingdom or ireland must demonstrate their english language competency).",
+  "oportunidad": {
+   "id": "rss-fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-o",
+   "slug": "fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-o",
+   "name": "Fully Funded PhD Studentship in Public Leadership and Social Enterprise at The Open University, UK – 2027/2028",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Investigación"
+   ],
+   "areas": [
+    "Derecho",
+    "Negocios"
+   ],
+   "levels": [
+    "pregrado",
+    "maestria",
+    "doctorado",
+    "profesional"
+   ],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "completa",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "english language requirements applicants who are not citizens of the united kingdom or ireland must demonstrate their english language competency",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-31"
+   },
+   "notes": "Are you an aspiring researcher interested in public leadership, social entrepreneurship, inclusion, entrepreneurial identity, and the role of business in addressing social inequalities?",
+   "url": "https://opportunitiesforyouth.org/2026/12/23/fully-funded-phd-studentship-in-public-leadership-and-social-enterprise-at-the-open-university-uk-2027-2028/",
+   "updatedAt": "2026-12-23"
+  }
  }
 ]
