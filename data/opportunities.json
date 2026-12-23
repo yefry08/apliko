@@ -27809,6 +27809,74 @@
   "updatedAt": "2026-12-22"
  },
  {
+  "id": "rss-youth-ambassadors-program-2027",
+  "slug": "youth-ambassadors-program-2027",
+  "name": "Youth Ambassadors Program 2027",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Inteligencia artificial",
+   "Tecnología",
+   "Negocios",
+   "Educación"
+  ],
+  "levels": [
+   "secundaria"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "completa",
+  "citizenship": "global",
+  "citizenshipRaw": "the 2027 edition will include six outbound exchanges across asia, europe, latin america",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-15"
+  },
+  "notes": "The Youth Ambassadors Program – U.S.A. 2027 is offering exciting, fully funded international and domestic cultural exchange opportunities for American high school students aged 15–17 and adult mentors who are passionate about youth leadership, intercultural understanding, technology, and community development.",
+  "url": "https://opportunitiesforyouth.org/2026/12/23/youth-ambassadors-program-2027-fully-funded-international-exchange-opportunities-for-u-s-high-school-students-and-adult-mentors/",
+  "applyUrl": "https://www.worldlearning.org/program/youth-ambassadors-program-usa/?apply=now",
+  "updatedAt": "2026-12-23"
+ },
+ {
+  "id": "rss-uniqlo-global-management-program-2027-in-japan",
+  "slug": "uniqlo-global-management-program-2027-in-japan",
+  "name": "UNIQLO Global Management Program 2027 in Japan",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Negocios",
+   "Medio ambiente",
+   "Artes"
+  ],
+  "levels": [
+   "pregrado",
+   "maestria",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Japón"
+  ],
+  "funding": "completa",
+  "citizenship": "global",
+  "citizenshipRaw": "gmp) 2027 offers an exciting opportunity for ambitious university students from around the world to gain practical business knowledge, participate in leadership activities, and experience the oper",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-28"
+  },
+  "notes": "Are you an undergraduate or postgraduate student aspiring to become a global business leader? Would you like to gain first-hand experience in international business, interact with senior executives of one of the world’s leading fashion retail companies, and develop your leadership skills in Tokyo, Japan?",
+  "url": "https://opportunitiesforyouth.org/2026/12/23/uniqlo-global-management-program-2027-in-japan-fully-funded-six-day-leadership-programme-for-undergraduate-and-postgraduate-students-worldwide/",
+  "applyUrl": "https://fastretailing.wd3.myworkdayjobs.com/gmp2026/job/XMLNAME--Global--Fast-Retailing-s-Global-Management-Program-2027_R00000004183460",
+  "updatedAt": "2026-12-23"
+ },
+ {
   "id": "poss-20-an-hour-youth-climate-ambassador-fellowship",
   "slug": "20-an-hour-youth-climate-ambassador-fellowship",
   "name": "$20 an Hour Youth Climate Ambassador Fellowship",
