@@ -64492,5 +64492,435 @@
    "url": "https://opportunitydesk.org/2026/12/24/pin20-essay-competition-2027/",
    "updatedAt": "2026-12-24"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100184",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/24/unu-ias-scholarships-2027-in-japan-apply-for-msc-and-phd-programmes-in-sustainability-at-united-nations-university/",
+  "title": "UNU-IAS Scholarships 2027 in Japan: Apply for MSc and PhD Programmes in Sustainability at United Nations University",
+  "publishedAt": "2026-12-24T16:45:43+00:00",
+  "fetchedAt": "2026-12-24T17:36:51+00:00",
+  "estado": "descartada",
+  "motivo": "No admite dominicanos (ancial assistance to eligible doctoral candidates, particularly applicants from african countries included in the oecd dac list of oda recipients).",
+  "oportunidad": {
+   "id": "rss-unu-ias-scholarships-2027-in-japan",
+   "slug": "unu-ias-scholarships-2027-in-japan",
+   "name": "UNU-IAS Scholarships 2027 in Japan",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Políticas públicas",
+    "Medio ambiente",
+    "Ciencias"
+   ],
+   "levels": [
+    "maestria",
+    "doctorado",
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Japón"
+   ],
+   "funding": "estipendio",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "ancial assistance to eligible doctoral candidates, particularly applicants from african countries included in the oecd dac list of oda recipients",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-18"
+   },
+   "notes": "Applications are now open for the September 2027 intake of the postgraduate degree programmes offered by the United Nations University Institute for the Advanced Study of Sustainability (UNU-IAS) in Tokyo, Japan.",
+   "url": "https://opportunitiesforyouth.org/2026/12/24/unu-ias-scholarships-2027-in-japan-apply-for-msc-and-phd-programmes-in-sustainability-at-united-nations-university/",
+   "applyUrl": "https://unu.edu/ias/masters-degree/sustainability",
+   "updatedAt": "2026-12-24"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100178",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/24/bluedot-impact-deep-field-fellowship-2027-in-the-usa-fully-funded-ai-safety-fellowship-with-10000-stipend-flights-and-accommodation/",
+  "title": "BlueDot Impact Deep Field Fellowship 2027 in the USA: Fully Funded AI Safety Fellowship with $10,000 Stipend, Flights and Accommodation",
+  "publishedAt": "2026-12-24T14:07:56+00:00",
+  "fetchedAt": "2026-12-24T17:36:51+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-bluedot-impact-deep-field-fellowship-2027-in-the-usa",
+   "slug": "bluedot-impact-deep-field-fellowship-2027-in-the-usa",
+   "name": "BlueDot Impact Deep Field Fellowship 2027 in the USA",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Tecnología",
+    "Artes"
+   ],
+   "levels": [
+    "pregrado",
+    "profesional"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "the deep field fellowship accepts applications from people around the world, not only individuals who live in the united states",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-24"
+   },
+   "notes": "The BlueDot Impact Deep Field Fellowship 2027 is an intensive, eight-week, fully funded, in-person fellowship in San Francisco, United States, designed for individuals who want to build a career in artificial intelligence (AI) safety and contribute to ensuring that advanced AI benefits humanity.",
+   "url": "https://opportunitiesforyouth.org/2026/12/24/bluedot-impact-deep-field-fellowship-2027-in-the-usa-fully-funded-ai-safety-fellowship-with-10000-stipend-flights-and-accommodation/",
+   "applyUrl": "https://web.miniextensions.com/IyUWaBfWo0KQNFakbBF2?prefill_%5B%3E%5D+Program+round=recuN6dN6UEemI0NL&amp%3Bprefill_PostHog+Session+ID=01a2a833-59a3-785b-8af8-e4039c11f221&amp%3Bprefill_PostHog+Distinct+ID=01a2a833-59a7-77d5-b35e-e2dd83ef51b7",
+   "updatedAt": "2026-12-24"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100165",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/24/quaker-united-nations-summer-school-2027-in-switzerland-applications-now-open-for-young-people-aged-20-26/",
+  "title": "Quaker United Nations Summer School 2027 in Switzerland: Applications Now Open for Young People Aged 20–26",
+  "publishedAt": "2026-12-24T13:58:06+00:00",
+  "fetchedAt": "2026-12-24T17:36:51+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-quaker-united-nations-summer-school-2027-in-switzerland",
+   "slug": "quaker-united-nations-summer-school-2027-in-switzerland",
+   "name": "Quaker United Nations Summer School 2027 in Switzerland",
+   "sponsor": "Quaker United Nations Summer School (QUNSS) 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Programa de verano"
+   ],
+   "areas": [
+    "Medio ambiente",
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "Suiza"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-06"
+   },
+   "notes": "The Quaker United Nations Summer School (QUNSS) 2027 is inviting eligible young people to apply for an opportunity to participate in its summer programme, scheduled to take place from 5 to 15 July 2027 .",
+   "url": "https://opportunitiesforyouth.org/2026/12/24/quaker-united-nations-summer-school-2027-in-switzerland-applications-now-open-for-young-people-aged-20-26/",
+   "updatedAt": "2026-12-24"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100167",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/24/aziz-foundation-masters-scholarships-2027-28-in-the-uk-100-tuition-fee-scholarships-for-british-muslim-students/",
+  "title": "Aziz Foundation Masters Scholarships 2027/28 in the UK – 100% Tuition Fee Scholarships for British Muslim Students",
+  "publishedAt": "2026-12-24T12:30:31+00:00",
+  "fetchedAt": "2026-12-24T17:36:51+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: beca abierta a dominicanos, cierra el 2027-05-07.",
+  "oportunidad": {
+   "id": "rss-aziz-foundation-masters-scholarships-2027-28-in-the-uk-100-tuition-fee-scholarsh",
+   "slug": "aziz-foundation-masters-scholarships-2027-28-in-the-uk-100-tuition-fee-scholarsh",
+   "name": "Aziz Foundation Masters Scholarships 2027/28 in the UK – 100% Tuition Fee Scholarships for British Muslim Students",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Periodismo",
+    "Tecnología",
+    "Derecho",
+    "Políticas públicas"
+   ],
+   "levels": [
+    "maestria"
+   ],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "international students who do not meet this requirement are not eligible for consideration",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-05-07"
+   },
+   "notes": "Are you a British Muslim planning to pursue a Master’s degree at a UK university? The Aziz Foundation Masters Scholarships 2027/28 offer an opportunity to receive 100% tuition fee funding to study selected postgraduate programmes at participating UK universities.",
+   "url": "https://opportunitiesforyouth.org/2026/12/24/aziz-foundation-masters-scholarships-2027-28-in-the-uk-100-tuition-fee-scholarships-for-british-muslim-students/",
+   "applyUrl": "https://www.azizfoundation.org.uk/scholarships-application/",
+   "updatedAt": "2026-12-24"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100153",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/23/canadian-water-resources-association-cwra-scholarships-2027-apply-for-graduate-funding-worth-up-to-5000-in-canada/",
+  "title": "Canadian Water Resources Association (CWRA) Scholarships 2027: Apply for Graduate Funding Worth Up to $5,000 in Canada",
+  "publishedAt": "2026-12-23T22:20:27+00:00",
+  "fetchedAt": "2026-12-24T17:36:51+00:00",
+  "estado": "descartada",
+  "motivo": "No admite dominicanos (a permanent resident of canada).",
+  "oportunidad": {
+   "id": "rss-canadian-water-resources-association-cwra-scholarships-2027",
+   "slug": "canadian-water-resources-association-cwra-scholarships-2027",
+   "name": "Canadian Water Resources Association (CWRA) Scholarships 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Medio ambiente",
+    "Ciencias",
+    "Educación"
+   ],
+   "levels": [
+    "pregrado",
+    "maestria",
+    "profesional"
+   ],
+   "destinations": [
+    "Canadá"
+   ],
+   "funding": "parcial",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "a permanent resident of canada",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-31"
+   },
+   "notes": "Are you a graduate student passionate about water resources research, environmental sustainability, water management, and the development of solutions to global water challenges?",
+   "url": "https://opportunitiesforyouth.org/2026/12/23/canadian-water-resources-association-cwra-scholarships-2027-apply-for-graduate-funding-worth-up-to-5000-in-canada/",
+   "updatedAt": "2026-12-24"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/high-value-grants-funding-opportunities-above-usd-1-million/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/high-value-grants-funding-opportunities-above-usd-1-million/",
+  "title": "High-Value Grants: Funding Opportunities Above USD 1 Million",
+  "publishedAt": "2026-12-24T05:40:11+00:00",
+  "fetchedAt": "2026-12-24T17:36:51+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-high-value-grants",
+   "slug": "high-value-grants",
+   "name": "High-Value Grants",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Salud",
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "[December 2026] Looking for substantial funding to scale your research or development initiatives? Explore major funding opportunities exceeding US$1 million across climate innovation, healthcare, agriculture, humanitarian action and sustainable development.",
+   "url": "https://www.fundsforngos.org/how-to-apply/high-value-grants-funding-opportunities-above-usd-1-million/",
+   "updatedAt": "2026-12-24"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181394",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/24/youth-ambassadors-usa-program-2027/",
+  "title": "World Learning Youth Ambassadors U.S.A Program 2027 (Fully-funded)",
+  "publishedAt": "2026-12-24T03:47:20+00:00",
+  "fetchedAt": "2026-12-24T17:36:51+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: fellowship abierta a dominicanos, cierra el 2027-01-25.",
+  "oportunidad": {
+   "id": "rss-world-learning-youth-ambassadors-u-s-a-program-2027-fully-funded",
+   "slug": "world-learning-youth-ambassadors-u-s-a-program-2027-fully-funded",
+   "name": "World Learning Youth Ambassadors U.S.A Program 2027 (Fully-funded)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [],
+   "levels": [
+    "secundaria"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "varia",
+   "citizenship": "global",
+   "citizenshipRaw": "ors from across the country with peers and communities in the united states and around the world",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-25"
+   },
+   "notes": "Deadline: January 25, 2027 (Spring) / February 12, 2027 (Summer/Fall) Applications are open for the Youth Ambassadors U.S.A Program 2027. The Youth Ambassadors – U.S.A. connects high school students and adult mentors from across the country with peers and communities in the United States and around the world.",
+   "url": "https://opportunitydesk.org/2026/12/24/youth-ambassadors-usa-program-2027/",
+   "updatedAt": "2026-12-24"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181388",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/24/qs-impact-awards-2027/",
+  "title": "QS ImpACT Awards 2027 (£5,000 Prize Pool)",
+  "publishedAt": "2026-12-24T03:31:33+00:00",
+  "fetchedAt": "2026-12-24T17:36:51+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-qs-impact-awards-2027-5-000-prize-pool",
+   "slug": "qs-impact-awards-2027-5-000-prize-pool",
+   "name": "QS ImpACT Awards 2027 (£5,000 Prize Pool)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Premio"
+   ],
+   "areas": [
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-08-15"
+   },
+   "notes": "Deadline: August 15, 2027 Applications are open for the QS ImpACT Awards 2027. The QS ImpACT Awards recognise outstanding individuals, universities and organisations driving meaningful progress towards a more sustainable, inclusive and equitable future.",
+   "url": "https://opportunitydesk.org/2026/12/24/qs-impact-awards-2027/",
+   "updatedAt": "2026-12-24"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181389",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/24/broadbent-institute-emerging-leaders-program-2027/",
+  "title": "Broadbent Institute Emerging Leaders Program 2027",
+  "publishedAt": "2026-12-24T03:19:07+00:00",
+  "fetchedAt": "2026-12-24T17:36:51+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-broadbent-institute-emerging-leaders-program-2027",
+   "slug": "broadbent-institute-emerging-leaders-program-2027",
+   "name": "Broadbent Institute Emerging Leaders Program 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-22"
+   },
+   "notes": "Deadline: January 22, 2027 Applications are open for the Broadbent Institute Emerging Leaders Program 2027.",
+   "url": "https://opportunitydesk.org/2026/12/24/broadbent-institute-emerging-leaders-program-2027/",
+   "updatedAt": "2026-12-24"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=28070",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/global-peace-summit-london-2027/",
+  "title": "Global Peace Summit London 2027 (Fully Funded)",
+  "publishedAt": "2026-12-24T09:16:39+00:00",
+  "fetchedAt": "2026-12-24T17:36:51+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-global-peace-summit-london-2027-fully-funded",
+   "slug": "global-peace-summit-london-2027-fully-funded",
+   "name": "Global Peace Summit London 2027 (Fully Funded)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [
+    "Conferencia"
+   ],
+   "areas": [
+    "Negocios"
+   ],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "ents, young professionals, diplomats, entrepreneurs, and community leaders from around the world",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Applications are now open for the fully-funded Global Peace Summit London 2027, an international leadership and peacebuilding summit taking place in London, United Kingdom, from 5–7 May 2027.",
+   "url": "https://opportunitiescorners.com/global-peace-summit-london-2027/",
+   "updatedAt": "2026-12-24"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=27357",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/european-youth-assembly-2027-in-the-netherlands/",
+  "title": "European Youth Assembly 2027 in the Netherlands (Fully Funded)",
+  "publishedAt": "2026-12-24T01:42:33+00:00",
+  "fetchedAt": "2026-12-24T17:36:51+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-european-youth-assembly-2027-in-the-netherlands-fully-funded",
+   "slug": "european-youth-assembly-2027-in-the-netherlands-fully-funded",
+   "name": "European Youth Assembly 2027 in the Netherlands (Fully Funded)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [
+    "Conferencia"
+   ],
+   "areas": [
+    "Negocios"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Países Bajos"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "ts, professionals, entrepreneurs, researchers, advocates, and changemakers from around the world",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Europe’s Largest International Youth Conference. Applications are now open for the European Youth Assembly 2027 in Amsterdam, the Netherlands. The four-day international youth event will bring together young leaders, students, professionals, entrepreneurs, researchers, advocates, and changemakers from around the world.",
+   "url": "https://opportunitiescorners.com/european-youth-assembly-2027-in-the-netherlands/",
+   "updatedAt": "2026-12-24"
+  }
  }
 ]

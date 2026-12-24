@@ -27877,70 +27877,63 @@
   "updatedAt": "2026-12-23"
  },
  {
-  "id": "poss-250-000-nonprofit-engineering-services-award",
-  "slug": "250-000-nonprofit-engineering-services-award",
-  "name": "$250,000 Nonprofit Engineering Services Award",
-  "sponsor": "Nonprofit Engine",
-  "source": "financiamiento",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "id": "rss-aziz-foundation-masters-scholarships-2027-28-in-the-uk-100-tuition-fee-scholarsh",
+  "slug": "aziz-foundation-masters-scholarships-2027-28-in-the-uk-100-tuition-fee-scholarsh",
+  "name": "Aziz Foundation Masters Scholarships 2027/28 in the UK – 100% Tuition Fee Scholarships for British Muslim Students",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
   "types": [
-   "Premio"
+   "Beca"
   ],
   "areas": [
-   "Salud"
+   "Periodismo",
+   "Tecnología",
+   "Derecho",
+   "Políticas públicas"
   ],
   "levels": [
-   "pregrado",
-   "recien-graduado",
-   "profesional"
+   "maestria"
   ],
   "destinations": [
-   "Estados Unidos"
+   "Reino Unido"
   ],
   "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para Estados Unidos. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "citizenship": "global",
+  "citizenshipRaw": "international students who do not meet this requirement are not eligible for consideration",
   "deadline": {
    "kind": "exacta",
-   "date": "2026-12-24"
+   "date": "2027-05-07"
   },
-  "notes": "Premio de Nonprofit Engine. Totalmente financiado. La convocatoria cierra a las 23:59 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://www.nonprofitengine.org/how-it-works",
-  "applyUrl": "https://www.nonprofitengine.org/how-it-works",
+  "notes": "Are you a British Muslim planning to pursue a Master’s degree at a UK university? The Aziz Foundation Masters Scholarships 2027/28 offer an opportunity to receive 100% tuition fee funding to study selected postgraduate programmes at participating UK universities.",
+  "url": "https://opportunitiesforyouth.org/2026/12/24/aziz-foundation-masters-scholarships-2027-28-in-the-uk-100-tuition-fee-scholarships-for-british-muslim-students/",
+  "applyUrl": "https://www.azizfoundation.org.uk/scholarships-application/",
   "updatedAt": "2026-12-24"
  },
  {
-  "id": "poss-yip-public-policy-fellowship-winter-2027",
-  "slug": "yip-public-policy-fellowship-winter-2027",
-  "name": "YIP Public Policy Fellowship (Winter 2027)",
-  "sponsor": "Institute for Youth in Policy (YIP)",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
+  "id": "rss-world-learning-youth-ambassadors-u-s-a-program-2027-fully-funded",
+  "slug": "world-learning-youth-ambassadors-u-s-a-program-2027-fully-funded",
+  "name": "World Learning Youth Ambassadors U.S.A Program 2027 (Fully-funded)",
+  "source": "rss",
+  "sourceName": "Opportunity Desk",
   "types": [
    "Fellowship"
   ],
-  "areas": [
-   "Impacto social"
-  ],
+  "areas": [],
   "levels": [
-   "pregrado",
-   "recien-graduado"
+   "secundaria"
   ],
   "destinations": [
    "Estados Unidos"
   ],
   "funding": "varia",
-  "amount": "Sin dinero directo: el valor está en la formación, la red o la visibilidad",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para Estados Unidos. De 13 a 21 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
+  "citizenship": "global",
+  "citizenshipRaw": "ors from across the country with peers and communities in the united states and around the world",
   "deadline": {
    "kind": "exacta",
-   "date": "2026-12-24"
+   "date": "2027-01-25"
   },
-  "notes": "Fellowship de Institute for Youth in Policy (YIP). Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 23:59 (America/Los_Angeles); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://yipinstitute.org/fellowship",
-  "applyUrl": "https://yipinstitute.org/fellowship",
+  "notes": "Deadline: January 25, 2027 (Spring) / February 12, 2027 (Summer/Fall) Applications are open for the Youth Ambassadors U.S.A Program 2027. The Youth Ambassadors – U.S.A. connects high school students and adult mentors from across the country with peers and communities in the United States and around the world.",
+  "url": "https://opportunitydesk.org/2026/12/24/youth-ambassadors-usa-program-2027/",
   "updatedAt": "2026-12-24"
  },
  {
