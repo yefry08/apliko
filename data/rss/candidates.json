@@ -64922,5 +64922,294 @@
    "url": "https://opportunitiescorners.com/european-youth-assembly-2027-in-the-netherlands/",
    "updatedAt": "2026-12-24"
   }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181431",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/",
+  "title": "Physical AI Fellowship 2027 for Startups",
+  "publishedAt": "2026-12-25T02:48:10+00:00",
+  "fetchedAt": "2026-12-25T02:57:20+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-physical-ai-fellowship-2027-for-startups",
+   "slug": "physical-ai-fellowship-2027-for-startups",
+   "name": "Physical AI Fellowship 2027 for Startups",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Ingeniería",
+    "Negocios",
+    "Ciencias"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-29"
+   },
+   "notes": "Deadline: January 29, 2027 Applications are invited for the Physical AI Fellowship 2027. The Physical AI Fellowship, powered by AWS, NVIDIA, and MassRobotics, is an 8-week virtual program designed to accelerate high-potential startups at the intersection of robotics and physical AI.",
+   "url": "https://opportunitydesk.org/2026/12/25/physical-ai-fellowship-2027/",
+   "updatedAt": "2026-12-25"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181427",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/25/constellations-fellowship-spring-2027/",
+  "title": "Constellations Fellowship Spring 2027 ($1,000 stipend)",
+  "publishedAt": "2026-12-25T02:35:21+00:00",
+  "fetchedAt": "2026-12-25T02:57:20+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-constellations-fellowship-spring-2027-1-000-stipend",
+   "slug": "constellations-fellowship-spring-2027-1-000-stipend",
+   "name": "Constellations Fellowship Spring 2027 ($1,000 stipend)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Medio ambiente"
+   ],
+   "levels": [
+    "recien-graduado"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-03"
+   },
+   "notes": "Deadline: January 3, 2027 Applications for the Constellations Fellowship Spring 2027 are open. The Constellations Fellowship offers 12-14 weeks of 100% remote, entry-level career experience in the field of climate change. Fellows gain real-life, hands-on professional development and career-building skills.",
+   "url": "https://opportunitydesk.org/2026/12/25/constellations-fellowship-spring-2027/",
+   "updatedAt": "2026-12-25"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181426",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/25/women-girls-accelerator-program-2027/",
+  "title": "Women & Girls Accelerator Program (W-GAP) 2027",
+  "publishedAt": "2026-12-25T02:09:23+00:00",
+  "fetchedAt": "2026-12-25T02:57:20+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-women-girls-accelerator-program-w-gap-2027",
+   "slug": "women-girls-accelerator-program-w-gap-2027",
+   "name": "Women & Girls Accelerator Program (W-GAP) 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Negocios"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-04"
+   },
+   "notes": "Deadline: January 4, 2027 Applications are open for the Women & Girls Accelerator Program (W-GAP) 2027. The Women and Girls Accelerator Program (W-GAP) is a flagship program of YEPI that supports and accelerates women-owned enterprises by advancing their participation in the entrepreneurship and digital economy.",
+   "url": "https://opportunitydesk.org/2026/12/25/women-girls-accelerator-program-2027/",
+   "updatedAt": "2026-12-25"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181424",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/25/british-council-language-assistants-programme-2027-2028/",
+  "title": "British Council Language Assistants Programme 2027-2028",
+  "publishedAt": "2026-12-25T01:56:16+00:00",
+  "fetchedAt": "2026-12-25T02:57:20+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-british-council-language-assistants-programme-2027-2028",
+   "slug": "british-council-language-assistants-programme-2027-2028",
+   "name": "British Council Language Assistants Programme 2027-2028",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Educación"
+   ],
+   "levels": [],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "estipendio",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-28"
+   },
+   "notes": "Deadline: January 28, 2027 Applications are open for the British Council Language Assistants Programme 2027-2028.",
+   "url": "https://opportunitydesk.org/2026/12/25/british-council-language-assistants-programme-2027-2028/",
+   "updatedAt": "2026-12-25"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181422",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/25/aijn-investigative-story-grants-mentorship-programme-2027/",
+  "title": "AIJN Investigative Story Grants & Mentorship Programme 2027 (up to $10,000)",
+  "publishedAt": "2026-12-25T01:43:21+00:00",
+  "fetchedAt": "2026-12-25T02:57:20+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa; no admite dominicanos (ng grants for collaborative investigations carried out by teams in at least two african countries).",
+  "oportunidad": {
+   "id": "rss-aijn-investigative-story-grants-mentorship-programme-2027-up-to-10-000",
+   "slug": "aijn-investigative-story-grants-mentorship-programme-2027-up-to-10-000",
+   "name": "AIJN Investigative Story Grants & Mentorship Programme 2027 (up to $10,000)",
+   "sponsor": "African Investigative Journalism Network",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Periodismo"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "ng grants for collaborative investigations carried out by teams in at least two african countries",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-25"
+   },
+   "notes": "Deadline: January 25, 2027 Applications are open for the AIJN Investigative Story Grants & Mentorship Programme 2027. The African Investigative Journalism Network is offering grants for collaborative investigations carried out by teams in at least two African countries. Up to eight grants will be awarded in this round.",
+   "url": "https://opportunitydesk.org/2026/12/25/aijn-investigative-story-grants-mentorship-programme-2027/",
+   "updatedAt": "2026-12-25"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181412",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/",
+  "title": "BlueDot Impact Deep Field Fellowship 2027 (Funded trip to San Francisco + $10,000 stipend)",
+  "publishedAt": "2026-12-25T01:30:34+00:00",
+  "fetchedAt": "2026-12-25T02:57:20+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-bluedot-impact-deep-field-fellowship-2027-funded-trip-to-san-francisco-10-000-st",
+   "slug": "bluedot-impact-deep-field-fellowship-2027-funded-trip-to-san-francisco-10-000-st",
+   "name": "BlueDot Impact Deep Field Fellowship 2027 (Funded trip to San Francisco + $10,000 stipend)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Inteligencia artificial"
+   ],
+   "levels": [],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-24"
+   },
+   "notes": "Deadline: January 24, 2027 Applications for the BlueDot Impact Deep Field Fellowship 2027 are now open. AI companies are trying to build machines that are more capable than all humans at all tasks. If they succeed, it will be the most transformative thing that has ever happened to our species. It could lead to a [...]",
+   "url": "https://opportunitydesk.org/2026/12/25/bluedot-impact-deep-field-fellowship-2027/",
+   "updatedAt": "2026-12-25"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181406",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/24/21-marketing-and-content-creation-job-opportunities-currently-open-december-24-2026/",
+  "title": "21 Marketing and Content Creation Job Opportunities Currently Open – December 24, 2026",
+  "publishedAt": "2026-12-24T23:00:07+00:00",
+  "fetchedAt": "2026-12-25T02:57:20+00:00",
+  "estado": "descartada",
+  "motivo": "Es un boletín o una lista de varias oportunidades.",
+  "oportunidad": {
+   "id": "rss-21-marketing-and-content-creation-job-opportunities-currently-open-december-24-2",
+   "slug": "21-marketing-and-content-creation-job-opportunities-currently-open-december-24-2",
+   "name": "21 Marketing and Content Creation Job Opportunities Currently Open – December 24, 2026",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Internship"
+   ],
+   "areas": [
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "Kenia"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "1. Digital Marketing and Social Media Intern – AFRACA, Kenya (remote/hybrid)The African Rural and Agricultural Credit Association is offering a four-month internship starting in February 2027.",
+   "url": "https://opportunitydesk.org/2026/12/24/21-marketing-and-content-creation-job-opportunities-currently-open-december-24-2026/",
+   "updatedAt": "2026-12-25"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181400",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/24/meet-the-judges-of-the-opportunity-desk-impact-challenge-odic-2026/",
+  "title": "Meet the Judges of the Opportunity Desk Impact Challenge (ODIC) 2026!",
+  "publishedAt": "2026-12-24T21:37:17+00:00",
+  "fetchedAt": "2026-12-25T02:57:20+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos; sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-meet-the-judges-of-the-opportunity-desk-impact-challenge-odic-2026",
+   "slug": "meet-the-judges-of-the-opportunity-desk-impact-challenge-odic-2026",
+   "name": "Meet the Judges of the Opportunity Desk Impact Challenge (ODIC) 2026!",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Premio"
+   ],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "We are delighted to officially unveil our distinguished panel of judges for the Opportunity Desk Impact Challenge (ODIC) 2026! Our judges bring together diverse expertise, professional experience and a shared commitment to advancing youth leadership, innovation and social impact across the globe.",
+   "url": "https://opportunitydesk.org/2026/12/24/meet-the-judges-of-the-opportunity-desk-impact-challenge-odic-2026/",
+   "updatedAt": "2026-12-25"
+  }
  }
 ]
