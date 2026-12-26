@@ -65506,5 +65506,77 @@
    "url": "https://spacegeneration.org/sgac-is-looking-for-a-sguk-2027-organising-team",
    "updatedAt": "2026-12-26"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100202",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/26/oecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government/",
+  "title": "OECD Internship Programme 2027 in France: Paid Internship Opportunities in Anti-Corruption, Public Integrity and Open Government",
+  "publishedAt": "2026-12-26T16:09:10+00:00",
+  "fetchedAt": "2026-12-26T16:48:42+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-oecd-internship-programme-2027-in-france",
+   "slug": "oecd-internship-programme-2027-in-france",
+   "name": "OECD Internship Programme 2027 in France",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Internship"
+   ],
+   "areas": [
+    "Matemáticas",
+    "Derecho",
+    "Políticas públicas",
+    "Economía"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Francia"
+   ],
+   "funding": "completa",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-15"
+   },
+   "notes": "Are you a university student looking to gain international professional experience, strengthen your research and analytical skills, and contribute to policies that promote transparency, accountability and good governance around the world?",
+   "url": "https://opportunitiesforyouth.org/2026/12/26/oecd-internship-programme-2027-in-france-paid-internship-opportunities-in-anti-corruption-public-integrity-and-open-government/",
+   "updatedAt": "2026-12-26"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=28077",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/istanbul-2027-european-games-volunteer-program/",
+  "title": "Istanbul 2027 European Games Volunteer Program (Funded)",
+  "publishedAt": "2026-12-26T14:06:18+00:00",
+  "fetchedAt": "2026-12-26T16:48:42+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-istanbul-2027-european-games-volunteer-program-funded",
+   "slug": "istanbul-2027-european-games-volunteer-program-funded",
+   "name": "Istanbul 2027 European Games Volunteer Program (Funded)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Applications are now open for the Istanbul 2027 European Games Volunteer Program in Istanbul, Türkiye. This is an international volunteering opportunity for individuals interested in sports, event management, teamwork, and cultural exchange.",
+   "url": "https://opportunitiescorners.com/istanbul-2027-european-games-volunteer-program/",
+   "updatedAt": "2026-12-26"
+  }
  }
 ]
