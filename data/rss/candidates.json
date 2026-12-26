@@ -65403,5 +65403,108 @@
    "url": "https://opportunitydesk.org/2026/12/25/ida-b-wells-society-investigative-reporting-internship-program-2027/",
    "updatedAt": "2026-12-25"
   }
+ },
+ {
+  "guid": "https://spacegeneration.org/sgac-is-looking-for-a-sgturkiye-organising-team",
+  "feed": "Space Generation Advisory Council",
+  "link": "https://spacegeneration.org/sgac-is-looking-for-a-sgturkiye-organising-team",
+  "title": "SGAC is looking for a SG[TURKIYE] Organising Team",
+  "publishedAt": "2026-12-23T17:41:30+00:00",
+  "fetchedAt": "2026-12-26T02:51:04+00:00",
+  "estado": "descartada",
+  "motivo": "Es un empleo.",
+  "oportunidad": {
+   "id": "rss-sgac-is-looking-for-a-sg-turkiye-organising-team",
+   "slug": "sgac-is-looking-for-a-sg-turkiye-organising-team",
+   "name": "SGAC is looking for a SG[TURKIYE] Organising Team",
+   "source": "rss",
+   "sourceName": "Space Generation Advisory Council",
+   "types": [],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The Space Generation Advisory Council (SGAC) is seeking motivated and dedicated volunteers to contribute their expertise and enthusiasm to the organization of SG[TÜRKİYE] , taking place on April 11, 2027 , in İstanbul, Türkiye .",
+   "url": "https://spacegeneration.org/sgac-is-looking-for-a-sgturkiye-organising-team",
+   "updatedAt": "2026-12-26"
+  }
+ },
+ {
+  "guid": "https://spacegeneration.org/?p=119358",
+  "feed": "Space Generation Advisory Council",
+  "link": "https://spacegeneration.org/e-sgw_esa_sgac_scholarship",
+  "title": "[E-SGW 2027] ESA SGAC Scholarship",
+  "publishedAt": "2026-12-22T14:18:32+00:00",
+  "fetchedAt": "2026-12-26T02:51:04+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos; sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-e-sgw-2027-esa-sgac-scholarship",
+   "slug": "e-sgw-2027-esa-sgac-scholarship",
+   "name": "[E-SGW 2027] ESA SGAC Scholarship",
+   "source": "rss",
+   "sourceName": "Space Generation Advisory Council",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Espacio"
+   ],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Finlandia"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The European Space Agency (ESA), in collaboration SGAC, are pleased to announce the ESA Scholarship for E-SGW 2027.",
+   "url": "https://spacegeneration.org/e-sgw_esa_sgac_scholarship",
+   "updatedAt": "2026-12-26"
+  }
+ },
+ {
+  "guid": "https://spacegeneration.org/sgac-is-looking-for-a-sguk-2027-organising-team",
+  "feed": "Space Generation Advisory Council",
+  "link": "https://spacegeneration.org/sgac-is-looking-for-a-sguk-2027-organising-team",
+  "title": "SGAC is looking for a SG[UK] 2027 Organising Team",
+  "publishedAt": "2026-12-21T17:05:23+00:00",
+  "fetchedAt": "2026-12-26T02:51:04+00:00",
+  "estado": "descartada",
+  "motivo": "Es un empleo.",
+  "oportunidad": {
+   "id": "rss-sgac-is-looking-for-a-sg-uk-2027-organising-team",
+   "slug": "sgac-is-looking-for-a-sg-uk-2027-organising-team",
+   "name": "SGAC is looking for a SG[UK] 2027 Organising Team",
+   "source": "rss",
+   "sourceName": "Space Generation Advisory Council",
+   "types": [],
+   "areas": [],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The Space Generation Advisory Council (SGAC) is recruiting motivated and proactive young professionals to join the SG[UK] 2027 Organising Team and deliver SGAC’s flagship event for the United Kingdom.",
+   "url": "https://spacegeneration.org/sgac-is-looking-for-a-sguk-2027-organising-team",
+   "updatedAt": "2026-12-26"
+  }
  }
 ]
