@@ -27937,6 +27937,37 @@
   "updatedAt": "2026-12-24"
  },
  {
+  "id": "rss-commonwealth-young-leaders-fellowship-2027",
+  "slug": "commonwealth-young-leaders-fellowship-2027",
+  "name": "Commonwealth Young Leaders Fellowship 2027",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Inteligencia artificial",
+   "Políticas públicas",
+   "Negocios",
+   "Medio ambiente"
+  ],
+  "levels": [],
+  "destinations": [
+   "Reino Unido"
+  ],
+  "funding": "varia",
+  "citizenship": "latam",
+  "citizenshipRaw": "caribbean",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-05"
+  },
+  "notes": "The Commonwealth Young Leaders Fellowship provides knowledge, networks and practical experience for exceptional young leaders from across the Commonwealth.",
+  "url": "https://opportunitiesforyouth.org/2026/12/27/commonwealth-young-leaders-fellowship-2027-eligibility-benefits-and-how-to-apply/",
+  "applyUrl": "https://cwlac.org/young-leaders-fellowship/",
+  "updatedAt": "2026-12-27"
+ },
+ {
   "id": "poss-riyse-indigenous-youth-climate-fellowship",
   "slug": "riyse-indigenous-youth-climate-fellowship",
   "name": "RIYSE Indigenous Youth Climate Fellowship",

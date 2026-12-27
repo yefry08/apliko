@@ -65578,5 +65578,118 @@
    "url": "https://opportunitiescorners.com/istanbul-2027-european-games-volunteer-program/",
    "updatedAt": "2026-12-26"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100208",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/27/commonwealth-young-leaders-fellowship-2027-eligibility-benefits-and-how-to-apply/",
+  "title": "Commonwealth Young Leaders Fellowship 2027: Eligibility, Benefits and How to Apply",
+  "publishedAt": "2026-12-27T08:58:23+00:00",
+  "fetchedAt": "2026-12-27T17:18:53+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: fellowship abierta a dominicanos, cierra el 2027-01-05.",
+  "oportunidad": {
+   "id": "rss-commonwealth-young-leaders-fellowship-2027",
+   "slug": "commonwealth-young-leaders-fellowship-2027",
+   "name": "Commonwealth Young Leaders Fellowship 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Políticas públicas",
+    "Negocios",
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "varia",
+   "citizenship": "latam",
+   "citizenshipRaw": "caribbean",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-05"
+   },
+   "notes": "The Commonwealth Young Leaders Fellowship provides knowledge, networks and practical experience for exceptional young leaders from across the Commonwealth.",
+   "url": "https://opportunitiesforyouth.org/2026/12/27/commonwealth-young-leaders-fellowship-2027-eligibility-benefits-and-how-to-apply/",
+   "applyUrl": "https://cwlac.org/young-leaders-fellowship/",
+   "updatedAt": "2026-12-27"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=28083",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/ayfn-japan-spring-culture-camp-2027/",
+  "title": "AYFN Japan Spring Culture Camp 2027 (Fully Funded)",
+  "publishedAt": "2026-12-27T14:11:06+00:00",
+  "fetchedAt": "2026-12-27T17:18:53+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-ayfn-japan-spring-culture-camp-2027-fully-funded",
+   "slug": "ayfn-japan-spring-culture-camp-2027-fully-funded",
+   "name": "AYFN Japan Spring Culture Camp 2027 (Fully Funded)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Japón"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "the asean youth friendship network (ayfn) invites youth from all over the world to apply for the ayfn japan winter culture camp 2027 in tokyo",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "This is your once-in-a-lifetime opportunity to experience the Culture Camp in Japan in Spring 2027 and enjoy the pleasant weather, Cherry Blossoms, and Beautiful Scenery. The ASEAN Youth Friendship Network (AYFN) invites Youth from all over the world to apply for the AYFN JAPAN Winter Culture Camp 2027 in Tokyo.",
+   "url": "https://opportunitiescorners.com/ayfn-japan-spring-culture-camp-2027/",
+   "updatedAt": "2026-12-27"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=28080",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/fusep-summer-research-program-2027/",
+  "title": "FuSEP Summer Research Program 2027 in China (Fully Funded)",
+  "publishedAt": "2026-12-27T11:33:39+00:00",
+  "fetchedAt": "2026-12-27T17:18:53+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-fusep-summer-research-program-2027-in-china-fully-funded",
+   "slug": "fusep-summer-research-program-2027-in-china-fully-funded",
+   "name": "FuSEP Summer Research Program 2027 in China (Fully Funded)",
+   "sponsor": "University of Science and Technology",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [
+    "Investigación"
+   ],
+   "areas": [
+    "Tecnología",
+    "Ciencias"
+   ],
+   "levels": [
+    "pregrado"
+   ],
+   "destinations": [
+    "China"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "applicants from all around the world are eligible to apply",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Applications are now open for the FuSEP Summer Research Program 2027. It is a Fully Funded Summer internship at the University of Science and Technology (USTC). The Program is open to Undergraduate and Master’s students. Applicants from all around the world are eligible to apply.",
+   "url": "https://opportunitiescorners.com/fusep-summer-research-program-2027/",
+   "updatedAt": "2026-12-27"
+  }
  }
 ]
