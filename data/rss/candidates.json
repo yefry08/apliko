@@ -65732,5 +65732,530 @@
    "url": "https://opportunitiesforyouth.org/2026/12/27/the-british-council-great-scholarships-2025-26-fully-funded-study-in-the-uk/",
    "updatedAt": "2026-12-28"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100236",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/28/unesco-unevoc-tvet-leadership-programme-2027-global-systems-change-training-for-mid-and-senior-level-tvet-leaders/",
+  "title": "UNESCO-UNEVOC TVET Leadership Programme 2027: Global Systems Change Training for Mid- and Senior-Level TVET Leaders",
+  "publishedAt": "2026-12-28T15:22:23+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-unesco-unevoc-tvet-leadership-programme-2027",
+   "slug": "unesco-unevoc-tvet-leadership-programme-2027",
+   "name": "UNESCO-UNEVOC TVET Leadership Programme 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [],
+   "areas": [
+    "Inteligencia artificial",
+    "Educación"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Alemania"
+   ],
+   "funding": "con-costo",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-31"
+   },
+   "notes": "The UNESCO-UNEVOC TVET Leadership Programme (TLP) is a flagship global initiative that equips mid- to senior-level TVET professionals with the leadership vision, knowledge and competencies to drive institutional and systems-level transformation.",
+   "url": "https://opportunitiesforyouth.org/2026/12/28/unesco-unevoc-tvet-leadership-programme-2027-global-systems-change-training-for-mid-and-senior-level-tvet-leaders/",
+   "applyUrl": "https://www.unevoc.unesco.org/en/tvet-leadership-programme",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100229",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/28/the-earth-prize-a-global-environmental-sustainability-competition-for-students/",
+  "title": "The Earth Prize: A Global Environmental Sustainability Competition for Students($100,000+ in prizes)",
+  "publishedAt": "2026-12-28T12:09:53+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: premio abierta a dominicanos, cierra el 2027-01-10.",
+  "oportunidad": {
+   "id": "rss-the-earth-prize",
+   "slug": "the-earth-prize",
+   "name": "The Earth Prize",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Premio"
+   ],
+   "areas": [
+    "Medio ambiente",
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "global",
+   "citizenshipRaw": "an $100,000 in total prizes and awards , the earth prize welcomes students from around the world",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-10"
+   },
+   "notes": "Key details: The Earth Prize 2027 What it is: An annual global environmental sustainability competition for students. Who can enter: Secondary-level students ages 13–19 , worldwide. Team size: Enter individually or in a team of up to five students . Teammates may attend different schools.",
+   "url": "https://opportunitiesforyouth.org/2026/12/28/the-earth-prize-a-global-environmental-sustainability-competition-for-students/",
+   "applyUrl": "https://www.theearthprize.org/onboarding",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=8881",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/28/oecd-internship-programme-2021/",
+  "title": "OECD Paid Internship Programme 2027-28: How to Apply, Eligibility, Benefits & Work Areas",
+  "publishedAt": "2026-12-28T01:37:00+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos; sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-oecd-paid-internship-programme-2027-28",
+   "slug": "oecd-paid-internship-programme-2027-28",
+   "name": "OECD Paid Internship Programme 2027-28",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Internship"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Políticas públicas",
+    "Economía",
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "estipendio",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "OECD internships aim to enable curious, motivated students from diverse backgrounds to join the Organisation and support its work.",
+   "url": "https://opportunitiesforyouth.org/2026/12/28/oecd-internship-programme-2021/",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/applications-open-for-community-development-fund-support-zambia/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/applications-open-for-community-development-fund-support-zambia/",
+  "title": "Applications Open for Community Development Fund Support (Zambia)",
+  "publishedAt": "2026-12-28T08:07:51+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-applications-open-for-community-development-fund-support-zambia",
+   "slug": "applications-open-for-community-development-fund-support-zambia",
+   "name": "Applications Open for Community Development Fund Support (Zambia)",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Economía",
+    "Medio ambiente",
+    "Educación"
+   ],
+   "levels": [
+    "secundaria"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Mazabuka Municipal Council invites applications for the 2027 Constituency Development Fund (CDF) to support education, vocational training, economic empowerment and community development in Zambia.",
+   "url": "https://www.fundsforngos.org/how-to-apply/applications-open-for-community-development-fund-support-zambia/",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/apply-now-virtual-media-workshop-on-methane-reporting/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/apply-now-virtual-media-workshop-on-methane-reporting/",
+  "title": "Apply Now: Virtual Media Workshop on Methane Reporting",
+  "publishedAt": "2026-12-28T08:05:53+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-apply-now-virtual-media-workshop-on-methane-reporting",
+   "slug": "apply-now-virtual-media-workshop-on-methane-reporting",
+   "name": "Apply Now: Virtual Media Workshop on Methane Reporting",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Periodismo",
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "En línea"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The Earth Journalism Network (EJN) invites journalists and social media content creators from Malaysia, the Philippines, Thailand and Vietnam to participate in a Virtual Media Workshop on Methane Reporting.",
+   "url": "https://www.fundsforngos.org/how-to-apply/apply-now-virtual-media-workshop-on-methane-reporting/",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/",
+  "title": "Call for Expression of Interest: Joint Management Approach of Logistics Services to UNHCR Uganda",
+  "publishedAt": "2026-12-28T08:03:01+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-call-for-expression-of-interest",
+   "slug": "call-for-expression-of-interest",
+   "name": "Call for Expression of Interest",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Medio ambiente",
+    "Migración"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The United Nations High Commissioner for Refugees (UNHCR) invites eligible nonprofit and public-sector organisations to submit expressions of interest for the Joint Management Approach of Logistics Services in Uganda.",
+   "url": "https://www.fundsforngos.org/how-to-apply/call-for-expression-of-interest-joint-management-approach-of-logistics-services-to-unhcr-uganda/",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181461",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/28/west-africa-regional-public-health-emergency-management-intermediate-training-2027/",
+  "title": "West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training 2027",
+  "publishedAt": "2026-12-28T16:34:05+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-west-africa-regional-public-health-emergency-management-phem-intermediate-traini",
+   "slug": "west-africa-regional-public-health-emergency-management-phem-intermediate-traini",
+   "name": "West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Salud",
+    "Artes"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-31"
+   },
+   "notes": "Deadline: January 31, 2027 Applications are open for the West Africa Regional Public Health Emergency Management (PHEM) Intermediate Training 2027.",
+   "url": "https://opportunitydesk.org/2026/12/28/west-africa-regional-public-health-emergency-management-intermediate-training-2027/",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181457",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/28/bipoc-mentorship-program-2027/",
+  "title": "National Media Awards Foundation BIPOC Mentorship Program 2027",
+  "publishedAt": "2026-12-28T16:25:25+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-national-media-awards-foundation-bipoc-mentorship-program-2027",
+   "slug": "national-media-awards-foundation-bipoc-mentorship-program-2027",
+   "name": "National Media Awards Foundation BIPOC Mentorship Program 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Canadá"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-04"
+   },
+   "notes": "Deadline: January 4, 2027 Applications are open for the National Media Awards Foundation BIPOC Mentorship Program 2027. The National Media Awards Foundation’s mentorship program connects emerging and mid-career Black, Indigenous and other racialized publishing professionals in Canada with experienced industry mentors.",
+   "url": "https://opportunitydesk.org/2026/12/28/bipoc-mentorship-program-2027/",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181452",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/28/k-12-formative-education-grant-competition-2027/",
+  "title": "K-12 Formative Education Grant Competition 2027 (up to $40,000 in grants)",
+  "publishedAt": "2026-12-28T16:08:39+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-k-12-formative-education-grant-competition-2027-up-to-40-000-in-grants",
+   "slug": "k-12-formative-education-grant-competition-2027-up-to-40-000-in-grants",
+   "name": "K-12 Formative Education Grant Competition 2027 (up to $40,000 in grants)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Premio"
+   ],
+   "areas": [
+    "Educación"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-10"
+   },
+   "notes": "Deadline: January 10, 2027 Applications are open for the K-12 Formative Education Grant Competition 2027. The Transformative Education Lab (TLab) at Boston College invites K–12 educators and school professionals worldwide to apply for the inaugural Formative Education Grant Competition.",
+   "url": "https://opportunitydesk.org/2026/12/28/k-12-formative-education-grant-competition-2027/",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181451",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/28/pheprr-fellowship-program-2027/",
+  "title": "Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027",
+  "publishedAt": "2026-12-28T15:58:04+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-pro",
+   "slug": "public-health-emergency-preparedness-response-and-recovery-pheprr-fellowship-pro",
+   "name": "Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Salud"
+   ],
+   "levels": [],
+   "destinations": [
+    "Estados Unidos",
+    "Nigeria"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-31"
+   },
+   "notes": "Deadline: January 31, 2027 Applications are open for the Public Health Emergency Preparedness, Response and Recovery (PHEPRR) Fellowship Program 2027.",
+   "url": "https://opportunitydesk.org/2026/12/28/pheprr-fellowship-program-2027/",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181450",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/28/michael-elliott-award-for-excellence-in-african-storytelling-2027/",
+  "title": "Michael Elliott Award for Excellence in African Storytelling 2027 ($5,000 cash prize)",
+  "publishedAt": "2026-12-28T15:49:22+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-michael-elliott-award-for-excellence-in-african-storytelling-2027-5-000-cash-pri",
+   "slug": "michael-elliott-award-for-excellence-in-african-storytelling-2027-5-000-cash-pri",
+   "name": "Michael Elliott Award for Excellence in African Storytelling 2027 ($5,000 cash prize)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Premio"
+   ],
+   "areas": [
+    "Periodismo"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-08"
+   },
+   "notes": "Deadline: January 8, 2027 The International Center for Journalists (ICFJ), the ONE Campaign, and the Elliott family are pleased to announce a call for entries for the Michael Elliott Award for Excellence in African Storytelling 2027.",
+   "url": "https://opportunitydesk.org/2026/12/28/michael-elliott-award-for-excellence-in-african-storytelling-2027/",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://www.scholars4dev.com/?p=32427",
+  "feed": "Scholars4Dev",
+  "link": "https://www.scholars4dev.com/new-scholarships-in-belgium-japan-the-uk-and-the-usa/",
+  "title": "New Scholarships in Belgium, Japan, the UK and the USA",
+  "publishedAt": "2026-12-28T03:26:08+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: beca abierta a dominicanos, cierra el 2027-03-31.",
+  "oportunidad": {
+   "id": "rss-new-scholarships-in-belgium-japan-the-uk-and-the-usa",
+   "slug": "new-scholarships-in-belgium-japan-the-uk-and-the-usa",
+   "name": "New Scholarships in Belgium, Japan, the UK and the USA",
+   "source": "rss",
+   "sourceName": "Scholars4Dev",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Salud",
+    "Ingeniería",
+    "Tecnología",
+    "Economía"
+   ],
+   "levels": [
+    "pregrado",
+    "maestria",
+    "doctorado"
+   ],
+   "destinations": [
+    "Bélgica",
+    "Japón",
+    "Reino Unido"
+   ],
+   "funding": "varia",
+   "citizenship": "global",
+   "citizenshipRaw": "million worth of unicaf scholarships have been awarded to over 80,000 students around the world so far",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-03-31"
+   },
+   "notes": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Do you want to pursue a UK Master’s degree online?",
+   "url": "https://www.scholars4dev.com/new-scholarships-in-belgium-japan-the-uk-and-the-usa/",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://www.scholars4dev.com/?p=25841",
+  "feed": "Scholars4Dev",
+  "link": "https://www.scholars4dev.com/illinois-wesleyan-university-international-students-scholarships/",
+  "title": "Illinois Wesleyan University International Students Scholarships",
+  "publishedAt": "2026-12-28T03:06:30+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: beca abierta a dominicanos, cierra el 2027-03-15.",
+  "oportunidad": {
+   "id": "rss-illinois-wesleyan-university-international-students-scholarships",
+   "slug": "illinois-wesleyan-university-international-students-scholarships",
+   "name": "Illinois Wesleyan University International Students Scholarships",
+   "source": "rss",
+   "sourceName": "Scholars4Dev",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Salud"
+   ],
+   "levels": [
+    "pregrado"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "varia",
+   "citizenship": "global",
+   "citizenshipRaw": "illinois wesleyan university international students scholarships",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-03-15"
+   },
+   "notes": "Illinois Wesleyan University Bachelor’s Degree Deadline: 15 Mar 2027 (annual) Study in: USA Course starts Fall 2027 Brief description: Illinois Wesleyan University (IWU) offers merit scholarships and two full-tuition President’s Scholarships to international students starting a Bachelor’s degree.",
+   "url": "https://www.scholars4dev.com/illinois-wesleyan-university-international-students-scholarships/",
+   "updatedAt": "2026-12-28"
+  }
+ },
+ {
+  "guid": "https://opportunitiescorners.com/?p=28091",
+  "feed": "Opportunities Corners",
+  "link": "https://opportunitiescorners.com/st-andrews-blue-carbon-summer-course-2027/",
+  "title": "St Andrews Blue Carbon Summer Course 2027 in Scotland (Fully Funded)",
+  "publishedAt": "2026-12-28T11:30:48+00:00",
+  "fetchedAt": "2026-12-28T21:26:11+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-st-andrews-blue-carbon-summer-course-2027-in-scotland-fully-funded",
+   "slug": "st-andrews-blue-carbon-summer-course-2027-in-scotland-fully-funded",
+   "name": "St Andrews Blue Carbon Summer Course 2027 in Scotland (Fully Funded)",
+   "source": "rss",
+   "sourceName": "Opportunities Corners",
+   "types": [
+    "Programa de verano"
+   ],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "it is a fully funded summer program for international students and will run from 5 to 19 june 2027",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Are you ready to attend a Summer program in the UK? Applications are now open for the University of St Andrews Blue Carbon Summer Course 2027 in Scotland. It is a Fully Funded Summer Program for International students and will run from 5 to 19 June 2027.",
+   "url": "https://opportunitiescorners.com/st-andrews-blue-carbon-summer-course-2027/",
+   "updatedAt": "2026-12-28"
+  }
  }
 ]
