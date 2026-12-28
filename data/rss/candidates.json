@@ -65691,5 +65691,46 @@
    "url": "https://opportunitiescorners.com/fusep-summer-research-program-2027/",
    "updatedAt": "2026-12-27"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=49778",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/27/the-british-council-great-scholarships-2025-26-fully-funded-study-in-the-uk/",
+  "title": "The British Council GREAT Scholarships 2027-28: Fully Funded Study in the UK",
+  "publishedAt": "2026-12-27T07:16:31+00:00",
+  "fetchedAt": "2026-12-28T02:44:14+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-the-british-council-great-scholarships-2027-28",
+   "slug": "the-british-council-great-scholarships-2027-28",
+   "name": "The British Council GREAT Scholarships 2027-28",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Medio ambiente",
+    "Educación",
+    "Artes"
+   ],
+   "levels": [
+    "pregrado",
+    "maestria"
+   ],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "global networking: connect with fellow scholars from around the world",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The British Council GREAT Scholarships 2027-28 offer outstanding international students the opportunity to pursue postgraduate studies at top universities in the United Kingdom.",
+   "url": "https://opportunitiesforyouth.org/2026/12/27/the-british-council-great-scholarships-2025-26-fully-funded-study-in-the-uk/",
+   "updatedAt": "2026-12-28"
+  }
  }
 ]
