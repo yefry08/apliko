@@ -28062,39 +28062,6 @@
   "updatedAt": "2026-12-28"
  },
  {
-  "id": "poss-riyse-indigenous-youth-climate-fellowship",
-  "slug": "riyse-indigenous-youth-climate-fellowship",
-  "name": "RIYSE Indigenous Youth Climate Fellowship",
-  "sponsor": "Resilient Indigenous Youth Solutions for the Earth (RIYSE), American Sustainable Business Network",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Fellowship"
-  ],
-  "areas": [
-   "Clima"
-  ],
-  "levels": [
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Estados Unidos"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "paises-elegibles",
-  "citizenshipRaw": "Solo para Estados Unidos. De 18 a 30 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-29"
-  },
-  "notes": "Fellowship de Resilient Indigenous Youth Solutions for the Earth (RIYSE), American Sustainable Business Network. Totalmente financiado. La convocatoria cierra a las 23:59 (America/Chicago); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://asbnetwork.org/riyse/",
-  "applyUrl": "https://asbnetwork.org/riyse/",
-  "updatedAt": "2026-12-29"
- },
- {
   "id": "poss-1-000-everydaynile-photography-grant",
   "slug": "1-000-everydaynile-photography-grant",
   "name": "$1,000 EverydayNile Photography Grant",
