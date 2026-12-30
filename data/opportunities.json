@@ -24719,42 +24719,6 @@
   "updatedAt": "2026-12-30"
  },
  {
-  "id": "btf-50",
-  "slug": "generacion-steam-2-0",
-  "name": "Generación STEAM 2.0",
-  "sponsor": "MESCyT (plataforma Beca tu Futuro)",
-  "source": "becas",
-  "sourceName": "Beca tu Futuro (becas.gob.do)",
-  "types": [
-   "Becas nacionales e internacionales"
-  ],
-  "areas": [
-   "STEAM",
-   "Ciencia y tecnología"
-  ],
-  "levels": [
-   "pregrado",
-   "maestria",
-   "doctorado"
-  ],
-  "destinations": [
-   "República Dominicana",
-   "Mundial"
-  ],
-  "funding": "varia",
-  "amount": "527 ofertas de beca en la convocatoria",
-  "citizenship": "solo-rd",
-  "citizenshipRaw": "Dirigida a: Todos. Ser dominicano, con residencia permanente en República Dominicana. Ser joven con edad entre 15 a 35 años. Bachiller graduado con un índice académico mínimo de 80 en la escala de cero a 100 o de 3 en la escala de cero a cuatro. (Para los diplomados y cursos cortos se requiere haber aprobado el 8vo grado) Record de calificaciones legalizado por el Ministerio de Educación Superior, Ciencia y Tecnología (MESCYT). (Para los estudios de grado se requiere el récord de notas de bachillerato) Copia de Título legalizada por el Ministerio de Educación Superior, Ciencia y Tecnología (MESCYT). (Para los estudios de grado se requiere el certificado de bachillerato y para los diplomados y cursos cortos se requiere el certificado de 8vo grado) Certificación de carta de grado, emitida por el MESCyT. Una (1) foto 2×2. Fotocopia de la Cédula de Identidad y Electoral (ambos lados). Fotocopia del Pasaporte…",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-29"
-  },
-  "notes": "Convocatoria de Becas Nacionales e Internacionales dedicada a las carreras STEAM. Se postula en becas.gob.do con tu cédula.",
-  "url": "https://becas.gob.do/convocatorias/50",
-  "applyUrl": "https://becas.gob.do/convocatorias/50",
-  "updatedAt": "2026-12-30"
- },
- {
   "id": "rss-the-open-notebook-early-career-fellowship-2027",
   "slug": "the-open-notebook-early-career-fellowship-2027",
   "name": "The Open Notebook Early-Career Fellowship 2027",
@@ -28060,6 +28024,144 @@
   "notes": "Illinois Wesleyan University Bachelor’s Degree Deadline: 15 Mar 2027 (annual) Study in: USA Course starts Fall 2027 Brief description: Illinois Wesleyan University (IWU) offers merit scholarships and two full-tuition President’s Scholarships to international students starting a Bachelor’s degree.",
   "url": "https://www.scholars4dev.com/illinois-wesleyan-university-international-students-scholarships/",
   "updatedAt": "2026-12-28"
+ },
+ {
+  "id": "rss-natsec-connect-mentorship-program-2027",
+  "slug": "natsec-connect-mentorship-program-2027",
+  "name": "NatSec Connect Mentorship Program 2027",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Políticas públicas",
+   "Artes",
+   "Seguridad"
+  ],
+  "levels": [
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Estados Unidos"
+  ],
+  "funding": "con-costo",
+  "citizenship": "global",
+  "citizenshipRaw": "international applicants should pay particular attention to the practical arrangements for attending in-person events",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-07"
+  },
+  "notes": "Are you a young professional, university student, or recent graduate interested in national security, international relations, foreign policy, and global security affairs?",
+  "url": "https://opportunitiesforyouth.org/2026/12/30/natsec-connect-mentorship-program-2027-apply-for-an-exclusive-national-security-and-foreign-policy-mentorship-opportunity-in-the-united-states/",
+  "applyUrl": "https://cnasnextgen.hire.trakstar.com/jobs/fk0pbzu",
+  "updatedAt": "2026-12-30"
+ },
+ {
+  "id": "rss-united-nations-italian-fellowships-programme-2026-2027",
+  "slug": "united-nations-italian-fellowships-programme-2026-2027",
+  "name": "United Nations Italian Fellowships Programme 2026–2027",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Fellowship"
+  ],
+  "areas": [
+   "Políticas públicas",
+   "Economía",
+   "Artes"
+  ],
+  "levels": [
+   "secundaria",
+   "pregrado",
+   "doctorado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Mundial"
+  ],
+  "funding": "completa",
+  "citizenship": "global",
+  "citizenshipRaw": "this is an important consideration for international applicants, particularly those who obtained their qualifications outside italy",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-07"
+  },
+  "notes": "Are you a young graduate looking for an opportunity to gain international professional experience, develop your professional skills, and contribute to the work of the United Nations?",
+  "url": "https://opportunitiesforyouth.org/2026/12/30/united-nations-italian-fellowships-programme-2026-2027-apply-for-42-international-fellowship-positions-with-opportunities-to-gain-professional-experience-in-un-offices/",
+  "updatedAt": "2026-12-30"
+ },
+ {
+  "id": "rss-fully-funded-phd-studentship-at-university-college-london-ucl-2027",
+  "slug": "fully-funded-phd-studentship-at-university-college-london-ucl-2027",
+  "name": "FULLY FUNDED PHD STUDENTSHIP AT UNIVERSITY COLLEGE LONDON (UCL) 2027",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Beca"
+  ],
+  "areas": [
+   "Salud",
+   "Economía",
+   "Medio ambiente",
+   "Seguridad"
+  ],
+  "levels": [
+   "doctorado"
+  ],
+  "destinations": [
+   "Reino Unido",
+   "India"
+  ],
+  "funding": "completa",
+  "citizenship": "global",
+  "citizenshipRaw": "onal funding conference attendance, research training and fieldwork nationality all nationalities eligible academic requirements first-class bachelor’s degree and master’s degree or equivalent work",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-12"
+  },
+  "notes": "Are you an aspiring researcher, economist, public health professional or development specialist interested in food security, nutrition, urbanisation, women’s empowerment and sustainable development?",
+  "url": "https://opportunitiesforyouth.org/2026/12/30/fully-funded-phd-studentship-at-university-college-london-ucl-2027-receive-23805-annual-stipend-and-full-tuition-funding-to-research-women-led-urban-food-production-in-india/",
+  "applyUrl": "http://l.massenhove@ucl.ac.uk",
+  "updatedAt": "2026-12-30"
+ },
+ {
+  "id": "rss-kissinger-summer-academy-2027-in-england",
+  "slug": "kissinger-summer-academy-2027-in-england",
+  "name": "KISSINGER SUMMER ACADEMY 2027 IN ENGLAND",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Beca"
+  ],
+  "areas": [
+   "Políticas públicas",
+   "Artes",
+   "Seguridad"
+  ],
+  "levels": [
+   "pregrado",
+   "maestria",
+   "doctorado",
+   "recien-graduado",
+   "profesional"
+  ],
+  "destinations": [
+   "Reino Unido"
+  ],
+  "funding": "completa",
+  "citizenship": "global",
+  "citizenshipRaw": "eligible candidates from universities and colleges around the world are encouraged to prepare their applications carefully and submit all the required documents before",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-02-21"
+  },
+  "notes": "The Kissinger Summer Academy 2027 – Nuclear Weapons and Grand Strategy is an exciting international academic opportunity for exceptional undergraduate students, recent university graduates and individuals pursuing advanced degree programmes who are interested in international relations, nuclear security, global affairs",
+  "url": "https://opportunitiesforyouth.org/2026/12/30/kissinger-summer-academy-2027-in-england-fully-funded-one-week-international-programme-on-nuclear-weapons-global-security-and-grand-strategy-at-johns-hopkins-university/",
+  "applyUrl": "https://kissinger.sais.jhu.edu/opportunities/kissinger-summer-academy/",
+  "updatedAt": "2026-12-30"
  },
  {
   "id": "poss-1-000-everydaynile-photography-grant",
@@ -37881,40 +37983,6 @@
   "notes": "Competencia de European Space Agency (ESA) and the Raspberry Pi Foundation. Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 12:00 (Europe/Berlin); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://astro-pi.org/mission-space-lab",
   "applyUrl": "https://astro-pi.org/mission-space-lab",
-  "updatedAt": "2026-12-30"
- },
- {
-  "id": "poss-fully-funded-nuclear-strategy-summer-academy",
-  "slug": "fully-funded-nuclear-strategy-summer-academy",
-  "name": "Fully Funded Nuclear Strategy Summer Academy",
-  "sponsor": "Henry A. Kissinger Center for Global Affairs, Johns Hopkins SAIS",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Taller"
-  ],
-  "areas": [
-   "Impacto social"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "completa",
-  "amount": "Totalmente financiado",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2027-02-22"
-  },
-  "notes": "Taller de Henry A. Kissinger Center for Global Affairs, Johns Hopkins SAIS. Totalmente financiado. La convocatoria cierra a las 23:59 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://kissinger.sais.jhu.edu/opportunities/kissinger-summer-academy/",
-  "applyUrl": "https://kissinger.sais.jhu.edu/opportunities/kissinger-summer-academy/",
   "updatedAt": "2026-12-30"
  },
  {
