@@ -68323,5 +68323,946 @@
    "url": "https://opportunitydesk.org/2026/12/30/odic-2026-winners/",
    "updatedAt": "2026-12-31"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=99737",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/31/nike-n7-fund-2026-2027-annual-grant-funding-to-empower-indigenous-youth-through-sports-in-north-america/",
+  "title": "Nike N7 Fund 2026–2027: Annual Grant Funding to Empower Indigenous Youth Through Sports in North America",
+  "publishedAt": "2026-12-31T18:00:34+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-nike-n7-fund-2026-2027",
+   "slug": "nike-n7-fund-2026-2027",
+   "name": "Nike N7 Fund 2026–2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [],
+   "areas": [
+    "Medio ambiente",
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-30"
+   },
+   "notes": "Nike, Inc. has announced the N7 Fund 2026–2027 , a major funding opportunity designed to support nonprofit organizations working to empower Indigenous youth through sports across North America.",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/nike-n7-fund-2026-2027-annual-grant-funding-to-empower-indigenous-youth-through-sports-in-north-america/",
+   "applyUrl": "https://cafa.tfaforms.net/150",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100495",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/31/harvard-berkman-klein-center-2027-2028-fellowship-program-apply-for-a-research-fellowship-in-artificial-intelligence-youth-safety-and-ai-transparency-with-funding-of-up-to-75000/",
+  "title": "Harvard Berkman Klein Center 2027–2028 Fellowship Program: Apply for a Research Fellowship in Artificial Intelligence, Youth Safety and AI Transparency with Funding of Up to $75,000",
+  "publishedAt": "2026-12-31T15:07:00+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos.",
+  "oportunidad": {
+   "id": "rss-harvard-berkman-klein-center-2027-2028-fellowship-program",
+   "slug": "harvard-berkman-klein-center-2027-2028-fellowship-program",
+   "name": "Harvard Berkman Klein Center 2027–2028 Fellowship Program",
+   "sponsor": "Berkman Klein Center for Internet & Society at Harvard University",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship",
+    "Investigación"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Tecnología",
+    "Políticas públicas",
+    "Medio ambiente"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "estipendio",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-08"
+   },
+   "notes": "The Berkman Klein Center for Internet & Society at Harvard University is inviting applications for its prestigious 2027–2028 Fellowship Program , an opportunity designed for researchers, professionals, practitioners and other qualified individuals interested in exploring the relationship between artificial intelligence",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/harvard-berkman-klein-center-2027-2028-fellowship-program-apply-for-a-research-fellowship-in-artificial-intelligence-youth-safety-and-ai-transparency-with-funding-of-up-to-75000/",
+   "applyUrl": "https://cyber.harvard.edu/apply/jobs/48/?apptracker_id=3",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100508",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/31/white-house-fellowship-2027-2028-paid-leadership-and-public-service-opportunity-in-washington-d-c-for-u-s-citizens/",
+  "title": "White House Fellowship 2027–2028: Paid Leadership and Public Service Opportunity in Washington, D.C. for U.S. Citizens",
+  "publishedAt": "2026-12-31T15:03:41+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados; no admite dominicanos (for u.s citizens).",
+  "oportunidad": {
+   "id": "rss-white-house-fellowship-2027-2028",
+   "slug": "white-house-fellowship-2027-2028",
+   "name": "White House Fellowship 2027–2028",
+   "sponsor": "White House Fellows Program",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Políticas públicas",
+    "Educación",
+    "Artes"
+   ],
+   "levels": [
+    "pregrado",
+    "maestria"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "estipendio",
+   "citizenship": "solo-eeuu",
+   "citizenshipRaw": "for u.s citizens",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-14"
+   },
+   "notes": "The White House Fellows Program is accepting applications for its 2027–2028 class, offering an opportunity for outstanding individuals to gain first-hand experience in the United States federal government while working alongside senior government leaders.",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/white-house-fellowship-2027-2028-paid-leadership-and-public-service-opportunity-in-washington-d-c-for-u-s-citizens/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100493",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/31/iese-business-school-explore-world-class-mba-masters-phd-and-executive-education-programmes-across-five-global-campuses/",
+  "title": "IESE Business School: Explore World-Class MBA, Master’s, PhD and Executive Education Programmes Across Five Global Campuses",
+  "publishedAt": "2026-12-31T15:00:45+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-iese-business-school",
+   "slug": "iese-business-school",
+   "name": "IESE Business School",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Negocios",
+    "Medio ambiente",
+    "Educación",
+    "Artes"
+   ],
+   "levels": [
+    "maestria",
+    "doctorado",
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "with more than 63,000 alumni around the world, 15 associated business schools and a strong international reputation, iese has established itself",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Are you looking to advance your career, develop your leadership capabilities, strengthen your business knowledge or pursue postgraduate education at an internationally recognised business school?",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/iese-business-school-explore-world-class-mba-masters-phd-and-executive-education-programmes-across-five-global-campuses/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100489",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/31/smithsonian-mason-school-of-conservation-summer-2027-research-opportunity-fully-funded-10-week-conservation-research-programme-offering-7000-stipend-travel-support-accommodation-and-meals/",
+  "title": "Smithsonian-Mason School of Conservation Summer 2027 Research Opportunity: Fully Funded 10-Week Conservation Research Programme Offering $7,000 Stipend, Travel Support, Accommodation and Meals",
+  "publishedAt": "2026-12-31T14:35:51+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No admite dominicanos (ts from countries such as kenya, uganda, nigeria, ghana, south africa and other african countries who do not hold the required united states citizenship, nationality or permanent residency status a).",
+  "oportunidad": {
+   "id": "rss-smithsonian-mason-school-of-conservation-summer-2027-research-opportunity",
+   "slug": "smithsonian-mason-school-of-conservation-summer-2027-research-opportunity",
+   "name": "Smithsonian-Mason School of Conservation Summer 2027 Research Opportunity",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Internship",
+    "Investigación"
+   ],
+   "areas": [
+    "Medio ambiente",
+    "Ciencias",
+    "Artes"
+   ],
+   "levels": [
+    "pregrado",
+    "maestria",
+    "doctorado",
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "completa",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "ts from countries such as kenya, uganda, nigeria, ghana, south africa and other african countries who do not hold the required united states citizenship, nationality or permanent residency status a",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-15"
+   },
+   "notes": "Students interested in conservation biology, wildlife research, biodiversity protection, ecological studies and environmental sustainability have an opportunity to gain practical research experience through the Smithsonian-Mason School of Conservation (SMSC) Summer 2027 Research Experiences for Undergraduates (REU) pro",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/smithsonian-mason-school-of-conservation-summer-2027-research-opportunity-fully-funded-10-week-conservation-research-programme-offering-7000-stipend-travel-support-accommodation-and-meals/",
+   "applyUrl": "https://etap.nsf.gov/sso/sign-in",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100511",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/31/expertise-france-rtia-foundational-learning-and-numeracy-thematic-expert-2027-apply-for-a-12-month-international-education-consultancy-contract-supporting-teacher-development-across-africa/",
+  "title": "Expertise France RTIA Foundational Learning and Numeracy Thematic Expert 2027: Apply for a 12-Month International Education Consultancy Contract Supporting Teacher Development Across Africa",
+  "publishedAt": "2026-12-31T14:27:07+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "Es un empleo.",
+  "oportunidad": {
+   "id": "rss-expertise-france-rtia-foundational-learning-and-numeracy-thematic-expert-2027",
+   "slug": "expertise-france-rtia-foundational-learning-and-numeracy-thematic-expert-2027",
+   "name": "Expertise France RTIA Foundational Learning and Numeracy Thematic Expert 2027",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [],
+   "areas": [
+    "Políticas públicas",
+    "Educación"
+   ],
+   "levels": [
+    "doctorado",
+    "profesional"
+   ],
+   "destinations": [
+    "Francia"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-10"
+   },
+   "notes": "Education professionals, researchers, policy specialists and experienced consultants with expertise in foundational learning and numeracy have an opportunity to contribute to education development across Africa through an international consultancy assignment coordinated by Expertise France.",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/expertise-france-rtia-foundational-learning-and-numeracy-thematic-expert-2027-apply-for-a-12-month-international-education-consultancy-contract-supporting-teacher-development-across-africa/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100485",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/",
+  "title": "Émile Boutmy Scholarship 2027 at Sciences Po, France: Financial Support for International Undergraduate and Master’s Students",
+  "publishedAt": "2026-12-31T13:01:52+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "aprobada",
+  "motivo": "Aprobada sola: beca abierta a dominicanos, cierra el 2027-01-13.",
+  "oportunidad": {
+   "id": "rss-emile-boutmy-scholarship-2027-at-sciences-po-france",
+   "slug": "emile-boutmy-scholarship-2027-at-sciences-po-france",
+   "name": "Émile Boutmy Scholarship 2027 at Sciences Po, France",
+   "sponsor": "Sciences Po",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Educación"
+   ],
+   "levels": [
+    "secundaria",
+    "pregrado",
+    "maestria",
+    "doctorado"
+   ],
+   "destinations": [
+    "Francia"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "international students looking to study in france may be eligible for the emile boutmy scholarship at sciences po , a meri",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-13"
+   },
+   "notes": "International students looking to study in France may be eligible for the Émile Boutmy Scholarship at Sciences Po , a merit-based scholarship created to attract outstanding students from outside the European Union.",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/",
+   "applyUrl": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100476",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/31/ashinaga-africa-initiative-aai-fully-funded-international-leadership-and-university-scholarship-programme-for-young-africans/",
+  "title": "Ashinaga Africa Initiative (AAI): Fully Funded International Leadership and University Scholarship Programme for Young Africans",
+  "publishedAt": "2026-12-31T11:30:00+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "Es un empleo; no admite dominicanos (ip and educational support programme designed to develop the next generation of african leaders).",
+  "oportunidad": {
+   "id": "rss-ashinaga-africa-initiative-aai",
+   "slug": "ashinaga-africa-initiative-aai",
+   "name": "Ashinaga Africa Initiative (AAI)",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Educación",
+    "Artes"
+   ],
+   "levels": [
+    "maestria",
+    "profesional"
+   ],
+   "destinations": [
+    "Japón",
+    "Estados Unidos",
+    "Brasil"
+   ],
+   "funding": "completa",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "ip and educational support programme designed to develop the next generation of african leaders",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-05"
+   },
+   "notes": "The Ashinaga Africa Initiative (AAI) is an international leadership and educational support programme designed to develop the next generation of African leaders.",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/ashinaga-africa-initiative-aai-fully-funded-international-leadership-and-university-scholarship-programme-for-young-africans/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100474",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/31/global-artivism-program-director-2027-remote-global-opportunity-offering-5000-6000-monthly-for-movement-building-and-cultural-activism-leaders/",
+  "title": "Global Artivism Program Director 2027: Remote Global Opportunity Offering $5,000–$6,000 Monthly for Movement-Building and Cultural Activism Leaders",
+  "publishedAt": "2026-12-31T11:08:16+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "Es un empleo.",
+  "oportunidad": {
+   "id": "rss-global-artivism-program-director-2027",
+   "slug": "global-artivism-program-director-2027",
+   "name": "Global Artivism Program Director 2027",
+   "sponsor": "Global Artivism",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Artes"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "En línea"
+   ],
+   "funding": "estipendio",
+   "citizenship": "global",
+   "citizenshipRaw": "this is a fully remote, globally open independent contractor engagement, with priority given to applicants from the global south and glob",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-08"
+   },
+   "notes": "Global Artivism is inviting expressions of interest from experienced program leaders, movement organisers, cultural activists and arts practitioners for the position of Program Director .",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/global-artivism-program-director-2027-remote-global-opportunity-offering-5000-6000-monthly-for-movement-building-and-cultural-activism-leaders/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100465",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/31/political-officer-in-the-political-section-at-the-eu-delegation-to-the-united-states-2027/",
+  "title": "Political Officer in the Political Section at the EU Delegation to the United States, 2027",
+  "publishedAt": "2026-12-31T10:21:32+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "Es un empleo.",
+  "oportunidad": {
+   "id": "rss-political-officer-in-the-political-section-at-the-eu-delegation-to-the-united-st",
+   "slug": "political-officer-in-the-political-section-at-the-eu-delegation-to-the-united-st",
+   "name": "Political Officer in the Political Section at the EU Delegation to the United States, 2027",
+   "sponsor": "European Union Delegation to the United States of America",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [],
+   "areas": [
+    "Periodismo",
+    "Políticas públicas",
+    "Economía"
+   ],
+   "levels": [
+    "profesional"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "estipendio",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-11"
+   },
+   "notes": "The European Union Delegation to the United States of America is inviting applications for the position of Political Officer (Group I) in its Political Section , based in Washington, D.C.",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/political-officer-in-the-political-section-at-the-eu-delegation-to-the-united-states-2027/",
+   "applyUrl": "https://www.eeas.europa.eu/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/how-to-apply-for-the-selco-foundation-champion-program-retail-and-service-indiathis-title-is-chosen-because-it-directly-frames-the-article-as-an-application-guide-while-including-the-off/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/how-to-apply-for-the-selco-foundation-champion-program-retail-and-service-indiathis-title-is-chosen-because-it-directly-frames-the-article-as-an-application-guide-while-including-the-off/",
+  "title": "How to Apply for the SELCO Foundation Champion Program – Retail and Service (India)\nThis title is chosen because it directly frames the article as an application guide while including the official program name, matching the search intent of NGO readers looking to prepare their submissions.",
+  "publishedAt": "2026-12-31T08:42:28+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-how-to-apply-for-the-selco-foundation-champion-program-retail-and-service-india-",
+   "slug": "how-to-apply-for-the-selco-foundation-champion-program-retail-and-service-india-",
+   "name": "How to Apply for the SELCO Foundation Champion Program – Retail and Service (India)\nThis title is chosen because it directly frames the article as an application guide while including the official program name, matching the search intent of NGO readers looking to prepare their submissions.",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Medio ambiente",
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "India"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Navigating the SELCO Foundation Champion Program for Retail and Services The SELCO Foundation Champion Program for Retail and Services is designed to support individuals, enterprises, practitioners, and innovators who are developing practical solutions to enhance livelihoods through climate-smart approaches.",
+   "url": "https://www.fundsforngos.org/how-to-apply/how-to-apply-for-the-selco-foundation-champion-program-retail-and-service-indiathis-title-is-chosen-because-it-directly-frames-the-article-as-an-application-guide-while-including-the-off/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/how-to-apply-for-the-selco-foundation-champion-program-for-textiles-and-crafts-in-india/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/how-to-apply-for-the-selco-foundation-champion-program-for-textiles-and-crafts-in-india/",
+  "title": "How to Apply for the SELCO Foundation Champion Program for Textiles and Crafts in India",
+  "publishedAt": "2026-12-31T08:40:51+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-how-to-apply-for-the-selco-foundation-champion-program-for-textiles-and-crafts-i",
+   "slug": "how-to-apply-for-the-selco-foundation-champion-program-for-textiles-and-crafts-i",
+   "name": "How to Apply for the SELCO Foundation Champion Program for Textiles and Crafts in India",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Medio ambiente",
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "India"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Navigating the SELCO Foundation Champion Program for Textiles and Crafts The SELCO Foundation Champion Program for Textiles and Crafts provides a strategic opportunity for practitioners dedicated to transforming livelihood value chains across India.",
+   "url": "https://www.fundsforngos.org/how-to-apply/how-to-apply-for-the-selco-foundation-champion-program-for-textiles-and-crafts-in-india/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/how-to-apply-for-the-selco-foundation-champion-program-for-animal-husbandry-and-fishery-india/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/how-to-apply-for-the-selco-foundation-champion-program-for-animal-husbandry-and-fishery-india/",
+  "title": "How to Apply for the SELCO Foundation Champion Program for Animal Husbandry and Fishery (India)",
+  "publishedAt": "2026-12-31T08:39:13+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-how-to-apply-for-the-selco-foundation-champion-program-for-animal-husbandry-and-",
+   "slug": "how-to-apply-for-the-selco-foundation-champion-program-for-animal-husbandry-and-",
+   "name": "How to Apply for the SELCO Foundation Champion Program for Animal Husbandry and Fishery (India)",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Medio ambiente",
+    "Artes"
+   ],
+   "levels": [],
+   "destinations": [
+    "India"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Demystifying the SELCO Foundation Champion Program The SELCO Foundation Champion Program is designed to support farmers, livestock rearers, fishers, and innovators who have created practical solutions for challenges within animal husbandry and fishery-based livelihoods in India.",
+   "url": "https://www.fundsforngos.org/how-to-apply/how-to-apply-for-the-selco-foundation-champion-program-for-animal-husbandry-and-fishery-india/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/how-to-apply-for-small-and-flexible-grants-from-family-foundations-a-guide-for-ngos/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/how-to-apply-for-small-and-flexible-grants-from-family-foundations-a-guide-for-ngos/",
+  "title": "How to Apply for Small and Flexible Grants from Family Foundations: A Guide for NGOs",
+  "publishedAt": "2026-12-30T12:47:27+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "Es para organizaciones, no para personas.",
+  "oportunidad": {
+   "id": "rss-how-to-apply-for-small-and-flexible-grants-from-family-foundations",
+   "slug": "how-to-apply-for-small-and-flexible-grants-from-family-foundations",
+   "name": "How to Apply for Small and Flexible Grants from Family Foundations",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "ants for grassroots ngos grassroots non-governmental organizations operating in developing countries",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Navigating Family Foundation Grants for Grassroots NGOs Grassroots non-governmental organizations operating in developing countries frequently need consistent and flexible financial support to sustain their community impact.",
+   "url": "https://www.fundsforngos.org/how-to-apply/how-to-apply-for-small-and-flexible-grants-from-family-foundations-a-guide-for-ngos/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://www.fundsforngos.org/all-listings/how-to-apply-for-anticipatory-action-and-disaster-preparedness-funding-a-guide-for-african-ngos/",
+  "feed": "fundsforNGOs",
+  "link": "https://www.fundsforngos.org/how-to-apply/how-to-apply-for-anticipatory-action-and-disaster-preparedness-funding-a-guide-for-african-ngos/",
+  "title": "How to Apply for Anticipatory Action and Disaster Preparedness Funding: A Guide for African NGOs",
+  "publishedAt": "2026-12-30T12:45:38+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa; no admite dominicanos (how to apply for anticipatory action and disaster preparedness funding: a guide for african ngos).",
+  "oportunidad": {
+   "id": "rss-how-to-apply-for-anticipatory-action-and-disaster-preparedness-funding",
+   "slug": "how-to-apply-for-anticipatory-action-and-disaster-preparedness-funding",
+   "name": "How to Apply for Anticipatory Action and Disaster Preparedness Funding",
+   "source": "rss",
+   "sourceName": "fundsforNGOs",
+   "types": [],
+   "areas": [
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "how to apply for anticipatory action and disaster preparedness funding: a guide for african ngos",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Navigating the Funding Landscape for Anticipatory Action and Disaster Preparedness in Africa African non-governmental organizations working to shift from reactive disaster response to proactive anticipatory action and robust disaster preparedness face an increasingly urgent need for dedicated financial support.",
+   "url": "https://www.fundsforngos.org/how-to-apply/how-to-apply-for-anticipatory-action-and-disaster-preparedness-funding-a-guide-for-african-ngos/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181579",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/how-to-plan-for-a-new-year-making-2027-a-year-of-intentional-growth/",
+  "title": "How to Plan for a New Year: Making 2027 a Year of Intentional Growth",
+  "publishedAt": "2026-12-31T12:26:12+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-how-to-plan-for-a-new-year",
+   "slug": "how-to-plan-for-a-new-year",
+   "name": "How to Plan for a New Year",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "The beginning of a new year presents an opportunity to reflect, reset and redefine the direction of our lives. However, a change in the calendar does not automatically translate into a change in circumstances. What makes the difference is how intentionally we approach the opportunities, decisions and challenges ahead.",
+   "url": "https://opportunitydesk.org/2026/12/31/how-to-plan-for-a-new-year-making-2027-a-year-of-intentional-growth/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181575",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/halcyon-climate-innovation-program-in-mexico-2027/",
+  "title": "Halcyon Climate Innovation Program in Mexico 2027",
+  "publishedAt": "2026-12-31T11:54:52+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-halcyon-climate-innovation-program-in-mexico-2027",
+   "slug": "halcyon-climate-innovation-program-in-mexico-2027",
+   "name": "Halcyon Climate Innovation Program in Mexico 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Negocios",
+    "Medio ambiente"
+   ],
+   "levels": [],
+   "destinations": [
+    "México"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-16"
+   },
+   "notes": "Deadline: February 16, 2027 Applications are open for the Halcyon Climate Innovation Program in Mexico 2027.",
+   "url": "https://opportunitydesk.org/2026/12/31/halcyon-climate-innovation-program-in-mexico-2027/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181572",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/great-scholarships-2027-2028/",
+  "title": "GREAT Scholarships 2027-2028 to Study in the UK (up to £10,000)",
+  "publishedAt": "2026-12-31T11:28:25+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "pendiente",
+  "motivo": "Revisar: confirmar si admite dominicanos; sin fecha de cierre exacta.",
+  "oportunidad": {
+   "id": "rss-great-scholarships-2027-2028-to-study-in-the-uk-up-to-10-000",
+   "slug": "great-scholarships-2027-2028-to-study-in-the-uk-up-to-10-000",
+   "name": "GREAT Scholarships 2027-2028 to Study in the UK (up to £10,000)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Beca"
+   ],
+   "areas": [
+    "Educación"
+   ],
+   "levels": [],
+   "destinations": [
+    "Reino Unido"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Deadline: Varies Applications for the GREAT Scholarships 2027-2028 are now open. The GREAT Scholarships, launched by the British Council’s Study UK campaign together with a number of other UK universities, supports students from 18 countries to access world-class UK higher education opportunities.",
+   "url": "https://opportunitydesk.org/2026/12/31/great-scholarships-2027-2028/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181565",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/searca-travel-grant-program-2027/",
+  "title": "SEARCA Travel Grant Program 2027",
+  "publishedAt": "2026-12-31T11:14:08+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-searca-travel-grant-program-2027",
+   "slug": "searca-travel-grant-program-2027",
+   "name": "SEARCA Travel Grant Program 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [],
+   "levels": [
+    "maestria",
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-28"
+   },
+   "notes": "Deadline: February 28, 2027 Applications are open for the SEARCA Travel Grant Program 2027. As Southeast Asia’s champion of excellence in agricultural and rural development, SEARCA offers Travel Grants to professionals, social scientists, and graduate students in the region.",
+   "url": "https://opportunitydesk.org/2026/12/31/searca-travel-grant-program-2027/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181563",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/ejn-virtual-media-workshop-on-methane-reporting-2027/",
+  "title": "EJN Virtual Media Workshop on Methane Reporting 2027",
+  "publishedAt": "2026-12-31T10:58:39+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-ejn-virtual-media-workshop-on-methane-reporting-2027",
+   "slug": "ejn-virtual-media-workshop-on-methane-reporting-2027",
+   "name": "EJN Virtual Media Workshop on Methane Reporting 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Periodismo"
+   ],
+   "levels": [],
+   "destinations": [
+    "En línea"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-15"
+   },
+   "notes": "Deadline: January 15, 2027 Applications are open for the EJN Virtual Media Workshop on Methane Reporting 2027. Control of methane emissions needs public discussion, support from industry and enabling policies, all of which can be catalyzed through media coverage.",
+   "url": "https://opportunitydesk.org/2026/12/31/ejn-virtual-media-workshop-on-methane-reporting-2027/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181562",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/ejn-workshop-for-communicators-content-creators-on-renewable-energy-in-mumbai-india/",
+  "title": "EJN Workshop for Communicators & Content Creators on Renewable Energy in Mumbai, India",
+  "publishedAt": "2026-12-31T10:47:02+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No parece una beca, fellowship ni programa.",
+  "oportunidad": {
+   "id": "rss-ejn-workshop-for-communicators-content-creators-on-renewable-energy-in-mumbai-in",
+   "slug": "ejn-workshop-for-communicators-content-creators-on-renewable-energy-in-mumbai-in",
+   "name": "EJN Workshop for Communicators & Content Creators on Renewable Energy in Mumbai, India",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Periodismo"
+   ],
+   "levels": [],
+   "destinations": [
+    "India"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-10"
+   },
+   "notes": "Deadline: January 10, 2027 Applications are open for the EJN Workshop for Communicators & Content Creators on Renewable Energy in Mumbai, India. The Earth Journalism Network (EJN) invites communicators and content creators to join a workshop on renewable energy in Mumbai from February 22-24, 2027.",
+   "url": "https://opportunitydesk.org/2026/12/31/ejn-workshop-for-communicators-content-creators-on-renewable-energy-in-mumbai-india/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181552",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/masakhane-research-foundation-pi-fellowship-2027/",
+  "title": "Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)",
+  "publishedAt": "2026-12-31T08:44:05+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No admite dominicanos (the fellowship is a paid research fellowship for 10 early-career african researchers who are already working on natural language processing (nlp) for african languages).",
+  "oportunidad": {
+   "id": "rss-masakhane-research-foundation-principal-investigator-pi-fellowship-2027-up-to-10",
+   "slug": "masakhane-research-foundation-principal-investigator-pi-fellowship-2027-up-to-10",
+   "name": "Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027 (up to $10,000)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [],
+   "levels": [
+    "recien-graduado"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "estipendio",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "the fellowship is a paid research fellowship for 10 early-career african researchers who are already working on natural language processing (nlp) for african languages",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-01-18"
+   },
+   "notes": "Deadline: January 18, 2027 Applications are open for the Masakhane Research Foundation Principal Investigator (PI) Fellowship 2027. The Fellowship is a paid research fellowship for 10 early-career African researchers who are already working on natural language processing (NLP) for African languages.",
+   "url": "https://opportunitydesk.org/2026/12/31/masakhane-research-foundation-pi-fellowship-2027/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181551",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/futurehouse-millennium-fellowship-program-2027/",
+  "title": "FutureHouse Millennium Fellowship Program 2027 ($250,000 stipend)",
+  "publishedAt": "2026-12-31T08:26:05+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-futurehouse-millennium-fellowship-program-2027-250-000-stipend",
+   "slug": "futurehouse-millennium-fellowship-program-2027-250-000-stipend",
+   "name": "FutureHouse Millennium Fellowship Program 2027 ($250,000 stipend)",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Inteligencia artificial",
+    "Ciencias"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-19"
+   },
+   "notes": "Deadline: February 19, 2027 Applications are open for the FutureHouse Millennium Fellowship Program 2027. The FutureHouse Fellowship program supports exceptional scientists charting their own paths using AI to make rigorous scientific discoveries.",
+   "url": "https://opportunitydesk.org/2026/12/31/futurehouse-millennium-fellowship-program-2027/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181550",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/docusign-customer-awards-2027/",
+  "title": "Docusign Customer Awards 2027",
+  "publishedAt": "2026-12-31T08:14:25+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "Es para organizaciones, no para personas.",
+  "oportunidad": {
+   "id": "rss-docusign-customer-awards-2027",
+   "slug": "docusign-customer-awards-2027",
+   "name": "Docusign Customer Awards 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Inteligencia artificial",
+    "Negocios"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-23"
+   },
+   "notes": "Deadline: February 23, 2027 Are you transforming how your organization moves business forward? Nominations are officially open for the Docusign Customer Awards 2027! They are celebrating the innovators, builders, and leaders turning agreement workflows into a competitive advantage.",
+   "url": "https://opportunitydesk.org/2026/12/31/docusign-customer-awards-2027/",
+   "updatedAt": "2026-12-31"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181549",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/srcd-us-policy-fellowship-program-2027-2028/",
+  "title": "SRCD U.S. Policy Fellowship Program 2027-2028",
+  "publishedAt": "2026-12-31T08:10:27+00:00",
+  "fetchedAt": "2026-12-31T18:33:48+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-srcd-u-s-policy-fellowship-program-2027-2028",
+   "slug": "srcd-u-s-policy-fellowship-program-2027-2028",
+   "name": "SRCD U.S. Policy Fellowship Program 2027-2028",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [
+    "Fellowship"
+   ],
+   "areas": [
+    "Políticas públicas"
+   ],
+   "levels": [
+    "doctorado"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-08"
+   },
+   "notes": "Deadline: February 8, 2027 Applications are open for the SRCD U.S. Policy Fellowship Program 2027. The SRCD Policy Fellowship immerses postdoctoral child development experts over one to two years in a U.S state agency or Congress where they work full time on child and family policy.",
+   "url": "https://opportunitydesk.org/2026/12/31/srcd-us-policy-fellowship-program-2027-2028/",
+   "updatedAt": "2026-12-31"
+  }
  }
 ]

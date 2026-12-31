@@ -28232,6 +28232,40 @@
   "updatedAt": "2026-12-31"
  },
  {
+  "id": "rss-emile-boutmy-scholarship-2027-at-sciences-po-france",
+  "slug": "emile-boutmy-scholarship-2027-at-sciences-po-france",
+  "name": "Émile Boutmy Scholarship 2027 at Sciences Po, France",
+  "sponsor": "Sciences Po",
+  "source": "rss",
+  "sourceName": "Opportunities for Youth",
+  "types": [
+   "Beca"
+  ],
+  "areas": [
+   "Educación"
+  ],
+  "levels": [
+   "secundaria",
+   "pregrado",
+   "maestria",
+   "doctorado"
+  ],
+  "destinations": [
+   "Francia"
+  ],
+  "funding": "completa",
+  "citizenship": "global",
+  "citizenshipRaw": "international students looking to study in france may be eligible for the emile boutmy scholarship at sciences po , a meri",
+  "deadline": {
+   "kind": "exacta",
+   "date": "2027-01-13"
+  },
+  "notes": "International students looking to study in France may be eligible for the Émile Boutmy Scholarship at Sciences Po , a merit-based scholarship created to attract outstanding students from outside the European Union.",
+  "url": "https://opportunitiesforyouth.org/2026/12/31/emile-boutmy-scholarship-2027-at-sciences-po-france-financial-support-for-international-undergraduate-and-masters-students/",
+  "applyUrl": "https://www.sciencespo.fr/students/en/fees-funding/bursaries-financial-aid/emile-boutmy-scholarship/",
+  "updatedAt": "2026-12-31"
+ },
+ {
   "id": "poss-1-000-everydaynile-photography-grant",
   "slug": "1-000-everydaynile-photography-grant",
   "name": "$1,000 EverydayNile Photography Grant",
@@ -28779,76 +28813,6 @@
   "notes": "Fondos de French Ministry for Europe and Foreign Affairs (MEAE), Permanent Secretariat for the Pacific (SPP). Totalmente financiado. La convocatoria cierra a las 23:59 (UTC); la fecha de esta ficha ya está en hora de RD.",
   "url": "https://nz.diplomatie.gouv.fr/en/node/6/scientific-and-university-cooperation/pacific-fund",
   "applyUrl": "https://nz.diplomatie.gouv.fr/en/node/6/scientific-and-university-cooperation/pacific-fund",
-  "updatedAt": "2026-12-31"
- },
- {
-  "id": "poss-unccd-youth-caucus-leadership-roles",
-  "slug": "unccd-youth-caucus-leadership-roles",
-  "name": "UNCCD Youth Caucus Leadership Roles",
-  "sponsor": "UNCCD Youth Caucus",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Programa"
-  ],
-  "areas": [
-   "Clima",
-   "Género",
-   "Liderazgo"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "varia",
-  "amount": "Sin dinero directo: el valor está en la formación, la red o la visibilidad",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. De 18 a 35 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-31"
-  },
-  "notes": "Programa de UNCCD Youth Caucus. Sin dinero directo: el valor está en la formación, la red o la visibilidad. La convocatoria cierra a las 17:00 (Europe/Berlin); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=TSbjT9tAFE-xuA3Kw0vBcMcIKNqGaAZNh2TscCy94v5UQTdFV1ZONDZLTTdLMFpMRVhZU0hPRzZNRi4u&route=shorturl",
-  "applyUrl": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=TSbjT9tAFE-xuA3Kw0vBcMcIKNqGaAZNh2TscCy94v5UQTdFV1ZONDZLTTdLMFpMRVhZU0hPRzZNRi4u&route=shorturl",
-  "updatedAt": "2026-12-31"
- },
- {
-  "id": "poss-up-to-10-000-youth-ai4sdgs-challenge",
-  "slug": "up-to-10-000-youth-ai4sdgs-challenge",
-  "name": "Up to $10,000 Youth AI4SDGs Challenge",
-  "sponsor": "United Nations Development Programme (UNDP)",
-  "source": "financiamiento",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Competencia"
-  ],
-  "areas": [
-   "Clima"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado",
-   "profesional"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "parcial",
-  "amount": "Financiamiento parcial",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. De 18 a 35 años. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2026-12-31"
-  },
-  "notes": "Competencia de United Nations Development Programme (UNDP). Financiamiento parcial. La convocatoria cierra a las 23:59 (Asia/Bangkok); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://www.undp.org/asia-pacific/news/undp-and-tencent-launch-youth-ai4sdgs-challenge-turn-young-innovators-ideas-real-world-solutions",
-  "applyUrl": "https://www.undp.org/asia-pacific/news/undp-and-tencent-launch-youth-ai4sdgs-challenge-turn-young-innovators-ideas-real-world-solutions",
   "updatedAt": "2026-12-31"
  },
  {
