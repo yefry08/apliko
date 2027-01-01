@@ -28366,39 +28366,6 @@
   "updatedAt": "2027-01-01"
  },
  {
-  "id": "poss-unfpa-global-internship-roster-2026",
-  "slug": "unfpa-global-internship-roster-2026",
-  "name": "UNFPA Global Internship Roster 2026",
-  "sponsor": "United Nations Population Fund (UNFPA)",
-  "source": "becas",
-  "sourceName": "The Possibilists (thepossibilists.org/directory)",
-  "types": [
-   "Pasantía"
-  ],
-  "areas": [
-   "Salud"
-  ],
-  "levels": [
-   "pregrado",
-   "recien-graduado"
-  ],
-  "destinations": [
-   "Mundial"
-  ],
-  "funding": "parcial",
-  "amount": "Financiamiento parcial",
-  "citizenship": "ver-notas",
-  "citizenshipRaw": "Abierta a participantes de todo el mundo, salvo lo que diga la convocatoria. La convocatoria está en inglés; confirma los requisitos en el enlace oficial.",
-  "deadline": {
-   "kind": "exacta",
-   "date": "2027-01-01"
-  },
-  "notes": "Pasantía de United Nations Population Fund (UNFPA). Financiamiento parcial. La convocatoria cierra a las 23:59 (America/New_York); la fecha de esta ficha ya está en hora de RD.",
-  "url": "https://www.unfpa.org/jobs/global-internship-roster-2026",
-  "applyUrl": "https://www.unfpa.org/jobs/global-internship-roster-2026",
-  "updatedAt": "2027-01-01"
- },
- {
   "id": "poss-up-to-1-000-mit-think-research-competition",
   "slug": "up-to-1-000-mit-think-research-competition",
   "name": "Up to $1,000 MIT THINK Research Competition",
