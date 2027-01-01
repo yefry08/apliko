@@ -69264,5 +69264,163 @@
    "url": "https://opportunitydesk.org/2026/12/31/srcd-us-policy-fellowship-program-2027-2028/",
    "updatedAt": "2026-12-31"
   }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100528",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2027/01/01/baldy-center-fellowship-2027-2028-in-the-usa-earn-2200-monthly-research-funding-at-the-university-at-buffalo-international-scholars-eligible/",
+  "title": "Baldy Center Fellowship 2027–2028 in the USA: Earn $2,200 Monthly Research Funding at the University at Buffalo – International Scholars Eligible",
+  "publishedAt": "2027-01-01T02:55:51+00:00",
+  "fetchedAt": "2027-01-01T03:40:01+00:00",
+  "estado": "descartada",
+  "motivo": "No está dirigida a estudiantes ni recién graduados.",
+  "oportunidad": {
+   "id": "rss-baldy-center-fellowship-2027-2028-in-the-usa",
+   "slug": "baldy-center-fellowship-2027-2028-in-the-usa",
+   "name": "Baldy Center Fellowship 2027–2028 in the USA",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Beca",
+    "Fellowship"
+   ],
+   "areas": [
+    "Derecho",
+    "Políticas públicas",
+    "Medio ambiente"
+   ],
+   "levels": [
+    "pregrado",
+    "doctorado",
+    "profesional"
+   ],
+   "destinations": [
+    "Estados Unidos"
+   ],
+   "funding": "completa",
+   "citizenship": "global",
+   "citizenshipRaw": "international applicants: eligible, including non-us citizens and residents",
+   "deadline": {
+    "kind": "exacta",
+    "date": "2027-02-21"
+   },
+   "notes": "The Baldy Center Fellowship 2027–2028 at the University at Buffalo, New York, USA, presents an excellent academic research opportunity for established mid-career and senior scholars interested in law, legal institutions, public policy, and social sciences.",
+   "url": "https://opportunitiesforyouth.org/2027/01/01/baldy-center-fellowship-2027-2028-in-the-usa-earn-2200-monthly-research-funding-at-the-university-at-buffalo-international-scholars-eligible/",
+   "updatedAt": "2027-01-01"
+  }
+ },
+ {
+  "guid": "https://opportunitiesforyouth.org/?p=100520",
+  "feed": "Opportunities for Youth",
+  "link": "https://opportunitiesforyouth.org/2026/12/31/one-family-foundation-regional-engagement-fellowship-2027-in-europe-full-time-opportunity-for-policy-international-development-and-social-innovation-professionals/",
+  "title": "One Family Foundation Regional Engagement Fellowship 2027 in Europe: Full-Time Opportunity for Policy, International Development and Social Innovation Professionals",
+  "publishedAt": "2026-12-31T19:15:10+00:00",
+  "fetchedAt": "2027-01-01T03:40:01+00:00",
+  "estado": "descartada",
+  "motivo": "No admite dominicanos (knowledge of the european regional context applicants must be based in europe and familiar with the region in which they are applying).",
+  "oportunidad": {
+   "id": "rss-one-family-foundation-regional-engagement-fellowship-2027-in-europe",
+   "slug": "one-family-foundation-regional-engagement-fellowship-2027-in-europe",
+   "name": "One Family Foundation Regional Engagement Fellowship 2027 in Europe",
+   "source": "rss",
+   "sourceName": "Opportunities for Youth",
+   "types": [
+    "Fellowship",
+    "Internship"
+   ],
+   "areas": [
+    "Políticas públicas",
+    "Negocios",
+    "Medio ambiente",
+    "Ciencias"
+   ],
+   "levels": [
+    "recien-graduado",
+    "profesional"
+   ],
+   "destinations": [
+    "Países Bajos"
+   ],
+   "funding": "estipendio",
+   "citizenship": "paises-elegibles",
+   "citizenshipRaw": "knowledge of the european regional context applicants must be based in europe and familiar with the region in which they are applying",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "Are you a graduate with experience in public policy, international relations, government affairs, political science or international development? Are you passionate about social innovation, sustainable development, government engagement and building partnerships that create meaningful change in communities?",
+   "url": "https://opportunitiesforyouth.org/2026/12/31/one-family-foundation-regional-engagement-fellowship-2027-in-europe-full-time-opportunity-for-policy-international-development-and-social-innovation-professionals/",
+   "updatedAt": "2027-01-01"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181591",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/20-hot-job-opportunities-across-various-sectors-currently-open-december-31-2026/",
+  "title": "20 Hot Job Opportunities Across Various Sectors Currently Open – December 31, 2026",
+  "publishedAt": "2026-12-31T20:24:08+00:00",
+  "fetchedAt": "2027-01-01T03:40:01+00:00",
+  "estado": "descartada",
+  "motivo": "Es un boletín o una lista de varias oportunidades.",
+  "oportunidad": {
+   "id": "rss-20-hot-job-opportunities-across-various-sectors-currently-open-december-31-2026",
+   "slug": "20-hot-job-opportunities-across-various-sectors-currently-open-december-31-2026",
+   "name": "20 Hot Job Opportunities Across Various Sectors Currently Open – December 31, 2026",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Inteligencia artificial"
+   ],
+   "levels": [],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "varia",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "1. Community and Methods Co-ordinator – Cochrane, RemoteCochrane is recruiting a full-time co-ordinator on a 12-month contract to support its research, development and innovation team.",
+   "url": "https://opportunitydesk.org/2026/12/31/20-hot-job-opportunities-across-various-sectors-currently-open-december-31-2026/",
+   "updatedAt": "2027-01-01"
+  }
+ },
+ {
+  "guid": "https://opportunitydesk.org/?p=181582",
+  "feed": "Opportunity Desk",
+  "link": "https://opportunitydesk.org/2026/12/31/10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027/",
+  "title": "10 Grant Opportunities for NGOs and Businesses in 2027 – December 31, 2027",
+  "publishedAt": "2026-12-31T19:35:35+00:00",
+  "fetchedAt": "2027-01-01T03:40:01+00:00",
+  "estado": "descartada",
+  "motivo": "Es un boletín o una lista de varias oportunidades.",
+  "oportunidad": {
+   "id": "rss-10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027",
+   "slug": "10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027",
+   "name": "10 Grant Opportunities for NGOs and Businesses in 2027 – December 31, 2027",
+   "source": "rss",
+   "sourceName": "Opportunity Desk",
+   "types": [],
+   "areas": [
+    "Negocios",
+    "Medio ambiente",
+    "Seguridad"
+   ],
+   "levels": [
+    "maestria",
+    "profesional"
+   ],
+   "destinations": [
+    "Mundial"
+   ],
+   "funding": "parcial",
+   "citizenship": "ver-notas",
+   "deadline": {
+    "kind": "por-confirmar"
+   },
+   "notes": "1. SEARCA Travel Grant Program 2027SEARCA offers funding of up to US$1,200 to agricultural professionals, social scientists and graduate students from Southeast Asia to participate in scientific conferences.",
+   "url": "https://opportunitydesk.org/2026/12/31/10-grant-opportunities-for-ngos-and-businesses-in-2027-december-31-2027/",
+   "updatedAt": "2027-01-01"
+  }
  }
 ]
